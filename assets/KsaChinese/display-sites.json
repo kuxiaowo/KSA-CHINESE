@@ -1470,7 +1470,9 @@
    "\nRadiation sickness in ",
    "\nReceiving ",
    "Acute ",
-   "Acute dose "
+   "Acute dose ",
+   "\\nLethal in ",
+   "\\nRadiation sickness in "
   ]
  },
  {
@@ -1519,7 +1521,8 @@
    "\nNever heals",
    "\nRising ",
    "Lifetime ",
-   "Lifetime dose "
+   "Lifetime dose ",
+   "\\nNever heals"
   ]
  },
  {
@@ -1539,7 +1542,8 @@
    " CO₂ canister",
    " CO₂ canisters",
    " meals, ",
-   "Air "
+   "Air ",
+   "\\nCO₂ Scrubber "
   ],
   "Direct": [
    "\nCO₂ Scrubber ",
@@ -1696,7 +1700,10 @@
   "Type": "KSA.DestinationRegistryWindow",
   "Method": "DrawVisits",
   "Fields": [],
-  "Literals": [],
+  "Literals": [
+   " destinations visited, ",
+   " vessels tracked"
+  ],
   "Utf8Controls": [
    "Destinations",
    "Kitten firsts",
@@ -1707,14 +1714,18 @@
    " vessels tracked"
   ],
   "Utf8": [
-   "Destinations"
+   "Destinations",
+   "Kitten firsts",
+   "Vessels at destinations"
   ]
  },
  {
   "Type": "KSA.DestinationRegistryWindow",
   "Method": "DrawWhere",
   "Fields": [],
-  "Literals": [],
+  "Literals": [
+   "whole body"
+  ],
   "Direct": [
    " points",
    "whole body"
@@ -2349,6 +2360,7 @@
   ],
   "Literals": [
    "ABANDON VEHICLE",
+   "Are you sure you want to recover ",
    "EXIT EDITOR",
    "LAUNCH VEHICLE",
    "NEW VEHICLE",
@@ -6643,7 +6655,8 @@
   ],
   "Literals": [
    "From ",
-   "Move supplies"
+   "Move supplies",
+   "Pick on vehicle"
   ],
   "Direct": [
    "From "
@@ -10677,7 +10690,8 @@
   ],
   "Literals": [
    "Environment for this sequence's delta-v and TWR. Click to toggle. Atmospheric uses sea-level (1 atm) engine performance.",
-   "Only empty sequences can be deleted"
+   "Only empty sequences can be deleted",
+   "TWR "
   ]
  },
  {
@@ -12335,6 +12349,8 @@
    "Target of Controlled Vehicle"
   ],
   "Literals": [
+   "Are you sure you want to destroy ",
+   "Are you sure you want to recover ",
    "Controlled Vehicle",
    "Currently Following",
    "DESTROY",
@@ -14906,7 +14922,8 @@
   "Utf8": [
    "First",
    "Last",
-   "Name"
+   "Name",
+   "No vehicle has reached this body yet. Its destinations show once one arrives."
   ]
  },
  {
@@ -15083,7 +15100,9 @@
   "Type": "KSA.VehicleMissionPlannerWindow+Window",
   "Method": "DrawDeltaV",
   "Fields": [],
-  "Literals": [],
+  "Literals": [
+   "TWR "
+  ],
   "Utf8": [
    "No engines"
   ]
@@ -15092,7 +15111,12 @@
   "Type": "KSA.VehicleMissionPlannerWindow+Window",
   "Method": "DrawTotals",
   "Fields": [],
-  "Literals": [],
+  "Literals": [
+   " m/s short",
+   " m/s to spare",
+   " m/s with a ",
+   "% margin, stages carry "
+  ],
   "Utf8": [
    "Working out the stages..."
   ]
@@ -15102,6 +15126,9 @@
   "Method": "DrawStageBars",
   "Fields": [],
   "Literals": [
+   " m/s in vacuum, vacuum Isp ",
+   " m/s on this plan, ",
+   " m/s with the margin",
    "Sequence "
   ],
   "Utf8": [
@@ -15448,6 +15475,7 @@
   "Method": "DrawLifeSupportTooltip",
   "Fields": [],
   "Literals": [
+   ", mission ",
    "Air",
    "Food",
    "Water"
@@ -15459,7 +15487,8 @@
   "Method": "DrawPlanningProgress",
   "Fields": [],
   "Literals": [
-   "Cancel"
+   "Cancel",
+   "Planning burns"
   ],
   "Utf8": []
  },
@@ -15501,7 +15530,8 @@
    "Flyby",
    "Land",
    "Stay",
-   "Transfer"
+   "Transfer",
+   "Transfer home"
   ],
   "Utf8": []
  },
@@ -15519,6 +15549,7 @@
   "Method": "DrawRunOut",
   "Fields": [],
   "Literals": [
+   " runs out",
    " · Zone "
   ],
   "Utf8": []
@@ -15801,7 +15832,85 @@
    "Draw where the vehicle being flown can reach each ground station, as dotted shells at half, nine tenths and all of its range, coloured as the links are. Needs the Require Signal rule.",
    "RANGES FOR",
    "STATION RANGES",
+   "The path home of the vehicle being flown, or of every vehicle with a signal.",
+   "The range of the vehicle being flown, or of every vehicle. The vehicles nearest the camera are drawn first.",
    "VEHICLE RANGES"
+  ],
+  "Utf8": []
+ },
+ {
+  "Type": "KSA.GroundTrackWindow",
+  "Method": "CreateFor",
+  "Fields": [],
+  "Literals": [
+   " | Ground Track"
+  ],
+  "Utf8": []
+ },
+ {
+  "Type": "KSA.TargetTrackWindow",
+  "Method": "CreateFor",
+  "Fields": [],
+  "Literals": [
+   " | Target Track"
+  ],
+  "Utf8": []
+ },
+ {
+  "Type": "KSA.PlanetMapPoiDisplay",
+  "Method": "DrawPlanetTexturePreview",
+  "Fields": [],
+  "Literals": [
+   "°, Lon: "
+  ],
+  "Utf8": []
+ },
+ {
+  "Type": "KSA.UniverseManifest+Window",
+  "Method": "ClearDebris",
+  "Fields": [],
+  "Literals": [
+   " debris from '"
+  ],
+  "Utf8": []
+ },
+ {
+  "Type": "KSA.VehicleMissionPlannerWindow+Window",
+  "Method": "DrawFlownDeltaV",
+  "Fields": [],
+  "Literals": [
+   " m/s from burns",
+   " m/s, under way"
+  ],
+  "Utf8": []
+ },
+ {
+  "Type": "KSA.VehicleMissionPlannerWindow+Window",
+  "Method": "SetSegmentTooltip",
+  "Fields": [],
+  "Literals": [
+   " m/s short",
+   " with the margin",
+   ", TWR ",
+   ", done"
+  ],
+  "Utf8": []
+ },
+ {
+  "Type": "KSA.VehicleMissionPlannerWindow+Window",
+  "Method": "DrawTimelineBar",
+  "Fields": [],
+  "Literals": [
+   ", counts in "
+  ],
+  "Utf8": []
+ },
+ {
+  "Type": "KSA.VehicleMissionPlannerWindow+Window",
+  "Method": "AppendTimelineLabel",
+  "Fields": [],
+  "Literals": [
+   "Wait for window"
   ],
   "Utf8": []
  }
