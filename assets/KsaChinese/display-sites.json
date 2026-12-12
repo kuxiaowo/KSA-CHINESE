@@ -15788,5 +15788,21 @@
    " each"
   ],
   "Utf8": []
+ },
+ {
+  "Type": "KSA.MapController",
+  "Method": "DrawCommsRows",
+  "Fields": [],
+  "Literals": [
+   "COMMS LINKS",
+   "COMMS PATHS",
+   "Draw each vehicle's range to a ground station around it, as dotted shells at half, nine tenths and all of its range, coloured as the links are. The flown vehicle's range needs vehicle control taken in the map. Needs the Require Signal rule.",
+   "Draw signal paths home. A link is green while it uses under half its range, yellow to 90%, and orange beyond, where it is about to drop. A vehicle without signal gets a dashed red line to the link it came closest to making. Needs the Require Signal rule.",
+   "Draw where the vehicle being flown can reach each ground station, as dotted shells at half, nine tenths and all of its range, coloured as the links are. Needs the Require Signal rule.",
+   "RANGES FOR",
+   "STATION RANGES",
+   "VEHICLE RANGES"
+  ],
+  "Utf8": []
  }
 ]
