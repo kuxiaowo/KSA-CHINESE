@@ -352,8 +352,8 @@ public static class ExpandedUiPatch
                 else if(helper.Name=="DrawButton"&&pars.Length==4&&pars[0].ParameterType==typeof(ImString)&&pars[1].ParameterType==typeof(Brutal.Numerics.byte4?))
                 {instruction.opcode=OpCodes.Call;instruction.operand=AccessTools.Method(typeof(ExpandedUi),nameof(ExpandedUi.HelperButton));}
             }
-            if (instruction.operand is MethodInfo shortfall && shortfall.DeclaringType == typeof(ZoneMission)
-                && shortfall.Name == nameof(ZoneMission.AppendShortBy))
+            if (instruction.operand is MethodInfo shortfall && shortfall.DeclaringType == typeof(ZoneVehicleMission)
+                && shortfall.Name == nameof(ZoneVehicleMission.AppendShortBy))
             {
                 instruction.opcode = OpCodes.Call;
                 instruction.operand = AccessTools.Method(typeof(LifeSupportLabelPatch), nameof(LifeSupportLabelPatch.AppendShortfall));
@@ -430,7 +430,7 @@ public static class ExpandedUiPatch
                 yield return new CodeInstruction(OpCodes.Call, AccessTools.Method(typeof(ExpandedUi), nameof(ExpandedUi.Text)));
                 continue;
             }
-            if (instruction.operand is MethodInfo firstSupply && firstSupply.DeclaringType == typeof(ZoneMission)
+            if (instruction.operand is MethodInfo firstSupply && firstSupply.DeclaringType == typeof(ZoneVehicleMission)
                 && firstSupply.Name == "get_FirstName")
                 yield return new CodeInstruction(OpCodes.Call, AccessTools.Method(typeof(ExpandedUi), nameof(ExpandedUi.Text)));
             if (instruction.operand is MethodInfo supply && supply.DeclaringType == typeof(LifeSupportForecast)

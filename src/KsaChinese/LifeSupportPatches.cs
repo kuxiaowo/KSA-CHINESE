@@ -8,7 +8,7 @@ public static class LifeSupportLabelPatch
 {
     // 5901 inlines the shortfall formatter in some UI callers. Replace those
     // display calls together so the title, shortfall and duration stay in sync.
-    public static void AppendShortfall(in ZoneMission mission, ref Core.SpanBuilder text)
+    public static void AppendShortfall(in ZoneVehicleMission mission, ref Core.SpanBuilder text)
     {
         text.Append(ExpandedUi.Text(mission.FirstName).AsSpan());
         text.Append(ExpandedUi.Text(" short by ").AsSpan());

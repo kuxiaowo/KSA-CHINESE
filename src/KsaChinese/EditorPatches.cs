@@ -101,7 +101,8 @@ public static class EditorWindowTitlePatch
 {
     public static IEnumerable<MethodBase> TargetMethods()
     {
-        yield return AccessTools.Method(typeof(ConsoleStyle), "BeginWindowCore");
+        foreach (var core in AccessTools.GetDeclaredMethods(typeof(ConsoleStyle)).Where(m => m.Name == "BeginWindowCore"))
+            yield return core;
         yield return AccessTools.Method(typeof(ConsoleStyle), "BeginModalCore");
     }
 

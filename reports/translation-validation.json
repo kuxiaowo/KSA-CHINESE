@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "ledger_rows": 7232,
+  "ledger_rows": 7248,
   "review_status_counts": {
-    "reviewed": 7101,
+    "reviewed": 7117,
     "defer": 49,
     "contextual": 2,
     "retired": 80
@@ -21,7 +21,7 @@
     "utility": 301,
     "gauges": 87,
     "scoped": 13,
-    "display": 2572,
+    "display": 2588,
     "content": 268,
     "history": 1319
   },
