@@ -194,6 +194,23 @@
    "Visual atmosphere height ",
    "Visual settings",
    "scattering data for '"
+  ],
+  "Utf8": [
+   "Absorption ratio",
+   "Altitude (km)",
+   "Atmosphere",
+   "Copy To Clipboard",
+   "Extent (km)",
+   "Intensity (km^-1)",
+   "Mie",
+   "Ozone",
+   "Phase asymmetry",
+   "Physical settings",
+   "Rayleigh",
+   "Scale Height (km)",
+   "Sea-level pressure (atm)",
+   "Tint",
+   "Visual settings"
   ]
  },
  {
@@ -219,7 +236,12 @@
    "Radiation Life:",
    "Total radiation dose the electronics have taken, in grays of silicon. The core fails for good at its tolerance.\n\nConverted from the sieverts a kitten would take here: the weighting for harm to living tissue is taken out (protons count half, cosmic rays 0.4, electrons in full), then scaled by 0.8 because silicon absorbs a little less energy than tissue."
   ],
-  "Literals": [],
+  "Literals": [
+   " of ",
+   "Failed",
+   "Over 100 years",
+   "Radiation Dose:"
+  ],
   "Direct": [
    " of ",
    "Failed",
@@ -241,6 +263,10 @@
    "Charge Stored:"
   ],
   "Literals": [
+   "Battery Capacity:",
+   "Charge Stored:"
+  ],
+  "Utf8": [
    "Battery Capacity:",
    "Charge Stored:"
   ]
@@ -272,6 +298,12 @@
    "Generate Maps",
    "ID",
    "Mapping:"
+  ],
+  "Utf8": [
+   "Biome",
+   "Generate Maps",
+   "ID",
+   "Mapping:"
   ]
  },
  {
@@ -286,6 +318,11 @@
    "Invalid file path.",
    "Kernel Size",
    "Load"
+  ],
+  "Utf8": [
+   "Invalid file path.",
+   "Kernel Size",
+   "Load"
   ]
  },
  {
@@ -295,6 +332,9 @@
    "Planet Biome Exporter"
   ],
   "Literals": [
+   "Planet Biome Exporter"
+  ],
+  "Utf8": [
    "Planet Biome Exporter"
   ]
  },
@@ -343,6 +383,20 @@
    "Secs##Time",
    "Time",
    "Time To"
+  ],
+  "Utf8": [
+   "Add/Del Period",
+   "Delta-V",
+   "Departure Normal",
+   "Departure Outward",
+   "Departure Prograde",
+   "Game Time",
+   "Multiplier",
+   "Normal",
+   "Outward",
+   "Prograde",
+   "Time",
+   "Time To"
   ]
  },
  {
@@ -370,6 +424,13 @@
    "MeanAnomaly",
    "StartTime",
    "TrueAnomaly"
+  ],
+  "Utf8": [
+   "Delta-V",
+   "EccentricAnomaly",
+   "MeanAnomaly",
+   "StartTime",
+   "TrueAnomaly"
   ]
  },
  {
@@ -385,6 +446,9 @@
    "Burn FlightPlan Expires at:",
    "Burn###Burn",
    "Patch '"
+  ],
+  "Utf8": [
+   "Burn FlightPlan Expires at:"
   ]
  },
  {
@@ -428,6 +492,22 @@
    "LastGrabbedGizmo",
    "MousePos",
    "None",
+   "Normal",
+   "Outward",
+   "Prograde",
+   "Time Until"
+  ],
+  "Utf8": [
+   "BurnVelocity [ORB]",
+   "DeltaV [VLF]",
+   "GameTime",
+   "Gizmo",
+   "GrabbedGizmo",
+   "GrabbedGizmoIndex",
+   "HighlightedGizmo",
+   "HighlightedGizmoIndex",
+   "LastGrabbedGizmo",
+   "MousePos",
    "Normal",
    "Outward",
    "Prograde",
@@ -487,6 +567,13 @@
    "At Descending Node",
    "At Periapsis",
    "Delete Burn"
+  ],
+  "Utf8": [
+   "At Apoapsis",
+   "At Ascending Node",
+   "At Descending Node",
+   "At Periapsis",
+   "Delete Burn"
   ]
  },
  {
@@ -499,6 +586,12 @@
    "Warp To Here"
   ],
   "Literals": [
+   "Circularize",
+   "Manual",
+   "Match Target Plane",
+   "Warp To Here"
+  ],
+  "Utf8": [
    "Warp To Here"
   ]
  },
@@ -520,6 +613,9 @@
    " Departure]",
    "A departure burn must be the first burn. Delete other burns to enable.",
    "Create Burn ["
+  ],
+  "Utf8": [
+   "A departure burn must be the first burn. Delete other burns to enable."
   ]
  },
  {
@@ -1071,7 +1167,9 @@
    "Vessels"
   ],
   "Literals": [
+   " / ~",
    " Reported usage and budget: ~",
+   "CONFIGURATION",
    "Cascaded Shadows",
    "Casters",
    "Enable Shadows",
@@ -1096,7 +1194,33 @@
    "Vehicle",
    "Vessels"
   ],
-  "Utf8Controls": []
+  "Utf8Controls": [],
+  "Utf8": [
+   "Cascade Count",
+   "Cascaded Shadows",
+   "Casters",
+   "Enable Shadows",
+   "Enabled",
+   "Filter",
+   "Game Type",
+   "Life Support",
+   "Light System",
+   "Location",
+   "Parts",
+   "Radiation",
+   "Require Signal",
+   "Select System",
+   "Shadows",
+   "Starting Situation",
+   "System",
+   "Terrain",
+   "Texture Streaming",
+   "Textures",
+   "Thumbnails",
+   "Type",
+   "Vehicle",
+   "Vessels"
+  ]
  },
  {
   "Type": "KSA.CrewAssignmentWindow",
@@ -1130,7 +1254,9 @@
   "Fields": [
    " (EVA)"
   ],
-  "Literals": [],
+  "Literals": [
+   " (EVA)"
+  ],
   "Direct": [
    " (EVA)"
   ]
@@ -1141,7 +1267,9 @@
   "Fields": [
    "Back to "
   ],
-  "Literals": [],
+  "Literals": [
+   "Back to "
+  ],
   "Direct": [
    "Back to "
   ]
@@ -1291,7 +1419,9 @@
   "Fields": [
    " in reserve"
   ],
-  "Literals": [],
+  "Literals": [
+   " in reserve"
+  ],
   "Direct": [
    " in reserve"
   ]
@@ -1299,7 +1429,9 @@
  {
   "Type": "KSA.CrewPortraitPanel",
   "Method": "AppendSuitSupply",
-  "Literals": [],
+  "Literals": [
+   "breathing outside air"
+  ],
   "Fields": [
    "breathing outside air"
   ],
@@ -1315,7 +1447,8 @@
    "MOVE"
   ],
   "Literals": [
-   "EVA"
+   "EVA",
+   "MOVE"
   ]
  },
  {
@@ -1359,7 +1492,9 @@
    "Breathing External Air",
    "Breathing outside air"
   ],
-  "Literals": [],
+  "Literals": [
+   "Breathing outside air"
+  ],
   "Direct": [
    "Breathing outside air",
    "Suit: "
@@ -1400,7 +1535,12 @@
    "Air ",
    "Oxygen "
   ],
-  "Literals": [],
+  "Literals": [
+   " CO₂ canister",
+   " CO₂ canisters",
+   " meals, ",
+   "Air "
+  ],
   "Direct": [
    "\nCO₂ Scrubber ",
    "\nCarrying ",
@@ -1978,21 +2118,79 @@
    "parts"
   ],
   "Utf8": [
+   " -> Flow separation severity",
+   "A property that defines how a gas behaves thermodynamically; lower is better.",
    "A small secondary rocket engine drives high-power propellant pumps with its exhaust gas. This gas is dumped overboard at the cost of some specific impulse.",
+   "Ambient pressure at which optimum exhaust gas expansion occurs.",
+   "Atmospheric Nozzle?",
+   "Chamber Pressure:",
+   "Characteristic Velocity",
+   "Characteristic velocity is a measure of combustion efficiency independent of the nozzle; higher is better.",
+   "Combustion Pressure",
+   "Combustion Products",
+   "Combustion Temperature",
+   "Combustion products are the exhaust gases that result from burning the propellants in the combustor.",
+   "Copy XML to Clipboard",
+   "Core Temperature:",
+   "Design Parameters",
+   "Design this engine for atmospheric or vacuum operation.",
    "Detailed options for the propellant feed system.",
    "Engine Cycle",
+   "Engine Designer",
+   "Exhaust Pressure:",
+   "Exit Pressure",
+   "Exit Temperature",
+   "Expansion Efficiency:",
+   "Flow Efficiency:",
+   "Flow separation occurs when exhaust pressure is significantly lower than ambient pressure. While separated, turbulence and shock waves form in the nozzle which can cause severe damage.",
    "Gas Generator",
+   "HINT: CTRL+LeftClick a slider to type in a precise value.",
    "Injector Feed Pressure",
+   "Mass per each mole (a number of molecules) of the combustion products. Specific impluse is very strongly affected by molar mass; lower is better.",
+   "Maximum thrust produced at sea level (1013.25 mbar).",
+   "Maximum thrust produced at the optimum expansion pressure.",
+   "Maximum thrust produced in a pure vacuum.",
    "Method by which propellant(s) are delivered to the engine.",
    "Mixture Ratio",
+   "Mixture Ratio:",
+   "Molar Mass",
+   "Nozzle Area Ratio:",
+   "Nozzle Exit Diameter:",
    "Nozzle(s)",
+   "Optimum Expansion",
+   "Optimum Expansion Pressure",
+   "Optimum expansion occurs when nozzle exhaust pressure equals the ambient pressure. In this regime, exhaust flows almost directly away from the nozzle without spreading out.",
+   "Other Data",
+   "Performance Data",
+   "Pressure at which the combustion products exit the combustor.",
+   "Pressure at which the propellants are burned.",
    "Pump",
    "Pump Discharge Pressure",
    "Pump Power",
+   "Reaction",
+   "Reaction ID",
+   "Reset to Defaults",
+   "Specific Heat Ratio",
+   "Specific Impulse (Optimum Expansion)",
+   "Specific Impulse (Sea Level)",
+   "Specific Impulse (Vacuum)",
+   "Specific impulse metric at sea level (1013.25 mbar). Specific impulse is a measure of propellant efficiency; higher is better.",
+   "Specific impulse metric at the optimum expansion pressure. Specific impulse is a measure of propellant efficiency; higher is better.",
+   "Specific impulse metric in a pure vacuum. Specific impulse is a measure of propellant efficiency; higher is better.",
+   "Storage Density",
+   "Storage Temperature",
+   "Temperature at which the combustion products exit the combustor. Specific impulse is very strongly affected by this temperature; higher is better.",
+   "Temperature at which the propellants are burned.",
    "The engine is fed by high pressure in the propellant tanks, which are very simple but can become very heavy.",
    "The feed system is not modeled.",
+   "The propellant(s) which this engine burns.",
+   "Thermal Efficiency:",
+   "Thrust (Optimum Expansion)",
+   "Thrust (Sea Level)",
+   "Thrust (Vacuum)",
    "Thrust Chamber",
-   "Turbine power shortfall"
+   "Turbine power shortfall",
+   "XML Tree"
   ],
   "Direct": [
    "How far above chamber pressure the propellant must be delivered to ensure stable flow, as a fraction of chamber pressure. Realistic values: 40-80%.",
@@ -2009,8 +2207,10 @@
   "Fields": [],
   "Literals": [],
   "Utf8": [
+   "Mass Flow Rate",
    "Mixture Ratio",
    "Nozzle(s)",
+   "The ratio of the nozzle exit area to the nozzle throat area.",
    "Turbine Inlet Temperature",
    "Turbine Outlet Pressure",
    "Turbine Outlet Temperature"
@@ -2991,6 +3191,21 @@
    "Sprint",
    "Unlock Cursor",
    "Vertical"
+  ],
+  "Utf8": [
+   "Fast / Slow",
+   "Free Look",
+   "LAlt",
+   "LMouse",
+   "Mouse Scroll",
+   "Movement",
+   "Orbit Camera",
+   "RMouse",
+   "Roll",
+   "Speed Control",
+   "Sprint",
+   "Unlock Cursor",
+   "Vertical"
   ]
  },
  {
@@ -3695,11 +3910,22 @@
    "Unlimited"
   ],
   "Literals": [
+   "Brightest the display can show. Highlights roll off towards this, so set it to the display's rated peak.",
+   "Brightness of sunlit surfaces like clouds and terrain. Can sit above UI Brightness so the world stands out from the UI, highlights like the sun go brighter still.",
+   "Brightness of white UI. Match it to the system's SDR content brightness so the game sits alongside other windows.",
    "CAMERA AND FRAME",
    "DISPLAY",
+   "Global Scale of Hud elements",
+   "How HDR frames are sent to the screen. Auto uses HDR10 where the screen offers it, otherwise scRGB. A format the screen doesn't offer falls back to the other. This screen offers HDR10 only.",
+   "How HDR frames are sent to the screen. Auto uses HDR10 where the screen offers it, otherwise scRGB. A format the screen doesn't offer falls back to the other. This screen offers scRGB and HDR10.",
+   "How HDR frames are sent to the screen. Auto uses HDR10 where the screen offers it, otherwise scRGB. A format the screen doesn't offer falls back to the other. This screen offers scRGB only.",
+   "Monitor the fullscreen and borderless modes cover, listed with each screen's name and resolution. A windowed window is moved by dragging it.",
    "OUTPUT",
+   "Presents in HDR on this screen. The scene always uses the GT7 tonemapper in HDR, the Tonemapper setting only applies to SDR.",
    "SETTINGS",
    "Settings",
+   "This should generally be set to only a portion of the number CPU cores your system has.",
+   "UI text size. Windows, widgets and tooltips scale with it.",
    "Unlimited"
   ],
   "Direct": [
@@ -3826,6 +4052,19 @@
    "Reset",
    "Resizing",
    "Selected"
+  ],
+  "Utf8": [
+   "Always on top",
+   "Detached",
+   "Enabled",
+   "Interacting",
+   "Lock",
+   "NeedsResize",
+   "OffsetUv",
+   "Reset",
+   "Resizing",
+   "Selected",
+   "SizeUv"
   ]
  },
  {
@@ -3898,6 +4137,9 @@
   ],
   "Literals": [
    "Align Selected to"
+  ],
+  "Utf8": [
+   "Align Selected to"
   ]
  },
  {
@@ -3910,6 +4152,9 @@
   ],
   "Literals": [
    "GaugeBundle",
+   "~GaugeBundle"
+  ],
+  "Utf8": [
    "~GaugeBundle"
   ]
  },
@@ -3930,6 +4175,12 @@
    "Add",
    "Component",
    "Copy XML"
+  ],
+  "Utf8": [
+   "Add",
+   "Copy XML",
+   "Snap Anchor",
+   "Snap Pivot"
   ]
  },
  {
@@ -3963,6 +4214,16 @@
    "Fit to Canvas",
    "Paste Rect",
    "Stretch to Canvas"
+  ],
+  "Utf8": [
+   "Center All Selected to Canvas",
+   "Center to Canvas",
+   "Copy XML",
+   "Fit to Canvas",
+   "Paste Rect",
+   "Snap Anchor",
+   "Snap Pivot",
+   "Stretch to Canvas"
   ]
  },
  {
@@ -3982,6 +4243,10 @@
    "Label"
   ],
   "Literals": [
+   "GaugeBundle",
+   "ImGaugeWindow"
+  ],
+  "Utf8": [
    "GaugeBundle",
    "ImGaugeWindow"
   ]
@@ -4007,6 +4272,22 @@
    "Stretch to Canvas"
   ],
   "Literals": [
+   "Center All Selected to Canvas",
+   "Center to Canvas",
+   "Copy",
+   "Delete",
+   "Duplicate",
+   "Fit to Canvas",
+   "Move Down",
+   "Move Up",
+   "Paste Transform",
+   "Paste Transform to All Selected",
+   "Position Only",
+   "Size & Position",
+   "Size Only",
+   "Stretch to Canvas"
+  ],
+  "Utf8": [
    "Center All Selected to Canvas",
    "Center to Canvas",
    "Copy",
@@ -4122,6 +4403,10 @@
   ],
   "Literals": [
    "Rounding"
+  ],
+  "Utf8": [
+   "Color",
+   "Rounding"
   ]
  },
  {
@@ -4152,6 +4437,11 @@
   ],
   "Literals": [
    "Label"
+  ],
+  "Utf8": [
+   "ActiveColor",
+   "IdleColor",
+   "Label"
   ]
  },
  {
@@ -4178,6 +4468,17 @@
    "Id",
    "Locked",
    "RenderResolution: "
+  ],
+  "Utf8": [
+   "AlwaysOnTop",
+   "Anchor",
+   "Canvas",
+   "DisplayName",
+   "Id",
+   "Locked",
+   "Offset",
+   "Pivot",
+   "Size"
   ]
  },
  {
@@ -4190,6 +4491,13 @@
    "TextScale"
   ],
   "Literals": [
+   "TextScale"
+  ],
+  "Utf8": [
+   "BackColor",
+   "BindingType",
+   "DisabledColor",
+   "TextColor",
    "TextScale"
   ]
  },
@@ -4223,6 +4531,18 @@
    "Standalone",
    "Standalone components are not consolidated into a single bundle with other gauge components. Disabling this option will reduce performance of the component if there are multiple of them in the same canvas.",
    "Vertex"
+  ],
+  "Utf8": [
+   "Anchor",
+   "Component",
+   "Fragment",
+   "Name",
+   "Offset",
+   "Pivot",
+   "Size",
+   "Standalone",
+   "Standalone components are not consolidated into a single bundle with other gauge components. Disabling this option will reduce performance of the component if there are multiple of them in the same canvas.",
+   "Vertex"
   ]
  },
  {
@@ -4234,6 +4554,10 @@
   ],
   "Literals": [
    "Border"
+  ],
+  "Utf8": [
+   "Border",
+   "BorderColor"
   ]
  },
  {
@@ -4243,6 +4567,9 @@
    "Label"
   ],
   "Literals": [
+   "Label"
+  ],
+  "Utf8": [
    "Label"
   ]
  },
@@ -4258,6 +4585,11 @@
    "Rect",
    "Selection lost (rect not found in component).",
    "Type"
+  ],
+  "Utf8": [
+   "Rect",
+   "Selection lost (rect not found in component).",
+   "Type"
   ]
  },
  {
@@ -4268,6 +4600,9 @@
   ],
   "Literals": [
    "X,Y,W,H"
+  ],
+  "Utf8": [
+   "X,Y,W,H"
   ]
  },
  {
@@ -4277,6 +4612,9 @@
    "(null)"
   ],
   "Literals": [
+   "(null)"
+  ],
+  "Utf8": [
    "(null)"
   ]
  },
@@ -4347,6 +4685,10 @@
    "No",
    "Producing:",
    "Yes"
+  ],
+  "Utf8": [
+   "Generator Active:",
+   "Producing:"
   ]
  },
  {
@@ -4370,8 +4712,20 @@
    "Ecotype Parameters",
    "Ecotypes",
    "Min Shadow Texel Radius",
+   "No Ecotype Selected",
    "No ground clutter for this planet.",
    "Selected Ecotype:"
+  ],
+  "Utf8": [
+   "Destroy Energy Per Kg",
+   "Displace Energy Per Kg",
+   "Draw Colliders",
+   "Ecotype Parameters",
+   "Ecotypes",
+   "Min Shadow Texel Radius",
+   "No ground clutter for this planet.",
+   "Selected Ecotype:",
+   "VRAM total"
   ]
  },
  {
@@ -4381,6 +4735,9 @@
    "No ground track available for this vehicle."
   ],
   "Literals": [
+   "No ground track available for this vehicle."
+  ],
+  "Utf8": [
    "No ground track available for this vehicle."
   ]
  },
@@ -4414,6 +4771,9 @@
   ],
   "Literals": [
    "The listed action will toggle this window open and closed."
+  ],
+  "Utf8": [
+   "The listed action will toggle this window open and closed."
   ]
  },
  {
@@ -4431,6 +4791,15 @@
   "Literals": [
    "Lighting Mode",
    "Map Mode"
+  ],
+  "Utf8": [
+   "Flight Path",
+   "Lat/Lon Lines",
+   "Lighting Mode",
+   "Locations",
+   "Map Mode",
+   "Subsolar Point",
+   "Terminator"
   ]
  },
  {
@@ -4442,7 +4811,12 @@
    " meal",
    " meals"
   ],
-  "Literals": [],
+  "Literals": [
+   " canister",
+   " canisters",
+   " meal",
+   " meals"
+  ],
   "Direct": [
    " canister",
    " canisters",
@@ -4459,6 +4833,11 @@
    "Meals:"
   ],
   "Literals": [
+   "CO₂ Canisters:",
+   "Habitable Volume:",
+   "Meals:"
+  ],
+  "Utf8": [
    "CO₂ Canisters:",
    "Habitable Volume:",
    "Meals:"
@@ -5536,6 +5915,12 @@
   "Literals": [
    "Default",
    "Manage Layouts",
+   "SAVE LAYOUT",
+   "Save Current Layout",
+   "Set Current as Default"
+  ],
+  "Utf8": [
+   "Manage Layouts",
    "Save Current Layout",
    "Set Current as Default"
   ]
@@ -5639,8 +6024,13 @@
    "Food Left:",
    "Habitat Zone:",
    "Kittens In Zone:",
+   "Lasts ",
+   "Life Support",
+   "No crew",
+   "Out · ",
    "Scrubbing Left:",
    "Water Left:",
+   "Zone ",
    "Zone Lead:"
   ],
   "Direct": [
@@ -5649,6 +6039,9 @@
    "Out · ",
    "This part",
    "Zone "
+  ],
+  "Utf8": [
+   "Zone Lead:"
   ]
  },
  {
@@ -6350,6 +6743,11 @@
    "Capture Radius:",
    "Collecting:",
    "Scoop Field"
+  ],
+  "Utf8": [
+   "Capture Radius:",
+   "Collecting:",
+   "Scoop Field"
   ]
  },
  {
@@ -6359,6 +6757,9 @@
    "Mesh Deformation Editor"
   ],
   "Literals": [
+   "Mesh Deformation Editor"
+  ],
+  "Utf8": [
    "Mesh Deformation Editor"
   ]
  },
@@ -6474,6 +6875,40 @@
    "The fixed radius that 'part radius influence' lerps toward at 0. Unused at influence 1.",
    "Visualisation",
    "What the 'x radius' fractions above are fractions of. 1 = the part's own radius, so dents scale with whatever they land on. 0 = the fixed reference radius, so a given impact leaves the same size dent on a strut as on a tank. Between the two lerps."
+  ],
+  "Utf8": [
+   "'Dropped' means a hit arrived with no slope budget left where it landed.",
+   "A dent at the current depth and radius settings, at a random point on a random dentable part's bounds, pushed toward its centre. Bypasses the contact path, so it lands on parts that have no collider too.",
+   "Add test dent",
+   "Chord factor",
+   "Clear all dents",
+   "Controlled vehicle",
+   "Counters",
+   "Depth at crash tolerance",
+   "Depth scale",
+   "Discretisation guard",
+   "Draw dent footprints",
+   "Every dent on every vehicle in view, from the same vehicle-space dents the shader reads. Cyan ring = footprint radius on the surface, blue closes the sphere, orange spike = push direction with the dent's depth as its length. Stays on with this window closed, but hides with the rest of the UI.",
+   "Field",
+   "Graphics setting 'Impact Dents' is off: parts render undented",
+   "Impact -> dent",
+   "Impact dents",
+   "Master switch for gameplay dents. The graphics setting 'Impact Dents' must also be on for parts to render dented.",
+   "Max dent depth",
+   "Max radius",
+   "Max slope",
+   "Min gap",
+   "Min inward component",
+   "Min radius",
+   "No controlled vehicle",
+   "Off: slope budget only. Thin, coarsely-meshed walls may show chords crossing.",
+   "Part radius influence",
+   "Pressure threshold",
+   "Radius scale",
+   "Reference radius",
+   "Removes every dent on the controlled vehicle.",
+   "Reset counters",
+   "Visualisation"
   ]
  },
  {
@@ -7105,6 +7540,9 @@
    "Reaction",
    "Stack Invalid",
    "Tank '"
+  ],
+  "Utf8": [
+   "Inert Mass"
   ]
  },
  {
@@ -7132,6 +7570,9 @@
   ],
   "Literals": [
    "Flight",
+   "Open Details"
+  ],
+  "Utf8": [
    "Open Details"
   ]
  },
@@ -7312,6 +7753,10 @@
    "Total Battery Charge:",
    "X Battery '",
    "X Tank '"
+  ],
+  "Utf8": [
+   "Total Battery Capacity:",
+   "Total Battery Charge:"
   ]
  },
  {
@@ -7328,6 +7773,10 @@
    "Number Tanks",
    "RESOURCES",
    "Resources"
+  ],
+  "Utf8": [
+   "Number Batteries",
+   "Number Tanks"
   ]
  },
  {
@@ -7389,6 +7838,49 @@
    "Velocity Shift"
   ],
   "Literals": [
+   "Alpha Envelope",
+   "Alpha Envelope End",
+   "Alpha Envelope Peak",
+   "Alpha Envelope Peak At",
+   "Alpha Envelope Start",
+   "Angular Velocity",
+   "Color",
+   "Color Shift",
+   "Color Stops",
+   "Color Stops End",
+   "Color Stops Mid",
+   "Color Stops Mid At",
+   "Color Stops Start",
+   "Density",
+   "Drag",
+   "Emitter",
+   "Emitter Extents",
+   "Emitter Extra",
+   "Emitter Shape",
+   "Emitter Size",
+   "Envelope",
+   "Force",
+   "Lifespan (min/max)",
+   "Max Particles",
+   "Mesh Id",
+   "Particle",
+   "Particle Extra",
+   "Renderer",
+   "Scale Envelope",
+   "Scale Envelope End",
+   "Scale Envelope Peak",
+   "Scale Envelope Peak At",
+   "Scale Envelope Start",
+   "Size (min/max)",
+   "Spawn Duration",
+   "Spawn Logic",
+   "Spawn Mode",
+   "Spawn Rate",
+   "Updaters",
+   "Velocity",
+   "Velocity Shift"
+  ],
+  "Utf8": [
    "Alpha Envelope",
    "Alpha Envelope End",
    "Alpha Envelope Peak",
@@ -7559,6 +8051,39 @@
    "Time SOI Encountered",
    "Time To Closest Approach",
    "Time To Encounter"
+  ],
+  "Utf8": [
+   "Apoapsis",
+   "ArgumentOfPeriapsis",
+   "Closest Approach Body",
+   "Closest Approach Distance",
+   "Closest Approaches",
+   "Draw Degrees",
+   "Draw Relative",
+   "Eccentricity",
+   "Encounter",
+   "Encounter Distance",
+   "Encountered Body",
+   "End Transition",
+   "EndMeanAnomaly",
+   "EndTime",
+   "EndTrueAnomaly",
+   "Hide Orbit",
+   "Inclination",
+   "LongitudeOfAscendingNode",
+   "Patch Orbit",
+   "Periapsis",
+   "Period",
+   "PrimaryBody",
+   "SemiMajorAxis",
+   "SemiMinorAxis",
+   "Start Transition",
+   "StartMeanAnomaly",
+   "StartTime",
+   "StartTrueAnomaly",
+   "Time SOI Encountered",
+   "Time To Closest Approach",
+   "Time To Encounter"
   ]
  },
  {
@@ -7590,6 +8115,20 @@
    "Est. impact with: ",
    "Impact with: ",
    "Pe",
+   "Unknown",
+   "aN",
+   "dN"
+  ],
+  "Utf8": [
+   "Arrive from",
+   "Cutoff",
+   "Encounter",
+   "Escape",
+   "Escape to",
+   "Escaping to",
+   "Ignition",
+   "Pe",
+   "Staging",
    "aN",
    "dN"
   ]
@@ -7628,6 +8167,20 @@
    "Steps",
    "Time",
    "Verlet Steps"
+  ],
+  "Utf8": [
+   "FC Wake Requests",
+   "Free Cap",
+   "Last Timestep",
+   "Max Dt In",
+   "Min Dt",
+   "Per second of real time:",
+   "RK8 Steps",
+   "Situation",
+   "Spin Arc Limit",
+   "Step Range",
+   "Steps",
+   "Verlet Steps"
   ]
  },
  {
@@ -7642,6 +8195,9 @@
   "Literals": [
    "Export",
    "VRAM Required: "
+  ],
+  "Utf8": [
+   "Export"
   ]
  },
  {
@@ -7666,6 +8222,15 @@
    "Map Type",
    "View",
    "Viewport Resolution"
+  ],
+  "Utf8": [
+   "Cubemap Face",
+   "Day-Night Cycle",
+   "Export Resolution",
+   "Map Layout",
+   "Map Type",
+   "View",
+   "Viewport Resolution"
   ]
  },
  {
@@ -7677,6 +8242,9 @@
    "Surface Map"
   ],
   "Literals": [
+   "Planet Map Exporter"
+  ],
+  "Utf8": [
    "Planet Map Exporter"
   ]
  },
@@ -7768,6 +8336,45 @@
    "Tessellation",
    "Wireframe",
    "[Biome not configured]"
+  ],
+  "Utf8": [
+   "BVH Debug",
+   "Base Gradient Strength",
+   "Biome Blend Strength",
+   "Biomes",
+   "Compute Tessellation",
+   "Debug",
+   "Debug Mode",
+   "Detail Fade End Distance (Km)",
+   "Detail Fade Start Distance (Km)",
+   "Diffuse Scale",
+   "Displacement Scale",
+   "Edge Length (px)",
+   "Factor",
+   "General Settings",
+   "Ground Clutter",
+   "Ground Clutter generation is disabled in the graphics settings.",
+   "Hapke Mean Albedo",
+   "Material Texture Tiling",
+   "Material Tiling",
+   "Maximum Height (m)",
+   "Mean Slope Roughness (deg)",
+   "Minimum Height (m)",
+   "No BVH available - your device is using raytracing instead.",
+   "No BVH available for ground clutter generation.",
+   "No system loaded",
+   "Normal Scale",
+   "Procedural Modifiers",
+   "Range (m)",
+   "Show Biome Exporter",
+   "Show Planet Exporter",
+   "Slope Blend Bias",
+   "Slope Blend Contrast",
+   "Slope Blend Strength",
+   "Terrain Editor",
+   "Tessellation",
+   "Wireframe",
+   "[Biome not configured]"
   ]
  },
  {
@@ -7790,6 +8397,15 @@
    "Join radius fraction",
    "Largest group",
    "Split radius fraction"
+  ],
+  "Utf8": [
+   "Emitter groups",
+   "Group cursors",
+   "Group segments/frame",
+   "Grouped emitters",
+   "Join radius fraction",
+   "Largest group",
+   "Split radius fraction"
   ]
  },
  {
@@ -7799,6 +8415,9 @@
    "expansionTime"
   ],
   "Literals": [
+   "expansionTime"
+  ],
+  "Utf8": [
    "expansionTime"
   ]
  },
@@ -7886,6 +8505,47 @@
    "Wind",
    "Wind noise scale",
    "Wind speed"
+  ],
+  "Utf8": [
+   "Active emitters",
+   "Altitude multiplier",
+   "Angle threshold",
+   "Configured emitters",
+   "Controls",
+   "Emission heat exponent",
+   "Emitter Grouping",
+   "Enabled",
+   "Forced level (-1 automatic)",
+   "Heat commits per glow",
+   "Heat merge tolerance",
+   "Individual overlap fraction",
+   "Initial min distance",
+   "LOD selected segments",
+   "Max segment length",
+   "Maximum automatic level",
+   "Maximum fade error",
+   "Merge distance (spacings)",
+   "Merge spacing fraction",
+   "Min expanded segment length",
+   "Min maintenance junctions/frame",
+   "Minimum distance",
+   "Pixel error",
+   "Plume Trails",
+   "Property commit delta",
+   "Reset",
+   "Same-altitude multiplier",
+   "Segment Creation",
+   "Segment LOD",
+   "Segments",
+   "Segments saved by merging",
+   "Shadow map selected segments",
+   "Status",
+   "Vertex Motion",
+   "Volumetric Rendering",
+   "Volumetric renderer",
+   "Wind",
+   "Wind noise scale",
+   "Wind speed"
   ]
  },
  {
@@ -7921,7 +8581,12 @@
    "Out of power",
    "Power Left:"
   ],
-  "Literals": [],
+  "Literals": [
+   "Charging",
+   "No battery",
+   "Not draining",
+   "Out of power"
+  ],
   "Direct": [
    "Charging",
    "No battery",
@@ -7952,15 +8617,24 @@
   ],
   "Literals": [
    "Consuming:",
+   "Failed",
    "Light Switch",
    "No",
+   "No power",
+   "Off",
+   "On",
    "Power Consumption Active:",
+   "Rebooting",
+   "Standby",
+   "Storm standby",
    "Yes"
   ],
   "Utf8": [
    "Consuming:",
+   "Light Switch",
    "Power Consumption Active:",
-   "Power:"
+   "Power:",
+   "Relaying:"
   ],
   "Direct": [
    "Failed",
@@ -7985,7 +8659,11 @@
   ],
   "Literals": [],
   "Utf8": [
+   "Auto stands by, drawing no power, while a crewed pod or another probe core flies the vehicle, and takes over when nothing else can.",
    "Auto stands by, drawing no power, while a crewed pod or another probe core flies the vessel, and takes over when nothing else can.",
+   "Power Switch",
+   "Standby In Storms",
+   "Stands by, drawing no power, while a radiation storm of S1 or worse is under way at the vehicle, as the Space Weather window shows it. On standby the core takes no upsets and half the dose, but cannot fly the vehicle unless something else can.",
    "Stands by, drawing no power, while a radiation storm of S1 or worse is under way at the vessel, as the Space Weather window shows it. On standby the core takes no upsets and half the dose, but cannot fly the vessel unless something else can."
   ]
  },
@@ -8142,6 +8820,12 @@
    "Filled lines",
    "Flame graph",
    "How a single frame was spent, nested by call depth."
+  ],
+  "Utf8": [
+   "Every frame as stacked bands, one per top-level zone - shows which zone is growing or spiking over time.",
+   "Filled lines",
+   "Flame graph",
+   "How a single frame was spent, nested by call depth."
   ]
  },
  {
@@ -8151,6 +8835,9 @@
    "Jobs"
   ],
   "Literals": [
+   "Jobs"
+  ],
+  "Utf8": [
    "Jobs"
   ]
  },
@@ -8167,6 +8854,9 @@
    "  awaiting ",
    ", dropped ",
    "Captures waiting on the driver, and any abandoned because their query pool was reused first."
+  ],
+  "Utf8": [
+   "Captures waiting on the driver, and any abandoned because their query pool was reused first."
   ]
  },
  {
@@ -8179,6 +8869,9 @@
   ],
   "Literals": [
    " jobs    start latency ",
+   "No jobs queued on this runner"
+  ],
+  "Utf8": [
    "No jobs queued on this runner"
   ]
  },
@@ -8200,6 +8893,19 @@
    "Which zone caused an intermittent spike, and whether zones spike together."
   ],
   "Literals": [
+   "Breakdown",
+   "Frame time distribution; two peaks mean stutter an average would hide.",
+   "Frame tree",
+   "Heatmap",
+   "Histogram",
+   "No frame captured yet.",
+   "One frame's exact zone timings as an expandable call tree.",
+   "Per-zone aggregates over the retained frames; find what is consistently expensive.",
+   "Statistics",
+   "What a frame spent its time on, zone by zone.",
+   "Which zone caused an intermittent spike, and whether zones spike together."
+  ],
+  "Utf8": [
    "Breakdown",
    "Frame time distribution; two peaks mean stutter an average would hide.",
    "Frame tree",
@@ -8247,6 +8953,9 @@
   "Literals": [
    "Caught a spike: ",
    "Dismiss"
+  ],
+  "Utf8": [
+   "Dismiss"
   ]
  },
  {
@@ -8267,6 +8976,19 @@
    "off (per frame)"
   ],
   "Literals": [
+   "Budget",
+   "Catch spikes",
+   "Disabled while paused: a pinned frame always shows its own value.",
+   "Frame time budget; frames that run past it are called out in the plots.",
+   "Group frames into windows of this length and plot the mean of each. Off plots every frame.",
+   "Pause",
+   "Pause and pin a frame automatically when it runs past the spike threshold.",
+   "Resume",
+   "Smooth",
+   "Spike threshold, as a multiple of the rolling median frame time.",
+   "off (per frame)"
+  ],
+  "Utf8": [
    "Budget",
    "Catch spikes",
    "Disabled while paused: a pinned frame always shows its own value.",
@@ -8307,6 +9029,10 @@
    "Query detailed statistics",
    "VMA total: ",
    "device local: used "
+  ],
+  "Utf8": [
+   "(VK_EXT_memory_budget unavailable: VMA estimates)",
+   "Query detailed statistics"
   ]
  },
  {
@@ -8456,7 +9182,9 @@
    "Radiation dose rate here, unshielded, in millisieverts per hour.",
    "Radiation dose rate here, unshielded, in sieverts per hour."
   ],
-  "Literals": []
+  "Literals": [
+   "A legacy window, move contents to other windows"
+  ]
  },
  {
   "Type": "KSA.Program",
@@ -8670,6 +9398,124 @@
   "Utf8Controls": [
    "Crew Clock",
    "EVA Supplies"
+  ],
+  "Utf8": [
+   "Add Camera",
+   "Auto Warp",
+   "Bodies",
+   "Build New Vehicle",
+   "Celestial Info",
+   "Celestial Names",
+   "Check for Update",
+   "Comets",
+   "Context Assignments",
+   "Crew Assignment",
+   "Crew Clock",
+   "Debug",
+   "Debug Mode",
+   "Destination Markers",
+   "Destinations",
+   "Draw Aerodynamics",
+   "Draw Colliders",
+   "Draw Part Axes",
+   "EVA Supplies",
+   "Editor",
+   "Editor Toggle",
+   "Exit Editor",
+   "Exit Game",
+   "File",
+   "Flight Plan",
+   "Flight Plans",
+   "Follow Terrain",
+   "Frame Statistics",
+   "Free Camera",
+   "Gauge UI",
+   "Ground Track",
+   "HUD",
+   "Hierarchy",
+   "Hold alt to multiselect",
+   "Inspector",
+   "Kitten Roster",
+   "Kitten Tuning",
+   "Launch Existing Vehicle",
+   "Life Support",
+   "Lighting",
+   "Manifest",
+   "Map Camera",
+   "Menu Bar",
+   "Mesh Deformation Editor",
+   "Mission Planner",
+   "Moons",
+   "Next",
+   "Orbit Camera",
+   "Orbit Lines",
+   "Parachute Tuning",
+   "Planets",
+   "Previous",
+   "Radiation",
+   "Require Signal",
+   "Reset",
+   "Resources",
+   "Rules",
+   "Save/Load",
+   "Settings",
+   "Show Aero Voxelization Debug",
+   "Show All",
+   "Show Atmosphere Editor",
+   "Show Audio Debug",
+   "Show Burn Debug",
+   "Show Cascaded Shadow Debug",
+   "Show Clouds Editor",
+   "Show Delta-V Debug",
+   "Show Destinations",
+   "Show Device Host Shared Memory",
+   "Show Distant Glint Editor",
+   "Show Engine Debug",
+   "Show Engine Designer",
+   "Show Exhaust Debug",
+   "Show Explosion Editor",
+   "Show Flare Debug",
+   "Show Flight Computer Debug",
+   "Show Habitat Lead Debug",
+   "Show Light Debug",
+   "Show Magnetosphere",
+   "Show None",
+   "Show Ocean Editor",
+   "Show Orbit Directions",
+   "Show Orbit Markers",
+   "Show Overall Bloom Debug",
+   "Show PBR Spheres",
+   "Show Part Contact Load",
+   "Show Particle Emitter Editor",
+   "Show Physics Debug",
+   "Show Planet Shadow Debug",
+   "Show Plume Debug",
+   "Show Portrait Camera Controls",
+   "Show Set Orbit Debug",
+   "Show Shoreline Window",
+   "Show Space Weather",
+   "Show Terrain Debug",
+   "Show Texture Streaming",
+   "Show Undo History Debug",
+   "Show experimental particles",
+   "Show kFS Debug",
+   "Space Weather",
+   "Speed",
+   "Spherical Billboarding",
+   "Sprite Distance",
+   "Staging",
+   "Statistics",
+   "Target Track",
+   "Threads",
+   "Transfer Planner",
+   "Universe",
+   "Vehicle Save/Load",
+   "Version History",
+   "Vessel Ambient Lighting",
+   "Vessel Reflections",
+   "Vessels",
+   "View",
+   "Wireframe"
   ]
  },
  {
@@ -8782,6 +9628,45 @@
    "Time Compression",
    "Time Speed",
    "UI Toggle",
+   "Vessel"
+  ],
+  "Utf8": [
+   "Achieved Speed",
+   "Altitude",
+   "Any Body Count",
+   "Any Parent",
+   "Base Following",
+   "Bodies",
+   "Closest Planet",
+   "Distances to Mean Surface",
+   "Distant Spheres",
+   "Elapsed Time",
+   "Forward X",
+   "Forward Y",
+   "Forward Z",
+   "Free Camera",
+   "Hovered Following",
+   "Hovered Viewport",
+   "Latitude",
+   "Longitude",
+   "Map Following",
+   "NavballRot",
+   "Planet Index",
+   "Position X",
+   "Position Y",
+   "Position Z",
+   "Settings",
+   "Speed",
+   "Star Sprites",
+   "Statistics",
+   "System",
+   "Terrain Height",
+   "Terrain LOD",
+   "Texture UV",
+   "Time Compression",
+   "Time Speed",
+   "UI Toggle",
+   "Vehicles",
    "Vessel"
   ]
  },
@@ -9599,7 +10484,9 @@
   "Type": "KSA.ResourcesPanel",
   "Method": "DrawEditor",
   "Fields": [],
-  "Literals": [],
+  "Literals": [
+   "RESOURCES"
+  ],
   "Direct": [
    "RESOURCES"
   ]
@@ -9610,7 +10497,9 @@
   "Fields": [
    "Out"
   ],
-  "Literals": [],
+  "Literals": [
+   "Out"
+  ],
   "Direct": [
    "Out"
   ]
@@ -9622,7 +10511,16 @@
    " · ZONE ",
    "Open Life Support"
   ],
-  "Literals": [],
+  "Literals": [
+   " · ZONE ",
+   "Air",
+   "CO₂ Scrubber",
+   "Electricity",
+   "Food",
+   "LIFE SUPPORT",
+   "Open Life Support",
+   "Water"
+  ],
   "Direct": [
    " · ZONE ",
    "Air",
@@ -9698,6 +10596,13 @@
    "Mass Flow Rate",
    "Thrust (Sea Level)",
    "Thrust (Vacuum)"
+  ],
+  "Utf8": [
+   "Mass Flow Rate",
+   "Specific Impulse (Sea Level)",
+   "Specific Impulse (Vacuum)",
+   "Thrust (Sea Level)",
+   "Thrust (Vacuum)"
   ]
  },
  {
@@ -9751,6 +10656,12 @@
    "Right-click to expand"
   ],
   "Literals": [
+   "Active",
+   "Drag to fire in another sequence",
+   "Inactive",
+   "Right-click to expand"
+  ],
+  "Utf8": [
    "Active",
    "Drag to fire in another sequence",
    "Inactive",
@@ -9986,6 +10897,15 @@
    "Stored:",
    "Sun AoA:",
    "Yes"
+  ],
+  "Utf8": [
+   "Distance to Star:",
+   "Occluded:",
+   "Panel Active:",
+   "Produced:",
+   "Stored:",
+   "Sun AoA:",
+   "Sun Efficiency:"
   ]
  },
  {
@@ -10006,6 +10926,12 @@
    "Panel Active:",
    "Sun AoA:",
    "Yes"
+  ],
+  "Utf8": [
+   "CurrentAngle:",
+   "Occluded:",
+   "Panel Active:",
+   "Sun AoA:"
   ]
  },
  {
@@ -10044,6 +10970,14 @@
    "Grain Mass:",
    "Grain Shape:",
    "None (no motor)",
+   "Propellant:",
+   "Thrust Profile:"
+  ],
+  "Utf8": [
+   "Burning Area:",
+   "Grain Burned:",
+   "Grain Mass:",
+   "Grain Shape:",
    "Propellant:",
    "Thrust Profile:"
   ]
@@ -10481,6 +11415,11 @@
    "Available Volume:",
    "Total Storage Volume:",
    "Used Volume:"
+  ],
+  "Utf8": [
+   "Available Volume:",
+   "Total Storage Volume:",
+   "Used Volume:"
   ]
  },
  {
@@ -10492,6 +11431,11 @@
    "Time To"
   ],
   "Literals": [
+   "Add Burn",
+   "Add Burn Here",
+   "Time To"
+  ],
+  "Utf8": [
    "Add Burn",
    "Add Burn Here",
    "Time To"
@@ -10539,6 +11483,20 @@
    "Top-Down",
    "View",
    "Zoom"
+  ],
+  "Utf8": [
+   "Altitude",
+   "Closest Approach",
+   "Focus on Positions",
+   "LVC Rendezvous Plot",
+   "Manual Zoom",
+   "Period",
+   "Sunrise / Sunset",
+   "Target",
+   "The listed action will toggle this window open and closed.",
+   "Top-Down",
+   "View",
+   "Zoom"
   ]
  },
  {
@@ -10579,6 +11537,21 @@
    "Sunrise (Post-burn)",
    "Sunset",
    "Sunset (Post-burn)"
+  ],
+  "Utf8": [
+   "Ap",
+   "Apoapsis",
+   "Drag to adjust burn dV",
+   "Orbit Closest Approach",
+   "Pe",
+   "Periapsis",
+   "Post-burn Closest Approach",
+   "Sr",
+   "Ss",
+   "Sunrise",
+   "Sunrise (Post-burn)",
+   "Sunset",
+   "Sunset (Post-burn)"
   ]
  },
  {
@@ -10589,6 +11562,10 @@
    "No target set."
   ],
   "Literals": [
+   "Chaser and target have different parent bodies.",
+   "No target set."
+  ],
+  "Utf8": [
    "Chaser and target have different parent bodies.",
    "No target set."
   ]
@@ -11256,6 +12233,15 @@
    "Status: ACTIVE",
    "Status: INACTIVE (mask cleared)",
    "UI Coverage Mask"
+  ],
+  "Utf8": [
+   "Enable UI pixel culling",
+   "Eroded tile mask (consumed by culling):",
+   "Full-resolution coverage:",
+   "GPU timings (rolling avg)",
+   "Status: ACTIVE",
+   "Status: INACTIVE (mask cleared)",
+   "UI Coverage Mask"
   ]
  },
  {
@@ -11314,7 +12300,12 @@
    "north galactic pole",
    "south galactic pole"
   ],
-  "Literals": []
+  "Literals": [],
+  "Utf8": [
+   "galactic centre",
+   "north galactic pole",
+   "south galactic pole"
+  ]
  },
  {
   "Type": "KSA.Universe",
@@ -11346,11 +12337,27 @@
   "Literals": [
    "Controlled Vehicle",
    "Currently Following",
+   "DESTROY",
    "Debris",
    "Delete vehicle",
    "Double-click to follow",
    "Double-click to follow and control",
+   "RECOVER",
    "Recover",
+   "Recover Vehicle",
+   "Shift-Click to set as target",
+   "Shift-Click to unset as target",
+   "Target of Controlled Vehicle"
+  ],
+  "Utf8": [
+   "Asteroids",
+   "Comets",
+   "Controlled Vehicle",
+   "Currently Following",
+   "Delete vehicle",
+   "Double-click to follow",
+   "Double-click to follow and control",
+   "Minor Bodies",
    "Recover Vehicle",
    "Shift-Click to set as target",
    "Shift-Click to unset as target",
@@ -11364,6 +12371,9 @@
    "Id"
   ],
   "Literals": [
+   "Id"
+  ],
+  "Utf8": [
    "Id"
   ]
  },
@@ -11390,6 +12400,19 @@
    "Unfiltered"
   ],
   "Literals": [
+   "CLEAR DEBRIS",
+   "Columns",
+   "Delete every piece of debris in this system",
+   "Double-click an item to focus on it or Shift-Click to target it with the currently controlled vessel. You can also filter objects in this window or toggle columns.",
+   "Filter",
+   "Hold alt to multiselect",
+   "Show All",
+   "Show None",
+   "There is no debris in this system",
+   "Unfiltered"
+  ],
+  "Utf8": [
+   "Clear Debris",
    "Columns",
    "Delete every piece of debris in this system",
    "Double-click an item to focus on it or Shift-Click to target it with the currently controlled vessel. You can also filter objects in this window or toggle columns.",
@@ -11411,7 +12434,9 @@
   "Type": "KSA.UniverseManifest+Window",
   "Method": "GetColumnName",
   "Fields": [],
-  "Literals": [],
+  "Literals": [
+   "Life Support"
+  ],
   "Direct": [
    "Life Support"
   ]
@@ -11509,13 +12534,23 @@
    "AngularMomentum",
    "AngularVelocity",
    "CLASS",
+   "CONTROL",
    "DYNAMIC PRESSURE",
    "G-FORCE",
    "GRAVITATION",
    "NEARBY VEHICLE",
    "PROPELLANT MASS",
+   "SIGNAL",
    "SITUATION",
    "TOTAL"
+  ],
+  "Utf8": [
+   "Acceleration",
+   "AngularAcceleration",
+   "AngularMomentum",
+   "AngularVelocity",
+   "Comms",
+   "Destinations"
   ]
  },
  {
@@ -11534,6 +12569,12 @@
    "Thrusters"
   ],
   "Literals": [
+   "Engine Debug",
+   "Engines",
+   "Show Gimbals",
+   "Thrusters"
+  ],
+  "Utf8": [
    "Engine Debug",
    "Engines",
    "Show Gimbals",
@@ -11621,6 +12662,47 @@
    "Track Attitude",
    "Track Rate",
    "VLF",
+   "Yaw Target",
+   "Zero Targets"
+  ],
+  "Utf8": [
+   "Angle Deadband",
+   "Angle Turnaround X",
+   "Angle Turnaround Y",
+   "Angle Turnaround Z",
+   "Attitude Frame",
+   "Attitude Mode",
+   "Attitude Track",
+   "Auto",
+   "BURN",
+   "Burn Mode",
+   "Control Frame",
+   "DOCK",
+   "Deadband",
+   "ECL",
+   "ENU",
+   "Error Angle",
+   "Error Integral",
+   "Error Rate",
+   "LVLH",
+   "Manual",
+   "Pitch",
+   "Pitch Target",
+   "RCS Attitude Control",
+   "Random Targets",
+   "Rate Deadband X",
+   "Rate Deadband Y",
+   "Rate Deadband Z",
+   "Rate Limit",
+   "Roll",
+   "Roll Decouple",
+   "Roll Down",
+   "Roll Target",
+   "Roll Up",
+   "Track Attitude",
+   "Track Rate",
+   "VLF",
+   "Yaw",
    "Yaw Target",
    "Zero Targets"
   ]
@@ -11727,7 +12809,51 @@
    "Draw Collider(s)",
    "Draw Mass(es)",
    "Draw Terrain",
+   "Earth",
    "Fine",
+   "Force Off Rails",
+   "Frame",
+   "Lat",
+   "Lon",
+   "Luna",
+   "Mars",
+   "Motionless Time",
+   "Nearby vehicles:",
+   "Ocean Height",
+   "Override Is Controllable",
+   "Planet: ",
+   "Select Planet",
+   "Show Grab Rails",
+   "Situation",
+   "Sleep Energy",
+   "Surface Location",
+   "Teleport To Apollo 11 Landing Site",
+   "Teleport To CCSFS LC-39A",
+   "Teleport To Mars",
+   "Teleport To South Pole",
+   "Teleport To VSFB LC-4",
+   "Teleport To...",
+   "Terrain Height",
+   "Terrain Mode",
+   "Timestep",
+   "Total"
+  ],
+  "Utf8": [
+   "Alt (Baro)",
+   "Alt (Radar)",
+   "AngularVelocity",
+   "Bounding Radius",
+   "Bubble Position",
+   "Bubble Velocity",
+   "Double click to teleport",
+   "Draft",
+   "Draw Action Sphere(s)",
+   "Draw Aerodynamics",
+   "Draw Bounding Box(es)",
+   "Draw Bounding Sphere(s)",
+   "Draw Collider(s)",
+   "Draw Mass(es)",
+   "Draw Terrain",
    "Force Off Rails",
    "Frame",
    "Lat",
@@ -11780,6 +12906,20 @@
    "Momentum Thrust",
    "Pressure Thrust",
    "Thrust"
+  ],
+  "Utf8": [
+   "Chamber Pressure",
+   "Chamber Temperature",
+   "Exhaust Pressure",
+   "Exhaust Temperature",
+   "Exit Pressure",
+   "Exit Temperature",
+   "Flow Separation Severity",
+   "Mass Flow Rate",
+   "Momentum Thrust",
+   "Pressure Thrust",
+   "Specific Impulse",
+   "Thrust"
   ]
  },
  {
@@ -11806,6 +12946,8 @@
   "Literals": [
    "      Set Orbit      ",
    " - Set Orbit###",
+   "Above Atmosphere",
+   "Absolute",
    "Argument of Periapsis",
    "Destination Body",
    "Eccentricity",
@@ -11815,7 +12957,21 @@
    "Inclination",
    "Longitude of Ascending Node",
    "Offset",
+   "Periapsis",
    "SetOrbit",
+   "Time Since Periapsis"
+  ],
+  "Utf8": [
+   "      Set Orbit      ",
+   "Argument of Periapsis",
+   "Destination Body",
+   "Eccentricity",
+   "Height",
+   "Height Options:",
+   "Ignore Safety Checks",
+   "Inclination",
+   "Longitude of Ascending Node",
+   "Offset",
    "Time Since Periapsis"
   ]
  },
@@ -11858,6 +13014,17 @@
    "Translate"
   ],
   "Literals": [
+   "Engine On/Off",
+   "None",
+   "Rotate",
+   "Situation",
+   "Target",
+   "Target Part",
+   "Throttle Up/Down",
+   "Toggle SAS",
+   "Translate"
+  ],
+  "Utf8": [
    "Engine On/Off",
    "None",
    "Rotate",
@@ -12089,6 +13256,9 @@
    "None (no motor)",
    "Reaction",
    "Reaction:"
+  ],
+  "Utf8": [
+   "Reaction:"
   ]
  },
  {
@@ -12177,6 +13347,27 @@
    "Time: ",
    "Unburnable Grain:",
    "Won't ignite: pressure at ignition ("
+  ],
+  "Utf8": [
+   "All grain segments are already full.",
+   "Area of the nozzle throat, which is the opening that the combustion gases must pass through.",
+   "Burn Time:",
+   "Configure segments individually",
+   "Highest chamber pressure reached during the burn. This depends strongly on nozzle throat area.",
+   "Ignition Thrust:",
+   "Lower values extend burn time at the cost of thrust and specific impulse.",
+   "Max Burn Rate:",
+   "Max Chamber Pressure:",
+   "Nozzle Throat Area:",
+   "Propellant left over after chamber pressure drops below the minimum. A higher area ratio and/or flatter grain burns deeper.",
+   "Size the nozzle automatically for the propellant's design chamber pressure.",
+   "Solid Grain",
+   "Specific Impulse:",
+   "The grain's initial burning surface is too small to hold a self-sustaining chamber pressure through this nozzle. Raise the initial thrust.",
+   "The speed at which the burning surface eats into the grain at max chamber pressure. This depends strongly on chamber pressure.",
+   "Thrust Curve",
+   "Thrust Profile:",
+   "Unburnable Grain:"
   ]
  },
  {
@@ -12186,6 +13377,9 @@
    "Habitat Storage"
   ],
   "Literals": [
+   "Habitat Storage"
+  ],
+  "Utf8": [
    "Habitat Storage"
   ]
  },
@@ -12203,6 +13397,8 @@
    "Undo History Debug"
   ],
   "Literals": [
+   " redo",
+   " undo / ",
    "History memory (est.)",
    "History steps",
    "Parts reused (last restore)",
@@ -12213,6 +13409,15 @@
   "Direct": [
    " redo",
    " undo / "
+  ],
+  "Utf8": [
+   "History memory (est.)",
+   "History steps",
+   "Parts",
+   "Parts reused (last restore)",
+   "Reuse unchanged parts",
+   "Sub-parts",
+   "Undo History Debug"
   ]
  },
  {
@@ -12255,6 +13460,11 @@
    "Launch Body",
    "Location",
    "Vehicle Name"
+  ],
+  "Utf8": [
+   "Launch Body",
+   "Location",
+   "Vehicle Name"
   ]
  },
  {
@@ -12291,6 +13501,10 @@
    "Configure nozzles individually",
    "Expansion relative to the motor's. Raising one nozzle's throttles it back, tilting the cluster's thrust away from it.",
    "Nozzle on "
+  ],
+  "Utf8": [
+   "Configure nozzles individually",
+   "Expansion relative to the motor's. Raising one nozzle's throttles it back, tilting the cluster's thrust away from it."
   ]
  },
  {
@@ -12361,6 +13575,18 @@
    "Riser Length",
    "Time held reefed before disreefing.",
    "off"
+  ],
+  "Utf8": [
+   "Adds a cut element to the sequence so cutting these chutes can be staged.",
+   "Altitude gate for an armed chute.",
+   "Canopy diameter when fully open. Sets drag area and packed mass, shared by every chute in this part.",
+   "Canopy fabric pattern.",
+   "Disreef only once predicted peak deceleration would stay under this many g.",
+   "Length in meters of the riser line.",
+   "Number of canopies packed in this container. They deploy together and share tuning.",
+   "Parachute",
+   "Reefed canopy diameter as a fraction of full.",
+   "Time held reefed before disreefing."
   ]
  },
  {
@@ -12486,9 +13712,40 @@
    "Reroot",
    "ResourceGroup",
    "SAVE",
+   "SAVE VEHICLE",
+   "Seat ",
    "SubParts",
    "Tank '",
    "Then click another part with a fuel port to run a line to it.\nClick empty space to cancel.",
+   "Toggle Resource Display",
+   "Variant",
+   "Visualize Fuel Flow",
+   "When off, this decoupler will not fire and is hidden from the sequence window."
+  ],
+  "Utf8": [
+   "Add SubParts",
+   "Battery",
+   "Cancel Fuel Line",
+   "Configure tanks individually",
+   "Connect Fuel Line",
+   "Connections",
+   "Copy Tree",
+   "Crew",
+   "Delete this fuel line",
+   "Direction fuel is allowed to flow, relative to this part. Click to cycle.",
+   "Fuel Flow",
+   "Fuel Lines",
+   "Fuel line enabled",
+   "Hide Fuel Flow",
+   "Highlight Parent",
+   "Highlight Symmetry",
+   "Life Support",
+   "Make Vehicle Root",
+   "Power Switch",
+   "Propellant",
+   "Reroot",
+   "ResourceGroup",
+   "SubParts",
    "Toggle Resource Display",
    "Variant",
    "Visualize Fuel Flow",
@@ -12602,11 +13859,17 @@
   "Literals": [
    "Auto",
    "Contents",
+   "Manual",
    "None",
+   "None (",
    "Propellant Use",
    "Role Affinity:",
    "When off, nothing can draw propellant from this tank.",
    "Which consumer kinds this tank automatically provides propellant for."
+  ],
+  "Utf8": [
+   "None",
+   "Which consumer kinds this tank automatically provides for."
   ]
  },
  {
@@ -12670,6 +13933,13 @@
    "Translation (XYZ)"
   ],
   "Literals": [
+   "Apply",
+   "Rotation (Quat: WXYZ)",
+   "Scale (XYZ)",
+   "TRS",
+   "Translation (XYZ)"
+  ],
+  "Utf8": [
    "Apply",
    "Rotation (Quat: WXYZ)",
    "Scale (XYZ)",
@@ -12756,20 +14026,37 @@
    "CLEAR & CREATE",
    "Camera: Free (click for Orbit)",
    "Camera: Orbit (click for Free) [",
+   "Center of Mass: Hidden (grey: dry, blue: wet)",
+   "Center of Mass: Shown (grey: dry, blue: wet)",
    "Do you want to clear the current vehicle and create a new one?",
+   "EXIT ANYWAY",
    "NEW VEHICLE",
+   "NEW VEHICLE ANYWAY",
    "NEW VEHICLE?",
    "Projection: Orthographic (click for Perspective)",
    "Projection: Perspective (click for Orthographic)",
+   "REDO",
+   "Rotate",
    "SAVE",
+   "SAVE VEHICLE",
    "SWITCH VEHICLE",
+   "Scale",
+   "Select a part to ",
+   "Select a part tree to make the active vehicle.",
    "These vehicles have unsaved changes and will be lost when you exit the editor unless you save them:",
    "These vehicles have unsaved changes and will be lost when you start a new vehicle unless you save them:",
+   "Translate",
+   "UNDO",
    "UNSAVED VEHICLES"
   ],
   "Direct": [
    "Center of Mass: Hidden (grey: dry, blue: wet)",
    "Center of Mass: Shown (grey: dry, blue: wet)"
+  ],
+  "Utf8": [
+   "Do you want to clear the current vehicle and create a new one?",
+   "These vehicles have unsaved changes and will be lost when you exit the editor unless you save them:",
+   "These vehicles have unsaved changes and will be lost when you start a new vehicle unless you save them:"
   ]
  },
  {
@@ -13144,6 +14431,67 @@
    "Test grid",
    "Volumetric Exhausts",
    "barrelShockStrength"
+  ],
+  "Utf8": [
+   "Absorption",
+   "Animation Noise",
+   "Area ratio",
+   "Brightness",
+   "Chamber pressure (bar)",
+   "Chamber temperature (K)",
+   "Color0",
+   "Color1",
+   "Color2",
+   "Color3",
+   "Copy To Clipboard",
+   "Core Length weights",
+   "Debug",
+   "Debug/override atm pressure",
+   "Density",
+   "Density Noise",
+   "Display ray segment length",
+   "Display volume bounds",
+   "Distance (m)",
+   "Duration (s)",
+   "Emission",
+   "EmissiveSize",
+   "Exhaust velocity (m/s)",
+   "Exit pressure (bar)",
+   "Exit temperature (K)",
+   "ExitMachNumberWeight",
+   "Expansion",
+   "FakeCleanBurnInAtmosphere",
+   "Gamma",
+   "Gas constant (J/kg-K)",
+   "Instances",
+   "JetExpansionWeight",
+   "LeadIn",
+   "LeadOut",
+   "Mach diamonds",
+   "MiddleRadius",
+   "Nozzle exit radius (m)",
+   "NozzlePressureWeight",
+   "PhaseEccentricity",
+   "Quality",
+   "Radial Animation Noise",
+   "RadiusWeight",
+   "RefractionIntensity",
+   "Ring layout",
+   "Ring radius (m)",
+   "Sample Vessel Shadows",
+   "Samples",
+   "ScatteringBrightness",
+   "Self-shadow Samples",
+   "Shutdown transient",
+   "Size",
+   "Spacing",
+   "Speed",
+   "Startup transient",
+   "Strength",
+   "Test grid",
+   "Velocity",
+   "Volumetric Exhausts",
+   "barrelShockStrength"
   ]
  },
  {
@@ -13161,6 +14509,12 @@
    "Volume cache samples (R 16^3, G 8^3, B 4^3)"
   ],
   "Literals": [
+   "Depth growth",
+   "First z thickness",
+   "Last z thickness",
+   "Middle z thickness"
+  ],
+  "Utf8": [
    "Depth growth",
    "First z thickness",
    "Last z thickness",
@@ -13196,6 +14550,26 @@
    "Worley noise 3D"
   ],
   "Literals": [
+   "Atomic counts",
+   "Coarse cell data",
+   "Coarse grid mask",
+   "Coarse scan sums",
+   "Coarse segment ids",
+   "Explosion noise 3D",
+   "Explosion shapes",
+   "Final scan sums",
+   "Params",
+   "Prepared voxel cells",
+   "Refinement indirect",
+   "Segment motion",
+   "Segments",
+   "VRAM total",
+   "Volume cache selection",
+   "Voxel data",
+   "Voxel segment ids",
+   "Worley noise 3D"
+  ],
+  "Utf8": [
    "Atomic counts",
    "Coarse cell data",
    "Coarse grid mask",
@@ -13259,6 +14633,30 @@
    "VRAM",
    "Voxel Grid",
    "Voxel Stats",
+   "debugMode",
+   "erosionEdgeSharpness",
+   "erosionMaxDepth",
+   "lightBrightness",
+   "maxDistance",
+   "minStepSize",
+   "noiseAntiTiling",
+   "selfShadowStepCount",
+   "skyAmbientBrightness",
+   "stepSizeDistanceScale",
+   "trailEmissionIntensity",
+   "volumeCaches",
+   "voxelFirstSlice"
+  ],
+  "Utf8": [
+   "Explosion Volumes",
+   "Lighting",
+   "Profile",
+   "Raymarching",
+   "Specialization",
+   "VRAM",
+   "Voxel Grid",
+   "Voxel Stats",
+   "Voxel grid",
    "debugMode",
    "erosionEdgeSharpness",
    "erosionMaxDepth",
@@ -14151,6 +15549,243 @@
   "Fields": [],
   "Literals": [
    "WELCOME"
+  ],
+  "Utf8": []
+ },
+ {
+  "Type": "KSA.Antenna",
+  "Method": "DrawPartInfo",
+  "Fields": [],
+  "Literals": [],
+  "Utf8": [
+   "Relay Power"
+  ]
+ },
+ {
+  "Type": "KSA.Part",
+  "Method": "DrawRocketInfo",
+  "Fields": [],
+  "Literals": [
+   "Nozzle '"
+  ],
+  "Utf8": [
+   "Area Ratio (sized)",
+   "Expansion",
+   "Max Pressure",
+   "Reaction",
+   "Stack Invalid"
+  ]
+ },
+ {
+  "Type": "KSA.PatchedConic",
+  "Method": "DrawEncounterUi",
+  "Fields": [],
+  "Literals": [],
+  "Utf8": [
+   "Closest:",
+   "Rel Dist:"
+  ]
+ },
+ {
+  "Type": "KSA.ProfilerWindow",
+  "Method": "DrawJobs",
+  "Fields": [],
+  "Literals": [],
+  "Utf8": [
+   "Runner",
+   "Scheduler"
+  ]
+ },
+ {
+  "Type": "KSA.EngineDesigner",
+  "Method": "DrawNozzleData",
+  "Fields": [],
+  "Literals": [],
+  "Utf8": [
+   "Actual Exhaust Velocity",
+   "Area Ratio",
+   "Exhaust Pressure",
+   "Exhaust Temperature",
+   "Mass Flow Rate",
+   "The actual velocity of the gas exiting the nozzle. Not to be confused with effective exhaust velocity, which is specific impulse times standard gravity.",
+   "The diameter of the nozzle throat. This is the end of the converging section of the nozzle where gas velocity reaches Mach 1.",
+   "The maximum rate of propellant mass that passes through the nozzle.",
+   "The pressure of the gas exiting the nozzle.",
+   "The temperature of the gas exiting the nozzle.",
+   "Throat Diameter"
+  ]
+ },
+ {
+  "Type": "KSA.Vehicle",
+  "Method": "DrawCommsSection",
+  "Fields": [],
+  "Literals": [
+   "None",
+   "RANGE TO GROUND",
+   "RELAYING FOR"
+  ],
+  "Utf8": [
+   "Path home"
+  ]
+ },
+ {
+  "Type": "KSA.Vehicle",
+  "Method": "DrawDestinationHistory",
+  "Fields": [],
+  "Literals": [
+   " ago"
+  ],
+  "Utf8": [
+   "Here now"
+  ]
+ },
+ {
+  "Type": "KSA.MapController",
+  "Method": "OnDrawUi",
+  "Fields": [],
+  "Literals": [
+   "ALIGN PLANES",
+   "BODY GRID PLANES",
+   "CAMERA",
+   "CONTROL",
+   "Draw each magnetised body's radiation belts, field lines, magnetopause and bow shock.",
+   "Draw each star's active regions, the magnetic field line from the star to what you are viewing, and CMEs in flight. A CME's front is drawn where its forecast puts it, between its earliest and latest arrival.",
+   "Draw the equatorial plane of the followed body and its target alongside the ecliptic.",
+   "Focus Vehicle",
+   "Hold every plane parallel to the ecliptic instead of orienting it by its body's axial tilt.",
+   "MAGNETOSPHERES",
+   "MAP CONTROL",
+   "MAP VIEW",
+   "MODE",
+   "Map",
+   "None",
+   "OFFSET X",
+   "OFFSET Y",
+   "OFFSET Z",
+   "OVERLAYS",
+   "Recenter",
+   "Release",
+   "SCOPE",
+   "SPACE WEATHER",
+   "Take",
+   "VEHICLE",
+   "VEHICLE CONTROL",
+   "VIEW",
+   "VIEWING",
+   "Vehicle"
+  ],
+  "Utf8": []
+ },
+ {
+  "Type": "KSA.Orbit",
+  "Method": "AppendOrbitTo",
+  "Fields": [],
+  "Literals": [
+   "LongitudeOfAscendingNode"
+  ],
+  "Utf8": []
+ },
+ {
+  "Type": "KSA.PatchedConic",
+  "Method": "DrawGhostSoi",
+  "Fields": [],
+  "Literals": [
+   "Sphere"
+  ],
+  "Utf8": []
+ },
+ {
+  "Type": "KSA.ResourceTransferSection",
+  "Method": "DrawChosenBatterySide",
+  "Fields": [],
+  "Literals": [
+   "To"
+  ],
+  "Utf8": []
+ },
+ {
+  "Type": "KSA.ResourceTransferSection",
+  "Method": "DrawCharge",
+  "Fields": [],
+  "Literals": [
+   "Charge"
+  ],
+  "Utf8": []
+ },
+ {
+  "Type": "KSA.ResourceTransferSection",
+  "Method": "DrawKind",
+  "Fields": [],
+  "Literals": [
+   "Move"
+  ],
+  "Utf8": []
+ },
+ {
+  "Type": "KSA.ResourceTransferSection",
+  "Method": "DrawChosenSide",
+  "Fields": [],
+  "Literals": [
+   "To"
+  ],
+  "Utf8": []
+ },
+ {
+  "Type": "KSA.ResourceTransferSection",
+  "Method": "DrawStartStop",
+  "Fields": [],
+  "Literals": [
+   "Start"
+  ],
+  "Utf8": []
+ },
+ {
+  "Type": "KSA.CubicHermiteSplineEditor",
+  "Method": "DrawControlPoints",
+  "Fields": [],
+  "Literals": [
+   "Key:"
+  ],
+  "Utf8": []
+ },
+ {
+  "Type": "KSA.TargetTrackWindow",
+  "Method": "DrawContent",
+  "Fields": [],
+  "Literals": [
+   "Along: ",
+   "Alt:   ",
+   "Altitude",
+   "Cross: ",
+   "Top-Down"
+  ],
+  "Utf8": []
+ },
+ {
+  "Type": "KSA.Vehicle",
+  "Method": "AppendAttributesTo",
+  "Fields": [],
+  "Literals": [
+   "LongitudeOfAscendingNode"
+  ],
+  "Utf8": []
+ },
+ {
+  "Type": "KSA.Vehicle",
+  "Method": "OnDrawSelectedUi",
+  "Fields": [],
+  "Literals": [
+   "Distance",
+   "Throttle"
+  ],
+  "Utf8": []
+ },
+ {
+  "Type": "KSA.VehicleEditor",
+  "Method": "DrawTankGroupLabel",
+  "Fields": [],
+  "Literals": [
+   " each"
   ],
   "Utf8": []
  }
