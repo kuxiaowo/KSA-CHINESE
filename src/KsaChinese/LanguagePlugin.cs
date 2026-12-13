@@ -563,6 +563,10 @@ public static class ButtonCaptionPatch
             && Runtime.CurrentPack.Display.TryGetValue(ExpandedUi.Identity(method) + "|" + original, out var scoped)
             ? scoped : Runtime.Literal(original);
         if (translated == original) translated = ExpandedUi.Text(original);
+        // DrawButtonCore already has a separate ID, including the hidden suffix.
+        int suffix = original.IndexOf("##", StringComparison.Ordinal);
+        if (suffix > 0 && ExpandedUi.Context?.DeclaringType?.DeclaringType == typeof(VehicleMissionPlannerWindow))
+            translated = ExpandedUi.Text(original[..suffix]);
         if (translated != original) label = translated.AsSpan();
     }
 }

@@ -15,7 +15,7 @@ internal static partial class Program
             .Where(f=>f.FieldType.IsGenericType&&f.FieldType.GetGenericTypeDefinition()==typeof(StringEnumCollection<>))
             .Select(f=>{var v=f.GetValue(null)!;int length=(int)AccessTools.PropertyGetter(f.FieldType,"Length").Invoke(v,null)!;
                 return new {field=f.Name,type=f.FieldType.GetGenericArguments()[0].FullName,names=Enumerable.Range(0,length).Select(i=>(string)f.FieldType.GetMethod("GetNameFromIndex")!.Invoke(v,new object[]{i})!).ToArray()};}).ToArray();
-        File.WriteAllText(Path.Combine(Root,"work","full-localization-20261021","dynamic-ui-inventory.json"),JsonSerializer.Serialize(new{
+        File.WriteAllText(Path.Combine(Fixture,"dynamic-ui-inventory.json"),JsonSerializer.Serialize(new{
             enums=enumData,
             combos=typeof(ImGui).GetMethods().Where(m=>m.Name=="Combo").Select(m=>new{signature=m.ToString(),parameters=m.GetParameters().Select(p=>new{name=p.Name,type=p.ParameterType.ToString()})}),
             particleEnums=typeof(KSA.Program).Assembly.GetTypes().Where(t=>t.IsEnum&&(t.FullName!.Contains("ParticleEmitterReference")||t.Name=="EmitterSpawnMode")).Select(t=>new{type=t.FullName,names=Enum.GetNames(t)})

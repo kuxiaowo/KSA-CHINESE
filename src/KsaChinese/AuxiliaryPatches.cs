@@ -71,8 +71,7 @@ public static class RosterTitlePatch
 {
     public static IEnumerable<MethodBase> TargetMethods()
     {
-        foreach (var core in AccessTools.GetDeclaredMethods(typeof(ConsoleStyle)).Where(m => m.Name == "BeginWindowCore"))
-            yield return core;
+        yield return WindowTitleTargets.Core();
     }
 
     [HarmonyPrefix]

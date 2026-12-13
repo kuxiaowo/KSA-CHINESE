@@ -38,6 +38,7 @@ public static class HudWindowTitlePatch
                 return "CPU 性能分析 - "+original[15..];
             return ExpandedUi.Menu(original);
         }
+        if (type.DeclaringType == typeof(VehicleMissionPlannerWindow) || type.DeclaringType == typeof(DestinationBrowserWindow)) return ExpandedUi.Menu(original);
         if (!IsKnownWindow(window)) return original;
         string utility=Runtime.UtilityMenuText(original);
         return utility!=original ? utility : Runtime.HudMenuText(original);
@@ -78,8 +79,7 @@ public static class HudConsoleTitlePatch
 {
     public static IEnumerable<MethodBase> TargetMethods()
     {
-        foreach (var core in AccessTools.GetDeclaredMethods(typeof(ConsoleStyle)).Where(m => m.Name == "BeginWindowCore"))
-            yield return core;
+        yield return WindowTitleTargets.Core();
     }
 
     [HarmonyPrefix]

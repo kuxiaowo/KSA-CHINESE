@@ -1,0 +1,2714 @@
+{
+  "reviewed": [
+    {
+      "Type": "KSA.Astronomical",
+      "Method": "DrawCelestialWindowData",
+      "Fields": [
+        "ATMOSPHERE",
+        "ATMOSPHERE HEIGHT",
+        "No",
+        "Yes"
+      ],
+      "Literals": [
+        "ATMOSPHERE",
+        "ATMOSPHERE HEIGHT",
+        "No",
+        "Yes"
+      ]
+    },
+    {
+      "Type": "KSA.AtmosphereRenderer",
+      "Method": "OnDrawUi",
+      "Fields": [
+        "Sea-level density (kg/m³)"
+      ],
+      "Literals": [
+        "Sea-level density (kg/m³)"
+      ]
+    },
+    {
+      "Type": "KSA.Avionics",
+      "Method": "DrawPartInfo",
+      "Utf8": [
+        "Radiation Tolerance"
+      ]
+    },
+    {
+      "Type": "KSA.Avionics",
+      "Method": "DrawStateInfo",
+      "Direct": [
+        " of ",
+        "Failed",
+        "Over 100 years",
+        "Radiation Dose:"
+      ],
+      "Utf8": [
+        "How long until the electronics reach their tolerance at the radiation they are taking now. Switched off or on standby they take half.",
+        "Radiation Dose:",
+        "Radiation Life:",
+        "Total radiation dose the electronics have taken, in grays of silicon. The core fails for good at its tolerance.\n\nConverted from the sieverts a kitten would take here: the weighting for harm to living tissue is taken out (protons count half, cosmic rays 0.4, electrons in full), then scaled by 0.8 because silicon absorbs a little less energy than tissue."
+      ]
+    },
+    {
+      "Type": "KSA.CrewClock",
+      "Method": "AppendVesselName",
+      "Fields": [
+        " (EVA)"
+      ],
+      "Direct": [
+        " (EVA)"
+      ]
+    },
+    {
+      "Type": "KSA.CrewClock",
+      "Method": "DrawBackButton",
+      "Direct": [
+        "Back to "
+      ]
+    },
+    {
+      "Type": "KSA.CrewCountdown",
+      "Method": "AppendEvent",
+      "Fields": [
+        " gets radiation sickness in "
+      ],
+      "Direct": [
+        " gets radiation sickness in "
+      ]
+    },
+    {
+      "Type": "KSA.CrewCountdown",
+      "Method": "AppendFleetEvent",
+      "Fields": [
+        "EVA"
+      ],
+      "Direct": [
+        "EVA"
+      ]
+    },
+    {
+      "Type": "KSA.CrewCountdown",
+      "Method": "GetTitle",
+      "Fields": [
+        "Radiation"
+      ],
+      "Direct": [
+        "Radiation"
+      ]
+    },
+    {
+      "Type": "KSA.CrewCountdown",
+      "Method": "GetVerb",
+      "Fields": [
+        " dies in ",
+        " impaired in ",
+        " incapacitated in ",
+        " low in "
+      ],
+      "Direct": [
+        " dies in ",
+        " impaired in ",
+        " incapacitated in ",
+        " low in "
+      ]
+    },
+    {
+      "Type": "KSA.CrewPlan",
+      "Method": "AppendLegName",
+      "Fields": [
+        "Back",
+        "Mission",
+        "Out",
+        "Stay"
+      ],
+      "Direct": [
+        "Back",
+        "Mission",
+        "Out",
+        "Stay"
+      ]
+    },
+    {
+      "Type": "KSA.CrewPlan",
+      "Method": "Draw",
+      "Utf8": [
+        "CREW PLAN"
+      ]
+    },
+    {
+      "Type": "KSA.CrewPlan",
+      "Method": "DrawHeaderRow",
+      "Utf8": [
+        "Kitten-days"
+      ]
+    },
+    {
+      "Type": "KSA.CrewPlan",
+      "Method": "DrawLegMoves",
+      "Direct": [
+        " by EVA",
+        " kitten moves ",
+        " kittens move ",
+        " through the hatch",
+        " through the hatches"
+      ]
+    },
+    {
+      "Type": "KSA.CrewPlan",
+      "Method": "DrawOverfull",
+      "Direct": [
+        " aboard",
+        " kittens planned, "
+      ]
+    },
+    {
+      "Type": "KSA.CrewPortraitPanel",
+      "Method": "AppendSuitGas",
+      "Fields": [
+        " in reserve"
+      ],
+      "Direct": [
+        " in reserve"
+      ]
+    },
+    {
+      "Type": "KSA.CrewPortraitPanel",
+      "Method": "AppendSuitSupply",
+      "Fields": [
+        "breathing outside air"
+      ],
+      "Direct": [
+        "breathing outside air"
+      ]
+    },
+    {
+      "Type": "KSA.CrewPortraitPanel",
+      "Method": "DrawCentered"
+    },
+    {
+      "Type": "KSA.CrewPortraitPanel",
+      "Method": "DrawCondition",
+      "Fields": [
+        "Breathing External Air",
+        "Breathing outside air"
+      ],
+      "Direct": [
+        "Breathing outside air",
+        "Suit: "
+      ]
+    },
+    {
+      "Type": "KSA.CrewPortraitPanel",
+      "Method": "DrawDoseLine"
+    },
+    {
+      "Type": "KSA.CrewPortraitPanel",
+      "Method": "DrawSuitTooltip",
+      "Fields": [
+        "\nCO₂ cartridge ",
+        "Oxygen "
+      ],
+      "Direct": [
+        "\nCO₂ Scrubber ",
+        "\nCarrying ",
+        "\nFood ",
+        "\nWater ",
+        " CO₂ canister",
+        " CO₂ canisters",
+        "Air "
+      ]
+    },
+    {
+      "Type": "KSA.DestinationBrowserWindow+Window",
+      "Method": "AppendAgo"
+    },
+    {
+      "Type": "KSA.DestinationRegistryWindow",
+      "Method": "Draw",
+      "Utf8Controls": [
+        "Destinations",
+        "Registry",
+        "Visits"
+      ]
+    },
+    {
+      "Type": "KSA.DestinationRegistryWindow",
+      "Method": "DrawDestinationVisits",
+      "Utf8": [
+        "By",
+        "Count",
+        "Crew",
+        "Destination",
+        "First",
+        "Last",
+        "Situations"
+      ]
+    },
+    {
+      "Type": "KSA.DestinationRegistryWindow",
+      "Method": "DrawKittenFirsts",
+      "Utf8": [
+        "Destination",
+        "Kitten",
+        "Time",
+        "Vehicle"
+      ]
+    },
+    {
+      "Type": "KSA.DestinationRegistryWindow",
+      "Method": "DrawRegistry",
+      "Direct": [
+        " destinations",
+        " of "
+      ],
+      "Utf8Controls": [
+        "Filter"
+      ]
+    },
+    {
+      "Type": "KSA.DestinationRegistryWindow",
+      "Method": "DrawTable",
+      "Utf8": [
+        "Id",
+        "Shape",
+        "Situations",
+        "Source",
+        "Where",
+        "Within"
+      ]
+    },
+    {
+      "Type": "KSA.DestinationRegistryWindow",
+      "Method": "DrawVesselsAt",
+      "Utf8": [
+        "At",
+        "Vehicle"
+      ]
+    },
+    {
+      "Type": "KSA.DestinationRegistryWindow",
+      "Method": "DrawVisits",
+      "Direct": [
+        " destinations visited, ",
+        " vessels tracked"
+      ],
+      "Utf8Controls": [
+        "Destinations",
+        "Kitten firsts",
+        "Vessels at destinations"
+      ]
+    },
+    {
+      "Type": "KSA.DestinationRegistryWindow",
+      "Method": "DrawWhere",
+      "Direct": [
+        " points",
+        "whole body"
+      ]
+    },
+    {
+      "Type": "KSA.DestinationRegistryWindow",
+      "Method": "ShapeName"
+    },
+    {
+      "Type": "KSA.DestinationRegistryWindow",
+      "Method": "SourceName"
+    },
+    {
+      "Type": "KSA.DunesModifierReference",
+      "Method": "DrawParameters",
+      "Utf8": [
+        "Dune Color",
+        "Slope Color",
+        "Slope Strength"
+      ]
+    },
+    {
+      "Type": "KSA.EngineDesigner",
+      "Method": "DrawBoostPressureRise",
+      "Direct": [
+        " Boost Pump Pressure Rise"
+      ]
+    },
+    {
+      "Type": "KSA.EngineDesigner",
+      "Method": "DrawEngineDesignDebugWindow",
+      "Fields": [
+        "Actual Exhaust Velocity",
+        "Area Ratio",
+        "Combustor",
+        "Exhaust Pressure",
+        "Exhaust Temperature",
+        "Mass Flow Rate",
+        "Nozzle",
+        "The actual velocity of the gas exiting the nozzle. Not to be confused with effective exhaust velocity, which is specific impulse times standard gravity.",
+        "The diameter of the nozzle throat. This is the end of the converging section of the nozzle where gas velocity reaches Mach 1.",
+        "The maximum rate of propellant mass that passes through the nozzle.",
+        "The pressure of the gas exiting the nozzle.",
+        "The ratio of the nozzle exit area to the nozzle throat area.",
+        "The temperature of the gas exiting the nozzle.",
+        "Throat Diameter"
+      ],
+      "Literals": [
+        "Actual Exhaust Velocity",
+        "Area Ratio",
+        "Combustor",
+        "Exhaust Pressure",
+        "Exhaust Temperature",
+        "Mass Flow Rate",
+        "Nozzle",
+        "The actual velocity of the gas exiting the nozzle. Not to be confused with effective exhaust velocity, which is specific impulse times standard gravity.",
+        "The diameter of the nozzle throat. This is the end of the converging section of the nozzle where gas velocity reaches Mach 1.",
+        "The maximum rate of propellant mass that passes through the nozzle.",
+        "The pressure of the gas exiting the nozzle.",
+        "The ratio of the nozzle exit area to the nozzle throat area.",
+        "The temperature of the gas exiting the nozzle.",
+        "Throat Diameter"
+      ],
+      "Direct": [
+        "How far above chamber pressure the propellant must be delivered to ensure stable flow, as a fraction of chamber pressure. Realistic values: 40-80%.",
+        "Pump efficiency multiplied by turbine efficiency. Lower values make the gas generator burn more propellant to drive the pumps. Realistic values: 20% to 60%.",
+        "Temperature limit of the turbine blades. Hotter turbine gas is more efficient, but requires more advanced materials. Realistic values: 850-1120 K."
+      ],
+      "Utf8": [
+        "A small secondary rocket engine drives high-power propellant pumps with its exhaust gas. This gas is dumped overboard at the cost of some specific impulse.",
+        "Detailed options for the propellant feed system.",
+        "Engine Cycle",
+        "Gas Generator",
+        "Injector Feed Pressure",
+        "Method by which propellant(s) are delivered to the engine.",
+        "Mixture Ratio",
+        "Nozzle(s)",
+        "Pump",
+        "Pump Discharge Pressure",
+        "Pump Power",
+        "The engine is fed by high pressure in the propellant tanks, which are very simple but can become very heavy.",
+        "The feed system is not modeled.",
+        "Thrust Chamber",
+        "Turbine power shortfall"
+      ],
+      "Utf8Controls": [
+        "Feed System (Advanced)"
+      ]
+    },
+    {
+      "Type": "KSA.EngineDesigner",
+      "Method": "DrawGasGeneratorData",
+      "Utf8": [
+        "Mixture Ratio",
+        "Nozzle(s)",
+        "Turbine Inlet Temperature",
+        "Turbine Outlet Pressure",
+        "Turbine Outlet Temperature"
+      ]
+    },
+    {
+      "Type": "KSA.EngineDesigner",
+      "Method": "DrawMinimumTankPressure",
+      "Direct": [
+        " Tank Pressure"
+      ],
+      "Utf8": [
+        "The propellant tank must be kept at this pressure or above to feed propellant into the engine at full throttle."
+      ]
+    },
+    {
+      "Type": "KSA.ErosionModifierReference",
+      "Method": "DrawParameters",
+      "Utf8": [
+        "Color Persistence"
+      ]
+    },
+    {
+      "Type": "KSA.EvaCarryWindow+Window",
+      "Method": "AppendLoad",
+      "Fields": [
+        " canister",
+        " canisters",
+        " meal · ",
+        " meals · "
+      ],
+      "Direct": [
+        " canister",
+        " canisters",
+        " meal · ",
+        " meals · "
+      ]
+    },
+    {
+      "Type": "KSA.EvaCarryWindow+Window",
+      "Method": "AppendStorage",
+      "Fields": [
+        "Storage"
+      ],
+      "Literals": [
+        "Storage"
+      ]
+    },
+    {
+      "Type": "KSA.EvaCarryWindow+Window",
+      "Method": "DrawAmount",
+      "Fields": [
+        "CO₂ canisters",
+        "Meals"
+      ],
+      "Literals": [
+        "CO₂ canisters",
+        "Meals"
+      ],
+      "Direct": [
+        "None"
+      ]
+    },
+    {
+      "Type": "KSA.EvaCarryWindow+Window",
+      "Method": "DrawContent",
+      "Direct": [
+        " of ",
+        "Carrying "
+      ]
+    },
+    {
+      "Type": "KSA.EvaCarryWindow+Window",
+      "Method": "DrawMoveButton",
+      "Fields": [
+        "Nothing here to carry",
+        "Stow",
+        "Take",
+        "This suit has no room to carry supplies",
+        "Too far away to reach",
+        "Too unwell to carry supplies"
+      ],
+      "Literals": [
+        "Nothing here to carry",
+        "This suit has no room to carry supplies",
+        "Too far away to reach",
+        "Too unwell to carry supplies"
+      ]
+    },
+    {
+      "Type": "KSA.EvaSuit",
+      "Method": "AppendLost",
+      "Fields": [
+        " of CO₂ scrubber",
+        " of air"
+      ],
+      "Direct": [
+        " of CO₂ scrubber",
+        " of air"
+      ]
+    },
+    {
+      "Type": "KSA.EvaSuit",
+      "Method": "GetRefusalTooltip",
+      "Fields": [
+        "No air or CO₂ canisters to fill the suit"
+      ],
+      "Utf8": [
+        "No air or CO₂ canisters to fill the suit"
+      ]
+    },
+    {
+      "Type": "KSA.ExplosionEditor+DebugWindow",
+      "Method": "DrawEmitterStages",
+      "Fields": [
+        "Add EmitterRef"
+      ],
+      "Literals": [
+        "Add EmitterRef"
+      ]
+    },
+    {
+      "Type": "KSA.ExplosionEditor+DebugWindow",
+      "Method": "DrawVolumeStages",
+      "Fields": [
+        "Add VolumeRef"
+      ],
+      "Literals": [
+        "Add VolumeRef"
+      ]
+    },
+    {
+      "Type": "KSA.GameSettings",
+      "Method": "BeginSettingsRow",
+      "Fields": [
+        "Brightness of white UI and of an exposed scene value of 1. Match it to the system's SDR content brightness so the game sits alongside other windows.",
+        "How HDR frames are sent to the screen. Auto uses scRGB where the screen offers it, otherwise HDR10. A format the screen doesn't offer falls back to the other.",
+        "How HDR frames are sent to the screen. Auto uses scRGB where the screen offers it, otherwise HDR10. A format the screen doesn't offer falls back to the other. This screen offers HDR10 only.",
+        "How HDR frames are sent to the screen. Auto uses scRGB where the screen offers it, otherwise HDR10. A format the screen doesn't offer falls back to the other. This screen offers scRGB and HDR10.",
+        "How HDR frames are sent to the screen. Auto uses scRGB where the screen offers it, otherwise HDR10. A format the screen doesn't offer falls back to the other. This screen offers scRGB only."
+      ]
+    },
+    {
+      "Type": "KSA.GameSettings",
+      "Method": "DrawCheckboxRow",
+      "Fields": [
+        "Brightness of white UI and of an exposed scene value of 1. Match it to the system's SDR content brightness so the game sits alongside other windows.",
+        "How HDR frames are sent to the screen. Auto uses scRGB where the screen offers it, otherwise HDR10. A format the screen doesn't offer falls back to the other.",
+        "How HDR frames are sent to the screen. Auto uses scRGB where the screen offers it, otherwise HDR10. A format the screen doesn't offer falls back to the other. This screen offers HDR10 only.",
+        "How HDR frames are sent to the screen. Auto uses scRGB where the screen offers it, otherwise HDR10. A format the screen doesn't offer falls back to the other. This screen offers scRGB and HDR10.",
+        "How HDR frames are sent to the screen. Auto uses scRGB where the screen offers it, otherwise HDR10. A format the screen doesn't offer falls back to the other. This screen offers scRGB only."
+      ]
+    },
+    {
+      "Type": "KSA.GameSettings",
+      "Method": "DrawColorRow",
+      "Fields": [
+        "Brightness of white UI and of an exposed scene value of 1. Match it to the system's SDR content brightness so the game sits alongside other windows.",
+        "How HDR frames are sent to the screen. Auto uses scRGB where the screen offers it, otherwise HDR10. A format the screen doesn't offer falls back to the other.",
+        "How HDR frames are sent to the screen. Auto uses scRGB where the screen offers it, otherwise HDR10. A format the screen doesn't offer falls back to the other. This screen offers HDR10 only.",
+        "How HDR frames are sent to the screen. Auto uses scRGB where the screen offers it, otherwise HDR10. A format the screen doesn't offer falls back to the other. This screen offers scRGB and HDR10.",
+        "How HDR frames are sent to the screen. Auto uses scRGB where the screen offers it, otherwise HDR10. A format the screen doesn't offer falls back to the other. This screen offers scRGB only."
+      ]
+    },
+    {
+      "Type": "KSA.GameSettings",
+      "Method": "DrawCommandLines",
+      "Fields": [
+        "Brightness of white UI and of an exposed scene value of 1. Match it to the system's SDR content brightness so the game sits alongside other windows.",
+        "How HDR frames are sent to the screen. Auto uses scRGB where the screen offers it, otherwise HDR10. A format the screen doesn't offer falls back to the other.",
+        "How HDR frames are sent to the screen. Auto uses scRGB where the screen offers it, otherwise HDR10. A format the screen doesn't offer falls back to the other. This screen offers HDR10 only.",
+        "How HDR frames are sent to the screen. Auto uses scRGB where the screen offers it, otherwise HDR10. A format the screen doesn't offer falls back to the other. This screen offers scRGB and HDR10.",
+        "How HDR frames are sent to the screen. Auto uses scRGB where the screen offers it, otherwise HDR10. A format the screen doesn't offer falls back to the other. This screen offers scRGB only."
+      ]
+    },
+    {
+      "Type": "KSA.GameSettings",
+      "Method": "DrawEnumCombo",
+      "Fields": [
+        "Brightness of white UI and of an exposed scene value of 1. Match it to the system's SDR content brightness so the game sits alongside other windows.",
+        "How HDR frames are sent to the screen. Auto uses scRGB where the screen offers it, otherwise HDR10. A format the screen doesn't offer falls back to the other.",
+        "How HDR frames are sent to the screen. Auto uses scRGB where the screen offers it, otherwise HDR10. A format the screen doesn't offer falls back to the other. This screen offers HDR10 only.",
+        "How HDR frames are sent to the screen. Auto uses scRGB where the screen offers it, otherwise HDR10. A format the screen doesn't offer falls back to the other. This screen offers scRGB and HDR10.",
+        "How HDR frames are sent to the screen. Auto uses scRGB where the screen offers it, otherwise HDR10. A format the screen doesn't offer falls back to the other. This screen offers scRGB only."
+      ]
+    },
+    {
+      "Type": "KSA.GameSettings",
+      "Method": "DrawEnumComboRow",
+      "Fields": [
+        "Brightness of white UI and of an exposed scene value of 1. Match it to the system's SDR content brightness so the game sits alongside other windows.",
+        "How HDR frames are sent to the screen. Auto uses scRGB where the screen offers it, otherwise HDR10. A format the screen doesn't offer falls back to the other.",
+        "How HDR frames are sent to the screen. Auto uses scRGB where the screen offers it, otherwise HDR10. A format the screen doesn't offer falls back to the other. This screen offers HDR10 only.",
+        "How HDR frames are sent to the screen. Auto uses scRGB where the screen offers it, otherwise HDR10. A format the screen doesn't offer falls back to the other. This screen offers scRGB and HDR10.",
+        "How HDR frames are sent to the screen. Auto uses scRGB where the screen offers it, otherwise HDR10. A format the screen doesn't offer falls back to the other. This screen offers scRGB only."
+      ]
+    },
+    {
+      "Type": "KSA.GameSettings",
+      "Method": "DrawFloatRow",
+      "Fields": [
+        "Brightness of white UI and of an exposed scene value of 1. Match it to the system's SDR content brightness so the game sits alongside other windows.",
+        "How HDR frames are sent to the screen. Auto uses scRGB where the screen offers it, otherwise HDR10. A format the screen doesn't offer falls back to the other.",
+        "How HDR frames are sent to the screen. Auto uses scRGB where the screen offers it, otherwise HDR10. A format the screen doesn't offer falls back to the other. This screen offers HDR10 only.",
+        "How HDR frames are sent to the screen. Auto uses scRGB where the screen offers it, otherwise HDR10. A format the screen doesn't offer falls back to the other. This screen offers scRGB and HDR10.",
+        "How HDR frames are sent to the screen. Auto uses scRGB where the screen offers it, otherwise HDR10. A format the screen doesn't offer falls back to the other. This screen offers scRGB only."
+      ]
+    },
+    {
+      "Type": "KSA.GameSettings",
+      "Method": "DrawFooter",
+      "Fields": [
+        "Brightness of white UI and of an exposed scene value of 1. Match it to the system's SDR content brightness so the game sits alongside other windows.",
+        "How HDR frames are sent to the screen. Auto uses scRGB where the screen offers it, otherwise HDR10. A format the screen doesn't offer falls back to the other.",
+        "How HDR frames are sent to the screen. Auto uses scRGB where the screen offers it, otherwise HDR10. A format the screen doesn't offer falls back to the other. This screen offers HDR10 only.",
+        "How HDR frames are sent to the screen. Auto uses scRGB where the screen offers it, otherwise HDR10. A format the screen doesn't offer falls back to the other. This screen offers scRGB and HDR10.",
+        "How HDR frames are sent to the screen. Auto uses scRGB where the screen offers it, otherwise HDR10. A format the screen doesn't offer falls back to the other. This screen offers scRGB only."
+      ]
+    },
+    {
+      "Type": "KSA.GameSettings",
+      "Method": "DrawIntRow",
+      "Fields": [
+        "Brightness of white UI and of an exposed scene value of 1. Match it to the system's SDR content brightness so the game sits alongside other windows.",
+        "How HDR frames are sent to the screen. Auto uses scRGB where the screen offers it, otherwise HDR10. A format the screen doesn't offer falls back to the other.",
+        "How HDR frames are sent to the screen. Auto uses scRGB where the screen offers it, otherwise HDR10. A format the screen doesn't offer falls back to the other. This screen offers HDR10 only.",
+        "How HDR frames are sent to the screen. Auto uses scRGB where the screen offers it, otherwise HDR10. A format the screen doesn't offer falls back to the other. This screen offers scRGB and HDR10.",
+        "How HDR frames are sent to the screen. Auto uses scRGB where the screen offers it, otherwise HDR10. A format the screen doesn't offer falls back to the other. This screen offers scRGB only."
+      ]
+    },
+    {
+      "Type": "KSA.GameSettings",
+      "Method": "DrawKeyAssignmentRow",
+      "Fields": [
+        "Brightness of white UI and of an exposed scene value of 1. Match it to the system's SDR content brightness so the game sits alongside other windows.",
+        "How HDR frames are sent to the screen. Auto uses scRGB where the screen offers it, otherwise HDR10. A format the screen doesn't offer falls back to the other.",
+        "How HDR frames are sent to the screen. Auto uses scRGB where the screen offers it, otherwise HDR10. A format the screen doesn't offer falls back to the other. This screen offers HDR10 only.",
+        "How HDR frames are sent to the screen. Auto uses scRGB where the screen offers it, otherwise HDR10. A format the screen doesn't offer falls back to the other. This screen offers scRGB and HDR10.",
+        "How HDR frames are sent to the screen. Auto uses scRGB where the screen offers it, otherwise HDR10. A format the screen doesn't offer falls back to the other. This screen offers scRGB only."
+      ]
+    },
+    {
+      "Type": "KSA.GameSettings",
+      "Method": "DrawLiveValueCombo",
+      "Fields": [
+        "Brightness of white UI and of an exposed scene value of 1. Match it to the system's SDR content brightness so the game sits alongside other windows.",
+        "How HDR frames are sent to the screen. Auto uses scRGB where the screen offers it, otherwise HDR10. A format the screen doesn't offer falls back to the other.",
+        "How HDR frames are sent to the screen. Auto uses scRGB where the screen offers it, otherwise HDR10. A format the screen doesn't offer falls back to the other. This screen offers HDR10 only.",
+        "How HDR frames are sent to the screen. Auto uses scRGB where the screen offers it, otherwise HDR10. A format the screen doesn't offer falls back to the other. This screen offers scRGB and HDR10.",
+        "How HDR frames are sent to the screen. Auto uses scRGB where the screen offers it, otherwise HDR10. A format the screen doesn't offer falls back to the other. This screen offers scRGB only."
+      ]
+    },
+    {
+      "Type": "KSA.GameSettings",
+      "Method": "DrawLiveValueComboRow",
+      "Fields": [
+        "Brightness of white UI and of an exposed scene value of 1. Match it to the system's SDR content brightness so the game sits alongside other windows.",
+        "How HDR frames are sent to the screen. Auto uses scRGB where the screen offers it, otherwise HDR10. A format the screen doesn't offer falls back to the other.",
+        "How HDR frames are sent to the screen. Auto uses scRGB where the screen offers it, otherwise HDR10. A format the screen doesn't offer falls back to the other. This screen offers HDR10 only.",
+        "How HDR frames are sent to the screen. Auto uses scRGB where the screen offers it, otherwise HDR10. A format the screen doesn't offer falls back to the other. This screen offers scRGB and HDR10.",
+        "How HDR frames are sent to the screen. Auto uses scRGB where the screen offers it, otherwise HDR10. A format the screen doesn't offer falls back to the other. This screen offers scRGB only."
+      ]
+    },
+    {
+      "Type": "KSA.GameSettings",
+      "Method": "DrawNitsSliderRow",
+      "Fields": [
+        "Brightness of white UI and of an exposed scene value of 1. Match it to the system's SDR content brightness so the game sits alongside other windows.",
+        "How HDR frames are sent to the screen. Auto uses scRGB where the screen offers it, otherwise HDR10. A format the screen doesn't offer falls back to the other.",
+        "How HDR frames are sent to the screen. Auto uses scRGB where the screen offers it, otherwise HDR10. A format the screen doesn't offer falls back to the other. This screen offers HDR10 only.",
+        "How HDR frames are sent to the screen. Auto uses scRGB where the screen offers it, otherwise HDR10. A format the screen doesn't offer falls back to the other. This screen offers scRGB and HDR10.",
+        "How HDR frames are sent to the screen. Auto uses scRGB where the screen offers it, otherwise HDR10. A format the screen doesn't offer falls back to the other. This screen offers scRGB only."
+      ]
+    },
+    {
+      "Type": "KSA.GameSettings",
+      "Method": "DrawReadoutRow",
+      "Fields": [
+        "Brightness of white UI and of an exposed scene value of 1. Match it to the system's SDR content brightness so the game sits alongside other windows.",
+        "How HDR frames are sent to the screen. Auto uses scRGB where the screen offers it, otherwise HDR10. A format the screen doesn't offer falls back to the other.",
+        "How HDR frames are sent to the screen. Auto uses scRGB where the screen offers it, otherwise HDR10. A format the screen doesn't offer falls back to the other. This screen offers HDR10 only.",
+        "How HDR frames are sent to the screen. Auto uses scRGB where the screen offers it, otherwise HDR10. A format the screen doesn't offer falls back to the other. This screen offers scRGB and HDR10.",
+        "How HDR frames are sent to the screen. Auto uses scRGB where the screen offers it, otherwise HDR10. A format the screen doesn't offer falls back to the other. This screen offers scRGB only."
+      ]
+    },
+    {
+      "Type": "KSA.GameSettings",
+      "Method": "DrawSliderIntRow",
+      "Fields": [
+        "Brightness of white UI and of an exposed scene value of 1. Match it to the system's SDR content brightness so the game sits alongside other windows.",
+        "How HDR frames are sent to the screen. Auto uses scRGB where the screen offers it, otherwise HDR10. A format the screen doesn't offer falls back to the other.",
+        "How HDR frames are sent to the screen. Auto uses scRGB where the screen offers it, otherwise HDR10. A format the screen doesn't offer falls back to the other. This screen offers HDR10 only.",
+        "How HDR frames are sent to the screen. Auto uses scRGB where the screen offers it, otherwise HDR10. A format the screen doesn't offer falls back to the other. This screen offers scRGB and HDR10.",
+        "How HDR frames are sent to the screen. Auto uses scRGB where the screen offers it, otherwise HDR10. A format the screen doesn't offer falls back to the other. This screen offers scRGB only."
+      ]
+    },
+    {
+      "Type": "KSA.GameSettings",
+      "Method": "DrawUShortComboRow",
+      "Fields": [
+        "Brightness of white UI and of an exposed scene value of 1. Match it to the system's SDR content brightness so the game sits alongside other windows.",
+        "How HDR frames are sent to the screen. Auto uses scRGB where the screen offers it, otherwise HDR10. A format the screen doesn't offer falls back to the other.",
+        "How HDR frames are sent to the screen. Auto uses scRGB where the screen offers it, otherwise HDR10. A format the screen doesn't offer falls back to the other. This screen offers HDR10 only.",
+        "How HDR frames are sent to the screen. Auto uses scRGB where the screen offers it, otherwise HDR10. A format the screen doesn't offer falls back to the other. This screen offers scRGB and HDR10.",
+        "How HDR frames are sent to the screen. Auto uses scRGB where the screen offers it, otherwise HDR10. A format the screen doesn't offer falls back to the other. This screen offers scRGB only."
+      ]
+    },
+    {
+      "Type": "KSA.GameSettings",
+      "Method": "OnDrawUi",
+      "Fields": [
+        "Brightness of white UI and of an exposed scene value of 1. Match it to the system's SDR content brightness so the game sits alongside other windows.",
+        "How HDR frames are sent to the screen. Auto uses scRGB where the screen offers it, otherwise HDR10. A format the screen doesn't offer falls back to the other.",
+        "How HDR frames are sent to the screen. Auto uses scRGB where the screen offers it, otherwise HDR10. A format the screen doesn't offer falls back to the other. This screen offers HDR10 only.",
+        "How HDR frames are sent to the screen. Auto uses scRGB where the screen offers it, otherwise HDR10. A format the screen doesn't offer falls back to the other. This screen offers scRGB and HDR10.",
+        "How HDR frames are sent to the screen. Auto uses scRGB where the screen offers it, otherwise HDR10. A format the screen doesn't offer falls back to the other. This screen offers scRGB only."
+      ],
+      "Direct": [
+        "Brightness of sunlit surfaces like clouds and terrain. Can sit above UI Brightness so the world stands out from the UI, highlights like the sun go brighter still.",
+        "Brightness of white UI. Match it to the system's SDR content brightness so the game sits alongside other windows.",
+        "How HDR frames are sent to the screen. Auto uses HDR10 where the screen offers it, otherwise scRGB. A format the screen doesn't offer falls back to the other. This screen offers HDR10 only.",
+        "How HDR frames are sent to the screen. Auto uses HDR10 where the screen offers it, otherwise scRGB. A format the screen doesn't offer falls back to the other. This screen offers scRGB and HDR10.",
+        "How HDR frames are sent to the screen. Auto uses HDR10 where the screen offers it, otherwise scRGB. A format the screen doesn't offer falls back to the other. This screen offers scRGB only."
+      ]
+    },
+    {
+      "Type": "KSA.GameSettings",
+      "Method": "RowTooltip",
+      "Fields": [
+        "Brightness of white UI and of an exposed scene value of 1. Match it to the system's SDR content brightness so the game sits alongside other windows.",
+        "How HDR frames are sent to the screen. Auto uses scRGB where the screen offers it, otherwise HDR10. A format the screen doesn't offer falls back to the other.",
+        "How HDR frames are sent to the screen. Auto uses scRGB where the screen offers it, otherwise HDR10. A format the screen doesn't offer falls back to the other. This screen offers HDR10 only.",
+        "How HDR frames are sent to the screen. Auto uses scRGB where the screen offers it, otherwise HDR10. A format the screen doesn't offer falls back to the other. This screen offers scRGB and HDR10.",
+        "How HDR frames are sent to the screen. Auto uses scRGB where the screen offers it, otherwise HDR10. A format the screen doesn't offer falls back to the other. This screen offers scRGB only."
+      ]
+    },
+    {
+      "Type": "KSA.Habitat",
+      "Method": "AppendStores",
+      "Fields": [
+        " canister",
+        " canisters",
+        " meal",
+        " meals"
+      ],
+      "Direct": [
+        " canister",
+        " canisters",
+        " meal",
+        " meals"
+      ]
+    },
+    {
+      "Type": "KSA.HabitatZone",
+      "Method": "AppendName",
+      "Fields": [
+        "Zone "
+      ],
+      "Direct": [
+        "Zone "
+      ]
+    },
+    {
+      "Type": "KSA.ImGuiWindow",
+      "Method": "DrawMenuBar",
+      "Fields": [
+        "View"
+      ],
+      "Literals": [
+        "View"
+      ]
+    },
+    {
+      "Type": "KSA.KeyframeAnimationModule",
+      "Method": "ShowContextMenu",
+      "Fields": [
+        "Actuate",
+        "Deploy",
+        "Retract"
+      ],
+      "Literals": [
+        "Actuate",
+        "Deploy",
+        "Retract"
+      ]
+    },
+    {
+      "Type": "KSA.KittenConditionUi",
+      "Method": "AppendTooltip",
+      "Fields": [
+        " again, recovered in ",
+        " for ",
+        ", degraded in ",
+        ", dies in ",
+        ", impaired in ",
+        ", incapacitated in ",
+        "Has ",
+        "No "
+      ],
+      "Direct": [
+        " again, recovered in ",
+        " for ",
+        ", dies in ",
+        ", impaired in ",
+        ", incapacitated in ",
+        "Has ",
+        "No "
+      ]
+    },
+    {
+      "Type": "KSA.KittenConditionUi",
+      "Method": "Format",
+      "Fields": [
+        ": no "
+      ],
+      "Direct": [
+        ": no "
+      ]
+    },
+    {
+      "Type": "KSA.KittenConditionUi",
+      "Method": "GetNeedName",
+      "Fields": [
+        "High CO₂",
+        "Hungry",
+        "Short of air",
+        "Thirsty"
+      ],
+      "Direct": [
+        "High CO₂",
+        "Hungry",
+        "Short of air",
+        "Thirsty"
+      ]
+    },
+    {
+      "Type": "KSA.KittenDeathCauses",
+      "Method": "GetName",
+      "Fields": [
+        "Abandoned",
+        "Aerodynamic forces",
+        "Collision",
+        "Fall",
+        "G-force",
+        "Ground impact",
+        "Hydrodynamic forces",
+        "No CO₂ scrubber",
+        "No food",
+        "No oxygen",
+        "No water",
+        "Ocean impact",
+        "Radiation"
+      ],
+      "Direct": [
+        "Abandoned",
+        "Aerodynamic forces",
+        "Collision",
+        "Fall",
+        "G-force",
+        "Ground impact",
+        "Hydrodynamic forces",
+        "No CO₂ scrubber",
+        "No food",
+        "No water",
+        "Ocean impact",
+        "Radiation"
+      ]
+    },
+    {
+      "Type": "KSA.KittenEva",
+      "Method": "DrawLadderPrompt"
+    },
+    {
+      "Type": "KSA.KittenRosterWindow+Window",
+      "Method": "ToDays"
+    },
+    {
+      "Type": "KSA.LaunchCheck",
+      "Method": "CheckSupplies"
+    },
+    {
+      "Type": "KSA.LifeSupport",
+      "Method": "DrawStateInfo",
+      "Fields": [
+        "Air Left:",
+        "Breathing outside air",
+        "Food Left:",
+        "Habitat Zone:",
+        "Kittens In Zone:",
+        "Scrubbing Left:",
+        "Water Left:"
+      ],
+      "Literals": [
+        "Air Left:",
+        "Breathing outside air",
+        "Food Left:",
+        "Habitat Zone:",
+        "Kittens In Zone:",
+        "Scrubbing Left:",
+        "Water Left:"
+      ],
+      "Direct": [
+        "Lasts ",
+        "No crew",
+        "Out · ",
+        "This part",
+        "Zone "
+      ]
+    },
+    {
+      "Type": "KSA.LifeSupportAlert",
+      "Method": "Draw",
+      "Fields": [
+        "'s suit"
+      ],
+      "Direct": [
+        "'s suit"
+      ]
+    },
+    {
+      "Type": "KSA.LifeSupportAlert",
+      "Method": "DrawClickArea",
+      "Direct": [
+        "Open Life Support"
+      ]
+    },
+    {
+      "Type": "KSA.LifeSupportForecast",
+      "Method": "AppendSummary",
+      "Fields": [
+        "Out"
+      ],
+      "Direct": [
+        "Out"
+      ]
+    },
+    {
+      "Type": "KSA.LifeSupportForecast",
+      "Method": "AppendZone",
+      "Fields": [
+        " · Zone "
+      ],
+      "Direct": [
+        " · Zone "
+      ]
+    },
+    {
+      "Type": "KSA.LifeSupportLadder",
+      "Method": "GetName",
+      "Fields": [
+        "CO₂ scrubber",
+        "Dead",
+        "Degraded",
+        "Healthy",
+        "Impaired",
+        "Incapacitated",
+        "Warning",
+        "air",
+        "food",
+        "oxygen",
+        "water"
+      ],
+      "Direct": [
+        "CO₂ scrubber",
+        "Dead",
+        "Healthy",
+        "Impaired",
+        "Incapacitated",
+        "Warning",
+        "air",
+        "food",
+        "water"
+      ]
+    },
+    {
+      "Type": "KSA.LifeSupportLadder",
+      "Method": "GetTitle",
+      "Fields": [
+        "Air",
+        "CO₂ Scrubber",
+        "Food",
+        "Water"
+      ],
+      "Direct": [
+        "Air",
+        "CO₂ Scrubber",
+        "Food",
+        "Water"
+      ]
+    },
+    {
+      "Type": "KSA.LifeSupportWindow+Window",
+      "Method": "AppendCrew",
+      "Fields": [
+        " assigned",
+        " kitten",
+        " kitten (every seat)",
+        " kittens",
+        " kittens (every seat)",
+        "Assuming "
+      ],
+      "Direct": [
+        " assigned",
+        " kitten",
+        " kitten (every seat)",
+        " kittens",
+        " kittens (every seat)",
+        "Assuming "
+      ]
+    },
+    {
+      "Type": "KSA.LifeSupportWindow+Window",
+      "Method": "AppendLasts",
+      "Fields": [
+        "Lasts ",
+        "Out"
+      ],
+      "Direct": [
+        "Lasts ",
+        "Out"
+      ]
+    },
+    {
+      "Type": "KSA.LifeSupportWindow+Window",
+      "Method": "AppendPlannedCrew",
+      "Fields": [
+        " kitten planned",
+        " kittens planned",
+        "No kittens planned"
+      ],
+      "Direct": [
+        " kitten planned",
+        " kittens planned",
+        "No kittens planned"
+      ]
+    },
+    {
+      "Type": "KSA.LifeSupportWindow+Window",
+      "Method": "AppendStorageName"
+    },
+    {
+      "Type": "KSA.LifeSupportWindow+Window",
+      "Method": "AppendTooltip",
+      "Fields": [
+        " canisters",
+        " meals, ",
+        " · room for "
+      ],
+      "Direct": [
+        " canisters",
+        " meals, ",
+        " · room for "
+      ]
+    },
+    {
+      "Type": "KSA.LifeSupportWindow+Window",
+      "Method": "AppendVehicleMissionTab",
+      "Fields": [
+        "enough",
+        "not used",
+        "short "
+      ],
+      "Direct": [
+        "enough",
+        "not used",
+        "short "
+      ]
+    },
+    {
+      "Type": "KSA.LifeSupportWindow+Window",
+      "Method": "AppendVehicleMissionVerdict",
+      "Fields": [
+        " · Enough for its legs",
+        " · Not used on this mission"
+      ],
+      "Direct": [
+        " · Enough for its legs",
+        " · Not used on this mission"
+      ]
+    },
+    {
+      "Type": "KSA.LifeSupportWindow+Window",
+      "Method": "AppendVesselTab",
+      "Fields": [
+        " · no crew",
+        "Out"
+      ],
+      "Direct": [
+        " · no crew",
+        "Out"
+      ]
+    },
+    {
+      "Type": "KSA.LifeSupportWindow+Window",
+      "Method": "DrawAmount",
+      "Fields": [
+        "CO₂ canisters",
+        "Meals"
+      ],
+      "Literals": [
+        "CO₂ canisters",
+        "Meals"
+      ],
+      "Utf8": [
+        "None to move"
+      ]
+    },
+    {
+      "Type": "KSA.LifeSupportWindow+Window",
+      "Method": "DrawBlockedTooltip",
+      "Fields": [
+        "Every kitten in this zone is incapacitated",
+        "No kitten in this zone to move supplies",
+        "Nothing stored here to move"
+      ],
+      "Literals": [
+        "Every kitten in this zone is incapacitated",
+        "No kitten in this zone to move supplies",
+        "Nothing stored here to move"
+      ]
+    },
+    {
+      "Type": "KSA.LifeSupportWindow+Window",
+      "Method": "DrawCard",
+      "Direct": [
+        " each",
+        " · Storage ",
+        "Habitable "
+      ]
+    },
+    {
+      "Type": "KSA.LifeSupportWindow+Window",
+      "Method": "DrawConnected",
+      "Direct": [
+        " · EVA only",
+        " · behind a closed hatch",
+        " · open hatch",
+        "Docking hatch"
+      ]
+    },
+    {
+      "Type": "KSA.LifeSupportWindow+Window",
+      "Method": "DrawContent",
+      "Utf8": [
+        "No vehicle.",
+        "This vehicle has no habitable parts."
+      ]
+    },
+    {
+      "Type": "KSA.LifeSupportWindow+Window",
+      "Method": "DrawCrew",
+      "Direct": [
+        "Dead",
+        "Healthy"
+      ]
+    },
+    {
+      "Type": "KSA.LifeSupportWindow+Window",
+      "Method": "DrawDestinations",
+      "Direct": [
+        " canisters",
+        " meals, ",
+        " · EVA only",
+        " · behind a closed hatch",
+        " · room for "
+      ]
+    },
+    {
+      "Type": "KSA.LifeSupportWindow+Window",
+      "Method": "DrawRunsOut",
+      "Direct": [
+        " before ",
+        " ends"
+      ]
+    },
+    {
+      "Type": "KSA.LifeSupportWindow+Window",
+      "Method": "DrawShortfalls",
+      "Utf8": [
+        "No CO₂ canisters stored in this zone",
+        "No meals stored in this zone",
+        "No storage: this crew has no food or CO₂ canisters"
+      ]
+    },
+    {
+      "Type": "KSA.LifeSupportWindow+Window",
+      "Method": "DrawStock",
+      "Direct": [
+        " more storage",
+        "Needs "
+      ]
+    },
+    {
+      "Type": "KSA.LifeSupportWindow+Window",
+      "Method": "DrawStorage",
+      "Direct": [
+        " canisters",
+        " meals · "
+      ]
+    },
+    {
+      "Type": "KSA.LifeSupportWindow+Window",
+      "Method": "DrawStoresSliders",
+      "Utf8": [
+        "%d canisters",
+        "%d meals"
+      ]
+    },
+    {
+      "Type": "KSA.LifeSupportWindow+Window",
+      "Method": "DrawToggle",
+      "Fields": [
+        "Highlight",
+        "Highlight lead"
+      ],
+      "Literals": [
+        "Highlight",
+        "Highlight lead"
+      ]
+    },
+    {
+      "Type": "KSA.LifeSupportWindow+Window",
+      "Method": "DrawTransferContent",
+      "Fields": [
+        "Or click a green habitat on the vessel. Esc or right-click stops.",
+        "Pick on vessel"
+      ],
+      "Direct": [
+        "From "
+      ],
+      "Utf8": [
+        "Or click a green habitat on the vessel. Esc or right-click stops.",
+        "To"
+      ]
+    },
+    {
+      "Type": "KSA.LifeSupportWindow+Window",
+      "Method": "DrawTransferWindow",
+      "Direct": [
+        "TRANSFER SUPPLIES"
+      ]
+    },
+    {
+      "Type": "KSA.LifeSupportWindow+Window",
+      "Method": "DrawVehicleMissionSupplies",
+      "Fields": [
+        " runs out at ",
+        " runs out in ",
+        "Air",
+        "CO₂ Scrubber",
+        "Food",
+        "Water"
+      ],
+      "Direct": [
+        " runs out at ",
+        " runs out in ",
+        "Air",
+        "CO₂ Scrubber",
+        "Food",
+        "Water"
+      ]
+    },
+    {
+      "Type": "KSA.LifeSupportWindow+Window",
+      "Method": "DrawVehicleMissionTiming",
+      "Direct": [
+        " left",
+        "Mission over"
+      ],
+      "Utf8": [
+        "Mission timing"
+      ],
+      "Utf8Controls": [
+        "As planned",
+        "From flight plan"
+      ]
+    },
+    {
+      "Type": "KSA.LifeSupportWindow+Window",
+      "Method": "DrawVehicleMissionWorstLine",
+      "Direct": [
+        " · Zone ",
+        "Enough for the mission"
+      ]
+    },
+    {
+      "Type": "KSA.LifeSupportWindow+Window",
+      "Method": "DrawVesselName",
+      "Utf8Controls": [
+        "Switch to"
+      ]
+    },
+    {
+      "Type": "KSA.LifeSupportWindow+Window",
+      "Method": "DrawWorstLine",
+      "Direct": [
+        " · Zone "
+      ]
+    },
+    {
+      "Type": "KSA.LifeSupportWindow+Window",
+      "Method": "DrawZoneTabs",
+      "Direct": [
+        " kitten",
+        " kittens",
+        "Out",
+        "no crew"
+      ]
+    },
+    {
+      "Type": "KSA.MapController",
+      "Method": "DrawCommsRows"
+    },
+    {
+      "Type": "KSA.Part",
+      "Method": "DrawPartInfo",
+      "Fields": [
+        "Area Ratio (sized)",
+        "Engine Core '",
+        "Expansion",
+        "Max Pressure",
+        "Nozzle '",
+        "Reaction",
+        "Stack Invalid"
+      ],
+      "Literals": [
+        "Area Ratio (sized)",
+        "Engine Core '",
+        "Expansion",
+        "Max Pressure",
+        "Nozzle '",
+        "Reaction",
+        "Stack Invalid"
+      ]
+    },
+    {
+      "Type": "KSA.Part",
+      "Method": "DrawTransferButton",
+      "Fields": [
+        "Drain this tank into every tank set to In on another open part window. Uses electrical power.",
+        "Fill this tank from every tank set to Out on another open part window. Uses electrical power."
+      ],
+      "Literals": [
+        "Drain this tank into every tank set to In on another open part window. Uses electrical power.",
+        "Fill this tank from every tank set to Out on another open part window. Uses electrical power."
+      ]
+    },
+    {
+      "Type": "KSA.Part",
+      "Method": "ShowContextMenu",
+      "Fields": [
+        "Propellant Use",
+        "When off, nothing can draw propellant from this tank."
+      ],
+      "Literals": [
+        "Propellant Use",
+        "When off, nothing can draw propellant from this tank."
+      ]
+    },
+    {
+      "Type": "KSA.PartArchetypes",
+      "Method": "AppendRadiationTolerance",
+      "Fields": [
+        "\nRadiation Tolerance: "
+      ],
+      "Direct": [
+        "\nRadiation Tolerance: "
+      ]
+    },
+    {
+      "Type": "KSA.PhysicsStepDiagnostics",
+      "Method": "DrawSection",
+      "Fields": [
+        "Limited By",
+        "Limited By Situation",
+        "Time"
+      ],
+      "Literals": [
+        "Limited By",
+        "Limited By Situation",
+        "Time"
+      ]
+    },
+    {
+      "Type": "KSA.PlanetRenderer",
+      "Method": "OnDrawUI",
+      "Fields": [
+        "Terrain Pre-Pass"
+      ],
+      "Literals": [
+        "Terrain Pre-Pass"
+      ]
+    },
+    {
+      "Type": "KSA.PowerConsumer",
+      "Method": "DrawPowerLeft",
+      "Direct": [
+        "Charging",
+        "No battery",
+        "Not draining",
+        "Out of power"
+      ],
+      "Utf8": [
+        "Power Left:"
+      ]
+    },
+    {
+      "Type": "KSA.PowerConsumer",
+      "Method": "DrawStateInfo",
+      "Direct": [
+        "Failed",
+        "No",
+        "No power",
+        "Off",
+        "On",
+        "Rebooting",
+        "Standby",
+        "Storm standby",
+        "Yes"
+      ],
+      "Utf8": [
+        "Consuming:",
+        "Power Consumption Active:",
+        "Power:"
+      ]
+    },
+    {
+      "Type": "KSA.PowerConsumer",
+      "Method": "DrawSwitchControls",
+      "Fields": [
+        "Auto stands by, drawing no power, while a crewed pod or another probe core flies the vessel, and takes over when nothing else can.",
+        "Stands by, drawing no power, while a radiation storm of S1 or worse is under way at the vessel, as the Space Weather window shows it. On standby the core takes no upsets and half the dose, but cannot fly the vessel unless something else can."
+      ],
+      "Utf8": [
+        "Auto stands by, drawing no power, while a crewed pod or another probe core flies the vessel, and takes over when nothing else can.",
+        "Stands by, drawing no power, while a radiation storm of S1 or worse is under way at the vessel, as the Space Weather window shows it. On standby the core takes no upsets and half the dose, but cannot fly the vessel unless something else can."
+      ]
+    },
+    {
+      "Type": "KSA.Program",
+      "Method": "DrawMenuBar",
+      "Fields": [
+        "Habitat Zones"
+      ],
+      "Literals": [
+        "Habitat Zones"
+      ],
+      "Utf8Controls": [
+        "Crew Clock",
+        "EVA Supplies"
+      ]
+    },
+    {
+      "Type": "KSA.Rendering.CelestialTextureStreamer",
+      "Method": "DrawDebugWindow",
+      "Fields": [
+        " created (churn = allocations over time)",
+        " idle, ",
+        " — unavailable",
+        "AUTO (memory budget extension)",
+        "AUTO (quarter of VRAM)",
+        "Image pool: ",
+        "Manual cap",
+        "Streamed full images: ~"
+      ],
+      "Literals": [
+        " created (churn = allocations over time)",
+        " idle, ",
+        " — unavailable",
+        "Image pool: ",
+        "Streamed full images: ~"
+      ]
+    },
+    {
+      "Type": "KSA.ResourcesPanel",
+      "Method": "Draw",
+      "Fields": [
+        "Air",
+        "CO₂ Scrubber",
+        "Electricity",
+        "Food",
+        "Water"
+      ]
+    },
+    {
+      "Type": "KSA.ResourcesPanel",
+      "Method": "DrawCollapseButton",
+      "Utf8": [
+        "Collapse",
+        "Expand"
+      ]
+    },
+    {
+      "Type": "KSA.ResourcesPanel",
+      "Method": "DrawEditor",
+      "Direct": [
+        "RESOURCES"
+      ]
+    },
+    {
+      "Type": "KSA.ResourcesPanel",
+      "Method": "DrawLifeSupportRow",
+      "Fields": [
+        "Out"
+      ],
+      "Direct": [
+        "Out"
+      ]
+    },
+    {
+      "Type": "KSA.ResourcesPanel",
+      "Method": "DrawRows",
+      "Direct": [
+        " · ZONE ",
+        "Air",
+        "CO₂ Scrubber",
+        "Electricity",
+        "Food",
+        "LIFE SUPPORT",
+        "Open Life Support",
+        "Water"
+      ]
+    },
+    {
+      "Type": "KSA.SeatPicker",
+      "Method": "AppendSeatName",
+      "Fields": [
+        " · Seat "
+      ],
+      "Direct": [
+        " · Seat "
+      ]
+    },
+    {
+      "Type": "KSA.SeatPicker",
+      "Method": "DrawButton",
+      "Fields": [
+        "No empty seat in this zone"
+      ],
+      "Literals": [
+        "No empty seat in this zone"
+      ]
+    },
+    {
+      "Type": "KSA.SimpleCratersModifierReference",
+      "Method": "DrawCurves",
+      "Utf8": [
+        "Ground Color Curve"
+      ]
+    },
+    {
+      "Type": "KSA.SimpleCratersModifierReference",
+      "Method": "DrawParameters",
+      "Utf8": [
+        "Ground Color",
+        "Slope Color",
+        "Slope Strength"
+      ]
+    },
+    {
+      "Type": "KSA.SupplyBars",
+      "Method": "Draw",
+      "Fields": [
+        "Air",
+        "CO₂ Scrubber",
+        "Food",
+        "Water"
+      ],
+      "Direct": [
+        "Air",
+        "CO₂ Scrubber",
+        "Food",
+        "Water"
+      ],
+      "Utf8": [
+        "CO₂ Scrubber"
+      ]
+    },
+    {
+      "Type": "KSA.SupplyBars",
+      "Method": "DrawBar",
+      "Fields": [
+        "Out"
+      ],
+      "Direct": [
+        "Out"
+      ]
+    },
+    {
+      "Type": "KSA.SupplyBars",
+      "Method": "DrawLegLabels",
+      "Fields": [
+        " kitten",
+        " kittens"
+      ],
+      "Direct": [
+        " kitten",
+        " kittens"
+      ]
+    },
+    {
+      "Type": "KSA.SupplyBars",
+      "Method": "DrawRowLabel",
+      "Fields": [
+        "Breathing outside air"
+      ],
+      "Direct": [
+        "Breathing outside air"
+      ]
+    },
+    {
+      "Type": "KSA.SupplyBars",
+      "Method": "DrawVehicleMission",
+      "Fields": [
+        "Air",
+        "CO₂ Scrubber",
+        "Food",
+        "Water"
+      ],
+      "Direct": [
+        "Air",
+        "CO₂ Scrubber",
+        "Food",
+        "Water"
+      ],
+      "Utf8": [
+        "CO₂ Scrubber"
+      ]
+    },
+    {
+      "Type": "KSA.SupplyBars",
+      "Method": "DrawVehicleMissionLine",
+      "Fields": [
+        "last leg ends "
+      ],
+      "Direct": [
+        "last leg ends "
+      ]
+    },
+    {
+      "Type": "KSA.TilingColorModifierReference",
+      "Method": "DrawParameters",
+      "Utf8": [
+        "Frequency",
+        "Order"
+      ]
+    },
+    {
+      "Type": "KSA.TransferPlanner",
+      "Method": "DrawCalculatingSegmentBars"
+    },
+    {
+      "Type": "KSA.TransferPlanner",
+      "Method": "DrawDeltaVShortfall"
+    },
+    {
+      "Type": "KSA.TransferPlanner",
+      "Method": "DrawLifeSupportShortfall",
+      "Fields": [
+        " SHORT",
+        "NOT ENOUGH LIFE SUPPORT: "
+      ],
+      "Direct": [
+        " SHORT",
+        "NOT ENOUGH LIFE SUPPORT: "
+      ]
+    },
+    {
+      "Type": "KSA.TransferPlanner",
+      "Method": "DrawPropellantShortfalls"
+    },
+    {
+      "Type": "KSA.TransferPlanner",
+      "Method": "DrawTargetPeriapsisRow"
+    },
+    {
+      "Type": "KSA.UniverseManifest+Window",
+      "Method": "ClearDebris"
+    },
+    {
+      "Type": "KSA.UniverseManifest+Window",
+      "Method": "GetColumnName",
+      "Direct": [
+        "Life Support"
+      ]
+    },
+    {
+      "Type": "KSA.Vehicle",
+      "Method": "CreditAvionics",
+      "Fields": [
+        " of its tolerance.",
+        ": a probe core has failed from radiation.",
+        ": a probe core is wearing out from radiation, "
+      ],
+      "Direct": [
+        " of its tolerance.",
+        ": a probe core has failed from radiation.",
+        ": a probe core is wearing out from radiation, "
+      ]
+    },
+    {
+      "Type": "KSA.Vehicle",
+      "Method": "CreditCondition",
+      "Fields": [
+        " is ",
+        ": no ",
+        "degraded",
+        "incapacitated"
+      ],
+      "Direct": [
+        " is ",
+        ": no ",
+        "impaired",
+        "incapacitated"
+      ]
+    },
+    {
+      "Type": "KSA.Vehicle",
+      "Method": "CreditCrewStats",
+      "Fields": [
+        " is close to a lethal radiation dose!"
+      ]
+    },
+    {
+      "Type": "KSA.Vehicle",
+      "Method": "CreditDose",
+      "Direct": [
+        " is close to a lethal radiation dose!"
+      ]
+    },
+    {
+      "Type": "KSA.Vehicle",
+      "Method": "KillCrewOutOfLifeSupport",
+      "Direct": [
+        " died: no "
+      ]
+    },
+    {
+      "Type": "KSA.Vehicle",
+      "Method": "KillDyingCrew",
+      "Direct": [
+        " died on EVA: no "
+      ]
+    },
+    {
+      "Type": "KSA.Vehicle",
+      "Method": "RaiseLifeSupportAlert",
+      "Direct": [
+        " runs out in ",
+        " zone ",
+        "'s suit",
+        ": out of "
+      ]
+    },
+    {
+      "Type": "KSA.Vehicle",
+      "Method": "RollUpset",
+      "Fields": [
+        ": probe core rebooting after a radiation upset."
+      ],
+      "Direct": [
+        ": probe core rebooting after a radiation upset."
+      ]
+    },
+    {
+      "Type": "KSA.Vehicle",
+      "Method": "UpdateControl",
+      "Fields": [
+        " is out of control: every kitten in the command pod is incapacitated.",
+        " is out of control: its probe core has failed.",
+        " is out of control: its probe core is out of power."
+      ],
+      "Direct": [
+        " is out of control: every kitten in the command pod is incapacitated.",
+        " is out of control: its probe core has failed.",
+        " is out of control: its probe core is out of power."
+      ]
+    },
+    {
+      "Type": "KSA.Vehicle",
+      "Method": "UpdateProbePowerWarning",
+      "Fields": [
+        ": probe core power runs out in "
+      ],
+      "Direct": [
+        ": probe core power runs out in "
+      ]
+    },
+    {
+      "Type": "KSA.Vehicle",
+      "Method": "UpdateStormStandbyAlert",
+      "Fields": [
+        " radiation storm passes.",
+        ": probe core standing by until the S",
+        ": the radiation storm has passed, probe core back on."
+      ],
+      "Direct": [
+        " radiation storm passes.",
+        ": probe core standing by until the S",
+        ": the radiation storm has passed, probe core back on."
+      ]
+    },
+    {
+      "Type": "KSA.VehicleEditingSpace",
+      "Method": "DrawStageWindow",
+      "Fields": [
+        "REFILL CONSUMABLES"
+      ],
+      "Literals": [
+        "REFILL CONSUMABLES"
+      ]
+    },
+    {
+      "Type": "KSA.VehicleEditor",
+      "Method": "DrawCameraNavBall",
+      "Fields": [
+        "Snap camera to back view",
+        "Snap camera to bottom view",
+        "Snap camera to front view",
+        "Snap camera to left view",
+        "Snap camera to right view",
+        "Snap camera to top view"
+      ]
+    },
+    {
+      "Type": "KSA.VehicleEditor",
+      "Method": "DrawGizmoToolbarButtons",
+      "Fields": [
+        "Snap camera to back view",
+        "Snap camera to bottom view",
+        "Snap camera to front view",
+        "Snap camera to left view",
+        "Snap camera to right view",
+        "Snap camera to top view"
+      ]
+    },
+    {
+      "Type": "KSA.VehicleEditor",
+      "Method": "DrawGrainCombo",
+      "Fields": [
+        "Snap camera to back view",
+        "Snap camera to bottom view",
+        "Snap camera to front view",
+        "Snap camera to left view",
+        "Snap camera to right view",
+        "Snap camera to top view",
+        "Thrust Profile"
+      ],
+      "Literals": [
+        "Thrust Profile"
+      ]
+    },
+    {
+      "Type": "KSA.VehicleEditor",
+      "Method": "DrawGrainReaction",
+      "Fields": [
+        "Reaction",
+        "Snap camera to back view",
+        "Snap camera to bottom view",
+        "Snap camera to front view",
+        "Snap camera to left view",
+        "Snap camera to right view",
+        "Snap camera to top view"
+      ],
+      "Literals": [
+        "Reaction"
+      ]
+    },
+    {
+      "Type": "KSA.VehicleEditor",
+      "Method": "DrawGrainSection",
+      "Fields": [
+        "Auto",
+        "Nozzle Area Ratio",
+        "Refill",
+        "Snap camera to back view",
+        "Snap camera to bottom view",
+        "Snap camera to front view",
+        "Snap camera to left view",
+        "Snap camera to right view",
+        "Snap camera to top view"
+      ],
+      "Literals": [
+        "Auto",
+        "Nozzle Area Ratio",
+        "Refill"
+      ]
+    },
+    {
+      "Type": "KSA.VehicleEditor",
+      "Method": "DrawHistoryDebugWindow",
+      "Direct": [
+        " redo",
+        " undo / "
+      ]
+    },
+    {
+      "Type": "KSA.VehicleEditor",
+      "Method": "DrawLaunchUi",
+      "Fields": [
+        "NO CREW ASSIGNED",
+        "No kittens have been assigned to any seat. Launch anyway?",
+        "Snap camera to back view",
+        "Snap camera to bottom view",
+        "Snap camera to front view",
+        "Snap camera to left view",
+        "Snap camera to right view",
+        "Snap camera to top view"
+      ]
+    },
+    {
+      "Type": "KSA.VehicleEditor",
+      "Method": "DrawNozzleExpansionSection",
+      "Fields": [
+        "Area Ratio Multiplier",
+        "Snap camera to back view",
+        "Snap camera to bottom view",
+        "Snap camera to front view",
+        "Snap camera to left view",
+        "Snap camera to right view",
+        "Snap camera to top view"
+      ],
+      "Literals": [
+        "Area Ratio Multiplier"
+      ]
+    },
+    {
+      "Type": "KSA.VehicleEditor",
+      "Method": "DrawParachuteSection",
+      "Fields": [
+        "Canopies",
+        "Canopy Color",
+        "Cut In Sequence",
+        "Deploy Altitude",
+        "Diameter",
+        "G-Limit",
+        "Reef Duration",
+        "Reef Ratio",
+        "Riser Length",
+        "Snap camera to back view",
+        "Snap camera to bottom view",
+        "Snap camera to front view",
+        "Snap camera to left view",
+        "Snap camera to right view",
+        "Snap camera to top view"
+      ],
+      "Literals": [
+        "Canopies",
+        "Canopy Color",
+        "Cut In Sequence",
+        "Deploy Altitude",
+        "Diameter",
+        "G-Limit",
+        "Reef Duration",
+        "Reef Ratio",
+        "Riser Length"
+      ]
+    },
+    {
+      "Type": "KSA.VehicleEditor",
+      "Method": "DrawPartAsmbAxisGizmos",
+      "Fields": [
+        "Snap camera to back view",
+        "Snap camera to bottom view",
+        "Snap camera to front view",
+        "Snap camera to left view",
+        "Snap camera to right view",
+        "Snap camera to top view"
+      ]
+    },
+    {
+      "Type": "KSA.VehicleEditor",
+      "Method": "DrawPartUi",
+      "Fields": [
+        " tank",
+        "Charge",
+        "Create New Vehicle",
+        "Decoupler Enabled",
+        "Refill",
+        "Snap camera to back view",
+        "Snap camera to bottom view",
+        "Snap camera to front view",
+        "Snap camera to left view",
+        "Snap camera to right view",
+        "Snap camera to top view"
+      ],
+      "Literals": [
+        " tank",
+        "Charge",
+        "Create New Vehicle",
+        "Decoupler Enabled",
+        "Life Support",
+        "Propellant",
+        "Refill"
+      ]
+    },
+    {
+      "Type": "KSA.VehicleEditor",
+      "Method": "DrawSubPartUi",
+      "Fields": [
+        "Snap camera to back view",
+        "Snap camera to bottom view",
+        "Snap camera to front view",
+        "Snap camera to left view",
+        "Snap camera to right view",
+        "Snap camera to top view"
+      ]
+    },
+    {
+      "Type": "KSA.VehicleEditor",
+      "Method": "DrawSymmetryToolbarButtons",
+      "Fields": [
+        "Snap camera to back view",
+        "Snap camera to bottom view",
+        "Snap camera to front view",
+        "Snap camera to left view",
+        "Snap camera to right view",
+        "Snap camera to top view"
+      ]
+    },
+    {
+      "Type": "KSA.VehicleEditor",
+      "Method": "DrawTankGroupControls",
+      "Fields": [
+        "Contents",
+        "Propellant Use",
+        "Role Affinity:",
+        "Snap camera to back view",
+        "Snap camera to bottom view",
+        "Snap camera to front view",
+        "Snap camera to left view",
+        "Snap camera to right view",
+        "Snap camera to top view",
+        "When off, nothing can draw propellant from this tank.",
+        "Which consumer kinds this tank automatically provides propellant for."
+      ],
+      "Literals": [
+        "Auto",
+        "Contents",
+        "Propellant Use",
+        "Role Affinity:",
+        "When off, nothing can draw propellant from this tank.",
+        "Which consumer kinds this tank automatically provides propellant for."
+      ]
+    },
+    {
+      "Type": "KSA.VehicleEditor",
+      "Method": "DrawTankGroupFillSliders",
+      "Fields": [
+        "Snap camera to back view",
+        "Snap camera to bottom view",
+        "Snap camera to front view",
+        "Snap camera to left view",
+        "Snap camera to right view",
+        "Snap camera to top view",
+        "Volume - "
+      ],
+      "Literals": [
+        "Volume - "
+      ]
+    },
+    {
+      "Type": "KSA.VehicleEditor",
+      "Method": "DrawTransformMenu",
+      "Fields": [
+        "Snap camera to back view",
+        "Snap camera to bottom view",
+        "Snap camera to front view",
+        "Snap camera to left view",
+        "Snap camera to right view",
+        "Snap camera to top view"
+      ]
+    },
+    {
+      "Type": "KSA.VehicleEditor",
+      "Method": "GetCameraToolbarSegmentLabelWidth",
+      "Fields": [
+        "Snap camera to back view",
+        "Snap camera to bottom view",
+        "Snap camera to front view",
+        "Snap camera to left view",
+        "Snap camera to right view",
+        "Snap camera to top view"
+      ]
+    },
+    {
+      "Type": "KSA.VehicleEditor",
+      "Method": "OnDrawUi",
+      "Fields": [
+        "Snap camera to back view",
+        "Snap camera to bottom view",
+        "Snap camera to front view",
+        "Snap camera to left view",
+        "Snap camera to right view",
+        "Snap camera to top view"
+      ],
+      "Direct": [
+        "Center of Mass: Hidden (grey: dry, blue: wet)",
+        "Center of Mass: Shown (grey: dry, blue: wet)"
+      ]
+    },
+    {
+      "Type": "KSA.VehicleEditor+PartWindow",
+      "Method": "DrawPartTooltipCard",
+      "Direct": [
+        " to change variant",
+        "< > or ",
+        "Variant"
+      ]
+    },
+    {
+      "Type": "KSA.VehicleEditor+PartWindow",
+      "Method": "OnDrawUi",
+      "Fields": [
+        "Life Support",
+        "Panels"
+      ],
+      "Literals": [
+        "Life Support",
+        "Panels"
+      ]
+    },
+    {
+      "Type": "KSA.VehicleLaunchMenu",
+      "Method": "DrawLaunchUi",
+      "Fields": [
+        "NO CREW ASSIGNED",
+        "No kittens have been assigned to any seat. Launch anyway?"
+      ]
+    },
+    {
+      "Type": "KSA.VehicleLaunchMenu",
+      "Method": "DrawVehicleMissionStatus",
+      "Direct": [
+        "Enough for the mission",
+        "Mission"
+      ],
+      "Utf8": [
+        "Mission",
+        "No mission: supplies aren't checked."
+      ]
+    },
+    {
+      "Type": "KSA.VehicleMissionPicker",
+      "Method": "AppendDestination",
+      "Fields": [
+        "Low orbit",
+        "None"
+      ],
+      "Direct": [
+        "Low orbit",
+        "None"
+      ]
+    },
+    {
+      "Type": "KSA.VehicleMissionPicker",
+      "Method": "AppendPlan",
+      "Fields": [
+        "Flyby",
+        "Land",
+        "One way",
+        "Orbit",
+        "Return"
+      ],
+      "Direct": [
+        "Flyby",
+        "Land",
+        "One way",
+        "Orbit",
+        "Return"
+      ]
+    },
+    {
+      "Type": "KSA.VehicleMissionPicker",
+      "Method": "AppendSummary",
+      "Fields": [
+        "Custom · ",
+        "None"
+      ],
+      "Direct": [
+        "Custom · ",
+        "None"
+      ]
+    },
+    {
+      "Type": "KSA.VehicleMissionPicker",
+      "Method": "Draw",
+      "Direct": [
+        "Mission"
+      ]
+    },
+    {
+      "Type": "KSA.VehicleMissionPicker",
+      "Method": "DrawBreakdown",
+      "Direct": [
+        " can't come straight back. Pick Orbit, Land or One way.",
+        " isn't in this star system.",
+        "A flyby of ",
+        "Back ",
+        "Out ",
+        "Stay "
+      ],
+      "Utf8": [
+        "Hohmann transfer times",
+        "No mission: supplies aren't checked against a length.",
+        "Straight line at cruise speed",
+        "The stay waits for the next return window."
+      ]
+    },
+    {
+      "Type": "KSA.VehicleMissionPicker",
+      "Method": "DrawChoices",
+      "Utf8": [
+        "Stay"
+      ],
+      "Utf8Controls": [
+        "Custom"
+      ]
+    },
+    {
+      "Type": "KSA.VehicleMissionPicker",
+      "Method": "DrawCruiseSpeed",
+      "Utf8": [
+        "Cruise"
+      ]
+    },
+    {
+      "Type": "KSA.VehicleMissionPicker",
+      "Method": "DrawCustomLength",
+      "Utf8": [
+        "For trips the picker can't describe.",
+        "Length"
+      ]
+    },
+    {
+      "Type": "KSA.VehicleMissionPicker",
+      "Method": "DrawDestinationOptions",
+      "Utf8Controls": [
+        "Low orbit",
+        "None"
+      ]
+    },
+    {
+      "Type": "KSA.VehicleMissionPicker",
+      "Method": "DrawStockAll",
+      "Direct": [
+        "Air",
+        "Water"
+      ]
+    },
+    {
+      "Type": "KSA.VehicleMissionPicker",
+      "Method": "DrawTankSupply",
+      "Direct": [
+        " more ",
+        " · mission needs ",
+        " · tanks fit ",
+        ": holds ",
+        "Needs ",
+        "air",
+        "water"
+      ]
+    },
+    {
+      "Type": "KSA.VehicleMissionPlannerWindow+Window",
+      "Method": "AppendTimelineLabel"
+    },
+    {
+      "Type": "KSA.VehicleMissionPlannerWindow+Window",
+      "Method": "ArrivalName"
+    },
+    {
+      "Type": "KSA.VehicleMissionPlannerWindow+Window",
+      "Method": "DrawRunOut"
+    },
+    {
+      "Type": "KSA.VehicleMissionPlannerWindow+Window",
+      "Method": "DrawTimelineBar"
+    },
+    {
+      "Type": "KSA.VehicleMissionPlannerWindow+Window",
+      "Method": "KindName"
+    },
+    {
+      "Type": "KSA.VehicleMissionPlannerWindow+Window",
+      "Method": "LegName"
+    },
+    {
+      "Type": "KSA.VehicleMissionPlannerWindow+Window",
+      "Method": "SetSegmentTooltip"
+    },
+    {
+      "Type": "KSA.VehicleMissionTransfer",
+      "Method": "AppendComparison",
+      "Fields": [
+        ", ARRIVE DAY ",
+        ", DAY ",
+        ". THIS TRANSFER: ",
+        "MISSION: "
+      ],
+      "Direct": [
+        ", ARRIVE DAY ",
+        ", DAY ",
+        ". THIS TRANSFER: ",
+        "MISSION: "
+      ]
+    },
+    {
+      "Type": "KSA.VehicleMissionTransfer",
+      "Method": "DrawSupplies",
+      "Direct": [
+        " SHORT BY ",
+        " · ZONE ",
+        "ENOUGH",
+        "MISSION "
+      ]
+    },
+    {
+      "Type": "KSA.VolumetricExhaustRenderer",
+      "Method": "OnDrawUi",
+      "Fields": [
+        "Atm pressure value"
+      ],
+      "Literals": [
+        "Atm pressure value"
+      ]
+    },
+    {
+      "Type": "KSA.VolumetricTrailRenderer",
+      "Method": "OnDrawUi",
+      "Fields": [
+        "Max voxel refs"
+      ],
+      "Literals": [
+        "Max voxel refs"
+      ]
+    },
+    {
+      "Type": "KSA.ZoneVehicleMission",
+      "Method": "AppendShortBy",
+      "Fields": [
+        " short by "
+      ],
+      "Direct": [
+        " short by "
+      ]
+    },
+    {
+      "Type": "KSA.ZoneVehicleMission",
+      "Method": "get_FirstName",
+      "Fields": [
+        "Air",
+        "CO₂ Scrubber",
+        "Food",
+        "Water"
+      ],
+      "Direct": [
+        "Air",
+        "CO₂ Scrubber",
+        "Food",
+        "Water"
+      ]
+    }
+  ],
+  "exclude": [
+    [
+      "KSA.Aero.AeroMeshDebugDraw",
+      "Draw"
+    ],
+    [
+      "KSA.Aero.AeroMeshDebugDraw",
+      "DrawNormals"
+    ],
+    [
+      "KSA.Aero.AeroMeshDebugDraw",
+      "DrawReadout"
+    ],
+    [
+      "KSA.AerodynamicEffectsRenderer",
+      "DrawDebugWindow"
+    ],
+    [
+      "KSA.BeachProfileModifierReference",
+      "DrawCurves"
+    ],
+    [
+      "KSA.BeachProfileModifierReference",
+      "DrawParameters"
+    ],
+    [
+      "KSA.ClutterSparseTextures",
+      "DrawDebug"
+    ],
+    [
+      "KSA.ColliderDebugDraw",
+      "Draw"
+    ],
+    [
+      "KSA.ColliderDebugDraw",
+      "DrawArc"
+    ],
+    [
+      "KSA.ColliderDebugDraw",
+      "DrawBillboardCircle"
+    ],
+    [
+      "KSA.ColliderDebugDraw",
+      "DrawConvexHullCollider"
+    ],
+    [
+      "KSA.ColliderDebugDraw",
+      "DrawRing"
+    ],
+    [
+      "KSA.ColliderDebugDraw",
+      "DrawSeam"
+    ],
+    [
+      "KSA.CommsRulesUi",
+      "DrawScaleCombo"
+    ],
+    [
+      "KSA.CrewClock",
+      "Draw"
+    ],
+    [
+      "KSA.CrewClock",
+      "DrawEvent"
+    ],
+    [
+      "KSA.CrewClock",
+      "DrawSizeButton"
+    ],
+    [
+      "KSA.CrewPlan",
+      "DrawCell"
+    ],
+    [
+      "KSA.CrewPlan",
+      "DrawZoneRow"
+    ],
+    [
+      "KSA.CrewPortraitPanel",
+      "DrawFitted"
+    ],
+    [
+      "KSA.EngineDesigner",
+      "DrawCycleOption"
+    ],
+    [
+      "KSA.EngineDesigner",
+      "DrawNozzleData"
+    ],
+    [
+      "KSA.EngineeringWindow",
+      "Draw"
+    ],
+    [
+      "KSA.EngineeringWindow",
+      "DrawStats"
+    ],
+    [
+      "KSA.GaugeButtonComms",
+      "OnHovered"
+    ],
+    [
+      "KSA.Kfs.KfsDebugWindow",
+      "AllocationRow"
+    ],
+    [
+      "KSA.Kfs.KfsDebugWindow",
+      "DrawAllocations"
+    ],
+    [
+      "KSA.Kfs.KfsDebugWindow",
+      "DrawDispatchFlame"
+    ],
+    [
+      "KSA.Kfs.KfsDebugWindow",
+      "DrawEnable"
+    ],
+    [
+      "KSA.Kfs.KfsDebugWindow",
+      "DrawPerf"
+    ],
+    [
+      "KSA.Kfs.KfsDebugWindow",
+      "DrawPerfEditor"
+    ],
+    [
+      "KSA.Kfs.KfsDebugWindow",
+      "DrawPerfMachine"
+    ],
+    [
+      "KSA.Kfs.KfsDebugWindow",
+      "DrawPerfTimings"
+    ],
+    [
+      "KSA.Kfs.KfsDebugWindow",
+      "OnDrawUi"
+    ],
+    [
+      "KSA.Kfs.KfsDebugWindow",
+      "PerfCell"
+    ],
+    [
+      "KSA.Kfs.KfsEditorWindow",
+      "Bar"
+    ],
+    [
+      "KSA.Kfs.KfsEditorWindow",
+      "DrawBus"
+    ],
+    [
+      "KSA.Kfs.KfsEditorWindow",
+      "DrawConsoleLines"
+    ],
+    [
+      "KSA.Kfs.KfsEditorWindow",
+      "DrawContent"
+    ],
+    [
+      "KSA.Kfs.KfsEditorWindow",
+      "DrawDiagnostics"
+    ],
+    [
+      "KSA.Kfs.KfsEditorWindow",
+      "DrawDisassembly"
+    ],
+    [
+      "KSA.Kfs.KfsEditorWindow",
+      "DrawEditor"
+    ],
+    [
+      "KSA.Kfs.KfsEditorWindow",
+      "DrawEditorRows"
+    ],
+    [
+      "KSA.Kfs.KfsEditorWindow",
+      "DrawExampleItems"
+    ],
+    [
+      "KSA.Kfs.KfsEditorWindow",
+      "DrawFileTree"
+    ],
+    [
+      "KSA.Kfs.KfsEditorWindow",
+      "DrawFolder"
+    ],
+    [
+      "KSA.Kfs.KfsEditorWindow",
+      "DrawListing"
+    ],
+    [
+      "KSA.Kfs.KfsEditorWindow",
+      "DrawMenuBar"
+    ],
+    [
+      "KSA.Kfs.KfsEditorWindow",
+      "DrawNan"
+    ],
+    [
+      "KSA.Kfs.KfsEditorWindow",
+      "DrawProfiler"
+    ],
+    [
+      "KSA.Kfs.KfsEditorWindow",
+      "DrawReport"
+    ],
+    [
+      "KSA.Kfs.KfsEditorWindow",
+      "DrawScope"
+    ],
+    [
+      "KSA.Kfs.KfsEditorWindow",
+      "DrawSram"
+    ],
+    [
+      "KSA.Kfs.KfsEditorWindow",
+      "DrawStatusLine"
+    ],
+    [
+      "KSA.Kfs.KfsEditorWindow",
+      "DrawToolbar"
+    ],
+    [
+      "KSA.Kfs.KfsEditorWindow",
+      "IconButton"
+    ],
+    [
+      "KSA.Kfs.KfsEditorWindow",
+      "IconToggle"
+    ],
+    [
+      "KSA.Kfs.KfsEditorWindow",
+      "TextColoredNum"
+    ],
+    [
+      "KSA.Kfs.KfsEditorWindow",
+      "TextNum"
+    ],
+    [
+      "KSA.Kfs.KfsEditorWindow",
+      "TextWritten"
+    ],
+    [
+      "KSA.Kfs.KfsEditorWindow",
+      "ToggleButton"
+    ],
+    [
+      "KSA.Kfs.KfsEditorWindow",
+      "WrappedTooltip"
+    ],
+    [
+      "KSA.Kfs.KfsNewPopup",
+      "OnDrawUi"
+    ],
+    [
+      "KSA.Kfs.KfsReferenceWindow",
+      "DrawContent"
+    ],
+    [
+      "KSA.Kfs.KfsReferenceWindow",
+      "DrawOpcodes"
+    ],
+    [
+      "KSA.Kfs.KfsReferenceWindow",
+      "DrawServices"
+    ],
+    [
+      "KSA.Kfs.KfsTextBoxWidget",
+      "Draw"
+    ],
+    [
+      "KSA.KittenConditionUi",
+      "DrawTooltip"
+    ],
+    [
+      "KSA.KittenEva",
+      "DrawSuitLostTooltip"
+    ],
+    [
+      "KSA.LatLonAltColorMaskModifierReference",
+      "DrawCurves"
+    ],
+    [
+      "KSA.LatLonAltColorMaskModifierReference",
+      "DrawParameters"
+    ],
+    [
+      "KSA.Part",
+      "DrawRocketInfo"
+    ],
+    [
+      "KSA.PartPicking",
+      "DrawTooltip"
+    ],
+    [
+      "KSA.Rendering.VesselReflectionProbe",
+      "DrawDebugCross"
+    ],
+    [
+      "KSA.Rendering.VesselReflectionProbe",
+      "DrawDebugWindow"
+    ],
+    [
+      "KSA.Rendering.VesselReflectionProbe",
+      "DrawMenu"
+    ],
+    [
+      "KSA.Rendering.Water.Shoreline.BeachTerrainDebug",
+      "Draw"
+    ],
+    [
+      "KSA.Rendering.Water.Shoreline.BeachTerrainDebug",
+      "DrawTimings"
+    ],
+    [
+      "KSA.Rendering.Water.Shoreline.BeachTerrainDebug",
+      "DrawVram"
+    ],
+    [
+      "KSA.Rendering.Water.Shoreline.BeachTerrainDebug",
+      "Hint"
+    ],
+    [
+      "KSA.Rendering.Water.Shoreline.ShoreTestPoses",
+      "Draw"
+    ],
+    [
+      "KSA.Rendering.Water.Shoreline.ShorelineWindow",
+      "Draw"
+    ],
+    [
+      "KSA.Rendering.Water.Shoreline.ShorelineWindow",
+      "DrawWaveDamping"
+    ],
+    [
+      "KSA.SupplyBars",
+      "DrawRowTooltip"
+    ],
+    [
+      "KSA.UncompressedSave",
+      "DrawSystemCell"
+    ],
+    [
+      "KSA.VehicleSolverAttribution",
+      "Draw"
+    ],
+    [
+      "KSA.VolumetricTrailRenderer",
+      "DrawReferenceCountStat"
+    ]
+  ]
+}

@@ -82,9 +82,19 @@ public static class ExpandedUi
         foreach(var entry in pack.Display)cached[entry.Key]=entry.Value;
         allText[pack]=cached;return cached;
     }
+    // Reuse short captions only inside their reviewed window or section.
+    static string? ContextKey(string text)
+    {
+        var owner = Context?.DeclaringType?.FullName;
+        return owner is "KSA.VehicleMissionPlannerWindow+Window" or "KSA.ResourceTransferSection"
+            or "KSA.DestinationBrowserWindow+Window" ? owner + "|" + text : null;
+    }
+
     public static string Text(string original)
     {
         if(contexts is {Count:>0} && Runtime.CurrentPack.Display.TryGetValue(Identity(contexts.Peek())+"|"+original,out var scoped)) return scoped;
+        if (original == "Transfer###Transfer" && ContextKey("Transfer") is { } transferKey && Runtime.CurrentPack.Display.TryGetValue(transferKey, out var transfer)) return transfer + "###Transfer";
+        if (ContextKey(original) is { } key && Runtime.CurrentPack.Display.TryGetValue(key, out var caption)) return caption;
         return DisplayDictionary(Runtime.CurrentPack).GetValueOrDefault(original,original);
     }
     public static string Menu(string original)
@@ -92,6 +102,7 @@ public static class ExpandedUi
         int marker=original.IndexOf("##",StringComparison.Ordinal);
         string visible=marker<0?original:original[..marker];
         bool known=Runtime.Packs.Values.Any(p=>DisplayDictionary(p).ContainsKey(visible)
+            || (ContextKey(visible) is { } key && p.Display.ContainsKey(key))
             ||(Context is not null&&p.Display.ContainsKey(Identity(Context)+"|"+visible)));
         if(!known) return original;
         int stable=original.IndexOf("###",StringComparison.Ordinal);
@@ -221,6 +232,12 @@ public static class EnumComboDisplayPatch
         .SelectMany(m=>PatchProcessor.GetOriginalInstructions(m).Select(i=>i.operand).OfType<MethodInfo>())
         .Where(m=>m.DeclaringType==typeof(ImGuiHelper)&&m.Name is "DrawCombo" or "DrawComboWithTooltips"
             &&m.IsGenericMethod&&!m.ContainsGenericParameters&&m.GetGenericArguments().Length==1&&m.GetGenericArguments()[0].IsEnum)
+        // 6067 forwards the four-argument overload to the visible-values overload.
+        .Append(AccessTools.GetDeclaredMethods(typeof(ImGuiHelper)).Single(m => m.Name == "DrawCombo"
+            && m.IsGenericMethodDefinition && m.GetParameters().Length == 5
+            && m.GetParameters()[3].ParameterType.IsGenericType
+            && m.GetParameters()[3].ParameterType.GetGenericTypeDefinition() == typeof(ReadOnlySpan<>))
+            .MakeGenericMethod(typeof(SignalLossControl)))
         .Distinct();
     public static bool Preview(ImString id,ImString value,ImGuiComboFlags flags)
         =>ImGui.BeginCombo(id,ExpandedUi.PlainCaption(value),flags);
@@ -458,7 +475,7 @@ public static class ExpandedUiPatch
                     yield return new CodeInstruction(OpCodes.Ldc_I4,anomalies++);
                     yield return new CodeInstruction(OpCodes.Call,AccessTools.Method(typeof(ExpandedUi),nameof(ExpandedUi.OrbitAnomaly)));
                 }
-                else if(!IsHelperField(next)&&!IsInternalId(next))yield return new CodeInstruction(OpCodes.Call,AccessTools.Method(typeof(ExpandedUi),IsInteractive(next)?nameof(ExpandedUi.MenuCaption):nameof(ExpandedUi.PlainCaption)));
+                else if(__originalMethod.DeclaringType != typeof(CommsRulesUi) && !IsHelperField(next)&&!IsInternalId(next))yield return new CodeInstruction(OpCodes.Call,AccessTools.Method(typeof(ExpandedUi),IsInteractive(next)?nameof(ExpandedUi.MenuCaption):nameof(ExpandedUi.PlainCaption)));
             }
         }
         if(__originalMethod.DeclaringType==typeof(Burn)&&__originalMethod.Name=="DrawBurnInfo"&&anomalies!=2)

@@ -1,8 +1,8 @@
 # StarMap / Borea 安装与迁移
 
-公开发行版 0.1.9 对应 5901。以下说明适用于从本源码构建的 0.1.10（5949）。
+公开发行版 0.1.10 对应 5949。以下说明适用于从本源码构建的 0.1.11（6067）。
 
-标准模组包为 **KsaChinese-0.1.10.zip**，只适配 Windows x64 的 KSA **2026.11.25.5949**，需要 .NET 10 x64 Runtime 和 **StarMap 0.5.4**。包不附带加载器、启动器或游戏文件。代码和译文为 MIT；Noto Sans SC 字体子集为 OFL-1.1，来源见包内 THIRD_PARTY.md 和许可文件。
+标准模组包为 **KsaChinese-0.1.11.zip**，只适配 Windows x64 的 KSA **2026.12.7.6067**，需要 .NET 10 x64 Runtime 和 **StarMap 0.5.4**。包不附带加载器、启动器或游戏文件。代码和译文为 MIT；Noto Sans SC 字体子集为 OFL-1.1，来源见包内 THIRD_PARTY.md 和许可文件。
 
 ## Borea
 

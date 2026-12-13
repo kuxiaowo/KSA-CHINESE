@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "ledger_rows": 7314,
+  "ledger_rows": 7402,
   "review_status_counts": {
-    "reviewed": 7183,
-    "defer": 49,
+    "reviewed": 7241,
+    "defer": 61,
     "contextual": 2,
-    "retired": 80
+    "retired": 98
   },
   "active_translation_sections": {
     "native": 556,
@@ -14,18 +14,48 @@
     "tooltips": 171,
     "editor": 171,
     "startup": 39,
-    "parts": 904,
-    "controls": 114,
+    "parts": 898,
+    "controls": 115,
     "hud": 43,
     "planning": 245,
     "utility": 301,
     "gauges": 87,
     "scoped": 13,
-    "display": 2654,
+    "display": 2735,
     "content": 268,
     "history": 1319
   },
   "excluded_entries": [
+    {
+      "id": "6067-display5-003",
+      "status": "defer",
+      "notes": "原版已有材质显示名或换行文本，复用原译文。未找到独立 Use 字面量的条目暂缓。"
+    },
+    {
+      "id": "6067-display5-000",
+      "status": "defer",
+      "notes": "原版已有材质显示名或换行文本，复用原译文。未找到独立 Use 字面量的条目暂缓。"
+    },
+    {
+      "id": "6067-display5-002",
+      "status": "defer",
+      "notes": "原版已有材质显示名或换行文本，复用原译文。未找到独立 Use 字面量的条目暂缓。"
+    },
+    {
+      "id": "6067-display5-001",
+      "status": "defer",
+      "notes": "原版已有材质显示名或换行文本，复用原译文。未找到独立 Use 字面量的条目暂缓。"
+    },
+    {
+      "id": "6067-display5-022",
+      "status": "defer",
+      "notes": "原版已有材质显示名或换行文本，复用原译文。未找到独立 Use 字面量的条目暂缓。"
+    },
+    {
+      "id": "6067-display-038",
+      "status": "defer",
+      "notes": "原版已有材质显示名或换行文本，复用原译文。未找到独立 Use 字面量的条目暂缓。"
+    },
     {
       "id": "editor:ALL",
       "status": "defer",
@@ -94,7 +124,7 @@
     {
       "id": "literals:KITTENS",
       "status": "defer",
-      "notes": "逐条对照所示按钮/区域/说明原文；未改变操作回调，状态提示和玩家内容分开。 当前源文未直接匹配且尚未核实动态生成路径，暂缓。"
+      "notes": "6067 术语统一，沿用 cxxy161 / Hydregen 的喵航员和公告板译法。"
     },
     {
       "id": "literals:OCEAN",
@@ -157,39 +187,129 @@
       "notes": "逐条对照所示按钮/区域/说明原文；未改变操作回调，状态提示和玩家内容分开。 当前源文未直接匹配且尚未核实动态生成路径，暂缓。"
     },
     {
+      "id": "5901-native-0180",
+      "status": "retired",
+      "notes": "6067 LStrings 已移除或更新该键，旧记录保留在原版本底稿。"
+    },
+    {
+      "id": "5901-native-0183",
+      "status": "retired",
+      "notes": "6067 LStrings 已移除或更新该键，旧记录保留在原版本底稿。"
+    },
+    {
+      "id": "5901-native-0182",
+      "status": "retired",
+      "notes": "6067 LStrings 已移除或更新该键，旧记录保留在原版本底稿。"
+    },
+    {
       "id": "5901-native-0198",
       "status": "retired",
-      "notes": "5901 display text. Keep source identity, units and format arguments. 6067: 该键已从 LStrings 移除，由 EditorHistoryVehicleMission 接替，保留历史译文备用，不进入运行时词典。"
+      "notes": "6067 LStrings 已移除或更新该键，旧记录保留在原版本底稿。"
     },
     {
       "id": "5901-native-0255",
       "status": "retired",
-      "notes": "5901 display text. Keep source identity, units and format arguments. 6067: 该键已从 LStrings 移除，由 EditorHistoryStockForVehicleMission 接替，保留历史译文备用，不进入运行时词典。"
+      "notes": "6067 LStrings 已移除或更新该键，旧记录保留在原版本底稿。"
     },
     {
       "id": "5901-native-0276",
       "status": "retired",
-      "notes": "5901 display text. Keep source identity, units and format arguments. 6067: 该键已从 LStrings 移除，由 LaunchMenuTooltipVehicleMission 接替，保留历史译文备用，不进入运行时词典。"
+      "notes": "6067 LStrings 已移除或更新该键，旧记录保留在原版本底稿。"
     },
     {
       "id": "5901-native-0280",
       "status": "retired",
-      "notes": "5901 display text. Keep source identity, units and format arguments. 6067: 该键已从 LStrings 移除，由 LaunchMenuTooltipNoVehicleMission 接替，保留历史译文备用，不进入运行时词典。"
+      "notes": "6067 LStrings 已移除或更新该键，旧记录保留在原版本底稿。"
+    },
+    {
+      "id": "5901-native-0278",
+      "status": "retired",
+      "notes": "6067 LStrings 已移除或更新该键，旧记录保留在原版本底稿。"
+    },
+    {
+      "id": "5901-native-0265",
+      "status": "retired",
+      "notes": "6067 LStrings 已移除或更新该键，旧记录保留在原版本底稿。"
+    },
+    {
+      "id": "5901-native-0215",
+      "status": "retired",
+      "notes": "6067 LStrings 已移除或更新该键，旧记录保留在原版本底稿。"
+    },
+    {
+      "id": "5901-native-0244",
+      "status": "retired",
+      "notes": "6067 LStrings 已移除或更新该键，旧记录保留在原版本底稿。"
     },
     {
       "id": "5901-native-0252",
       "status": "retired",
-      "notes": "5901 display text. Keep source identity, units and format arguments. 6067: 该键已从 LStrings 移除，由 LifeSupportTooltipVehicleMission 接替，保留历史译文备用，不进入运行时词典。"
+      "notes": "6067 LStrings 已移除或更新该键，旧记录保留在原版本底稿。"
     },
     {
       "id": "5901-native-0231",
       "status": "retired",
-      "notes": "5901 display text. Keep source identity, units and format arguments. 6067: 该键已从 LStrings 移除，由 LifeSupportTooltipVehicleMissionEnough 接替，保留历史译文备用，不进入运行时词典。"
+      "notes": "6067 LStrings 已移除或更新该键，旧记录保留在原版本底稿。"
     },
     {
       "id": "5901-native-0232",
       "status": "retired",
-      "notes": "5901 display text. Keep source identity, units and format arguments. 6067: 该键已从 LStrings 移除，由 LifeSupportTooltipVehicleMissionShort 接替，保留历史译文备用，不进入运行时词典。"
+      "notes": "6067 LStrings 已移除或更新该键，旧记录保留在原版本底稿。"
+    },
+    {
+      "id": "5901-native-0237",
+      "status": "retired",
+      "notes": "6067 LStrings 已移除或更新该键，旧记录保留在原版本底稿。"
+    },
+    {
+      "id": "5901-native-0184",
+      "status": "retired",
+      "notes": "6067 LStrings 已移除或更新该键，旧记录保留在原版本底稿。"
+    },
+    {
+      "id": "5901-native-0246",
+      "status": "retired",
+      "notes": "6067 LStrings 已移除或更新该键，旧记录保留在原版本底稿。"
+    },
+    {
+      "id": "5901-native-0245",
+      "status": "retired",
+      "notes": "6067 LStrings 已移除或更新该键，旧记录保留在原版本底稿。"
+    },
+    {
+      "id": "5901-native-0226",
+      "status": "retired",
+      "notes": "6067 LStrings 已移除或更新该键，旧记录保留在原版本底稿。"
+    },
+    {
+      "id": "5901-native-0227",
+      "status": "retired",
+      "notes": "6067 LStrings 已移除或更新该键，旧记录保留在原版本底稿。"
+    },
+    {
+      "id": "5901-native-0185",
+      "status": "retired",
+      "notes": "6067 LStrings 已移除或更新该键，旧记录保留在原版本底稿。"
+    },
+    {
+      "id": "5901-native-0268",
+      "status": "retired",
+      "notes": "6067 LStrings 已移除或更新该键，旧记录保留在原版本底稿。"
+    },
+    {
+      "id": "5901-native-0241",
+      "status": "retired",
+      "notes": "6067 LStrings 已移除或更新该键，旧记录保留在原版本底稿。"
+    },
+    {
+      "id": "5901-native-0242",
+      "status": "retired",
+      "notes": "6067 LStrings 已移除或更新该键，旧记录保留在原版本底稿。"
+    },
+    {
+      "id": "5707-update-001",
+      "status": "retired",
+      "notes": "6067 LStrings 已移除或更新该键，旧记录保留在原版本底稿。"
     },
     {
       "id": "5707-update-003",
@@ -209,27 +329,27 @@
     {
       "id": "5901-native-0260",
       "status": "retired",
-      "notes": "5901 display text. Keep source identity, units and format arguments. 6067: 该键已从 LStrings 移除，由 TransferPlannerVehicleMissionElsewhere 接替，保留历史译文备用，不进入运行时词典。"
+      "notes": "6067 LStrings 已移除或更新该键，旧记录保留在原版本底稿。"
     },
     {
       "id": "5901-native-0257",
       "status": "retired",
-      "notes": "5901 display text. Keep source identity, units and format arguments. 6067: 该键已从 LStrings 移除，由 TransferPlannerVehicleMissionEnough 接替，保留历史译文备用，不进入运行时词典。"
+      "notes": "6067 LStrings 已移除或更新该键，旧记录保留在原版本底稿。"
     },
     {
       "id": "5901-native-0259",
       "status": "retired",
-      "notes": "5901 display text. Keep source identity, units and format arguments. 6067: 该键已从 LStrings 移除，由 TransferPlannerVehicleMissionLate 接替，保留历史译文备用，不进入运行时词典。"
+      "notes": "6067 LStrings 已移除或更新该键，旧记录保留在原版本底稿。"
     },
     {
       "id": "5901-native-0258",
       "status": "retired",
-      "notes": "5901 display text. Keep source identity, units and format arguments. 6067: 该键已从 LStrings 移除，由 TransferPlannerVehicleMissionShort 接替，保留历史译文备用，不进入运行时词典。"
+      "notes": "6067 LStrings 已移除或更新该键，旧记录保留在原版本底稿。"
     },
     {
       "id": "5901-native-0261",
       "status": "retired",
-      "notes": "5901 display text. Keep source identity, units and format arguments. 6067: 该键已从 LStrings 移除，由 TransferPlannerUpdateVehicleMission 接替，保留历史译文备用，不进入运行时词典。"
+      "notes": "6067 LStrings 已移除或更新该键，旧记录保留在原版本底稿。"
     },
     {
       "id": "parts:CoreCouplingA_Prefab_DockingPort1WA",
@@ -560,6 +680,36 @@
       "id": "parts:CoreUtilityA_Prefab_ParachuteBayB",
       "status": "retired",
       "notes": "ID absent from the loaded 5801 Core registry; original decision is preserved in the historical ledger."
+    },
+    {
+      "id": "6067-part-004",
+      "status": "defer",
+      "notes": "原版已有材质显示名或换行文本，复用原译文。未找到独立 Use 字面量的条目暂缓。"
+    },
+    {
+      "id": "6067-part-005",
+      "status": "defer",
+      "notes": "原版已有材质显示名或换行文本，复用原译文。未找到独立 Use 字面量的条目暂缓。"
+    },
+    {
+      "id": "6067-part-006",
+      "status": "defer",
+      "notes": "原版已有材质显示名或换行文本，复用原译文。未找到独立 Use 字面量的条目暂缓。"
+    },
+    {
+      "id": "6067-part-007",
+      "status": "defer",
+      "notes": "原版已有材质显示名或换行文本，复用原译文。未找到独立 Use 字面量的条目暂缓。"
+    },
+    {
+      "id": "6067-part-008",
+      "status": "defer",
+      "notes": "原版已有材质显示名或换行文本，复用原译文。未找到独立 Use 字面量的条目暂缓。"
+    },
+    {
+      "id": "6067-part-009",
+      "status": "defer",
+      "notes": "原版已有材质显示名或换行文本，复用原译文。未找到独立 Use 字面量的条目暂缓。"
     },
     {
       "id": "startup:Solar System (Dense)",

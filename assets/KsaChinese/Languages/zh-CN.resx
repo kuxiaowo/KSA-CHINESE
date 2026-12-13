@@ -18,9 +18,6 @@
   <data name="SettingsGraphicsVolumetricsAuroraQuality" xml:space="preserve">
     <value>极光质量</value>
   </data>
-  <data name="SettingsDisplayHdr" xml:space="preserve">
-    <value>HDR</value>
-  </data>
   <data name="SettingsDisplayHdrFormat" xml:space="preserve">
     <value>HDR 格式</value>
   </data>
@@ -204,23 +201,8 @@
   <data name="AlertVehicleDroppedConnectors" xml:space="preserve">
     <value>{Vehicle} 的部分部件在存档后发生了变化。请检查各部件是否仍连接在正确的位置。</value>
   </data>
-  <data name="CrewClockTooltip" xml:space="preserve">
-    <value>若现状持续，显示喵航员接下来会遇到的情况：物资告急，物资耗尽后行动受限、丧失行动能力或死亡，或因累积辐射剂量患病或死亡。一天内的事件优先显示最严重的，其余优先显示最早的。单击可切换至相应载具；若已在操控该载具，则打开生命保障窗口。在“视图”菜单中可显示或隐藏乘员倒计时（{Key}）。</value>
-  </data>
   <data name="CrewClockTooltipCollapse" xml:space="preserve">
     <value>仅显示最紧急的事件</value>
-  </data>
-  <data name="CrewClockTooltipExpand" xml:space="preserve">
-    <value>显示每艘载具的下一项事件</value>
-  </data>
-  <data name="CrewClockTooltipBack" xml:space="preserve">
-    <value>切回先前操控的载具</value>
-  </data>
-  <data name="LifeSupportTooltipSwitchTo" xml:space="preserve">
-    <value>切换至此载具</value>
-  </data>
-  <data name="LifeSupportTooltipVessel" xml:space="preserve">
-    <value>显示载有喵航员的载具，以及其中物资最紧张的居住区还能维持多久。选择标签页可查看该载具，同时继续操控当前载具。</value>
   </data>
   <data name="LifeSupportTooltipBackLeg" xml:space="preserve">
     <value>返程航段：从离开目的地直到返回出发地。</value>
@@ -306,9 +288,6 @@
   <data name="LifeSupportTooltipClosedHatch" xml:space="preserve">
     <value>一道关闭的对接舱门将两个居住区隔开。</value>
   </data>
-  <data name="LifeSupportTooltipConnected" xml:space="preserve">
-    <value>此载具上的其他居住区。打开舱门可合并两区，让乘员和物资通行。</value>
-  </data>
   <data name="LifeSupportTooltipCrewSeats" xml:space="preserve">
     <value>显示该区各座位的喵航员，与部件窗口中的乘员选择一致。如果没有分配乘员，规划时按全部座位计算。</value>
   </data>
@@ -339,12 +318,6 @@
   <data name="LifeSupportTooltipHabitats" xml:space="preserve">
     <value>该区内储存餐食和 CO₂ 吸收罐的部件。乘员只能使用本区储存的餐食和吸收罐。</value>
   </data>
-  <data name="LifeSupportTooltipTimingAsPlanned" xml:space="preserve">
-    <value>从发射起按编辑器中的计划计算各航段。载具实际抵达、离开或返航后，改用相应的实际时间。</value>
-  </data>
-  <data name="LifeSupportTooltipTimingFlightPlan" xml:space="preserve">
-    <value>以飞行计划抵达任务目的地的时间为基准，再加上计划停留和返程时间。载具实际抵达、离开或返航后，改用相应的实际时间。</value>
-  </data>
   <data name="LifeSupportTooltipTimingNoDestination" xml:space="preserve">
     <value>该任务未指定目的天体，只能按原计划计时。</value>
   </data>
@@ -366,9 +339,6 @@
   <data name="LifeSupportTooltipOpenHatchRow" xml:space="preserve">
     <value>这道对接舱门已打开，两侧属于同一居住区。</value>
   </data>
-  <data name="LifeSupportTooltipShortfall" xml:space="preserve">
-    <value>空气和水来自载具上的储罐，但餐食和 CO₂ 吸收罐必须存放在乘员所在的居住区。</value>
-  </data>
   <data name="LifeSupportTooltipStores" xml:space="preserve">
     <value>{Meals} 份餐食可供一名喵航员食用 {Days}。{Canisters} 个 CO₂ 吸收罐可供使用 {KittenDays} 人天。</value>
   </data>
@@ -378,23 +348,8 @@
   <data name="LifeSupportTooltipVolumes" xml:space="preserve">
     <value>宜居容积是乘员生活的加压空间，同时显示人均容积。储存容积用于存放餐食和 CO₂ 吸收罐。</value>
   </data>
-  <data name="LifeSupportTooltipWorst" xml:space="preserve">
-    <value>按当前乘员分布，显示载具上最先耗尽的物资及其所在居住区。</value>
-  </data>
-  <data name="LifeSupportTooltipZone" xml:space="preserve">
-    <value>居住区由无需舱外活动即可往来的宜居舱段组成。餐食和 CO₂ 吸收罐留在各自区内，空气和水由整艘载具共享。</value>
-  </data>
   <data name="LifeSupportTooltipStockAll" xml:space="preserve">
     <value>按各载人居住区的乘员计划装载餐食和 CO₂ 吸收罐，并预留 {Margin}% 的余量，最多装至各区储存空间上限。空气和水储罐也按此原则补充。余量可在“设置”的“模拟”中调整。</value>
-  </data>
-  <data name="LifeSupportTooltipFillTanks" xml:space="preserve">
-    <value>按乘员计划补充空气和水，并预留 {Margin}% 的余量；若容量不足则加至满罐。现有储量只增不减。</value>
-  </data>
-  <data name="LifeSupportTooltipTankSupply" xml:space="preserve">
-    <value>整艘载具共享空气和水储罐。这里列出当前储量、满罐容量和含余量的任务需求。仅计入专为空气或水设计的储罐。</value>
-  </data>
-  <data name="LifeSupportTooltipTankMissing" xml:space="preserve">
-    <value>即使装满，现有储罐也无法满足含余量的任务需求。请从生命保障类部件中添加空气或水储罐。</value>
   </data>
   <data name="LifeSupportTooltipCustom" xml:space="preserve">
     <value>当目的地选择器无法描述行程时，可自行输入任务时长。</value>
@@ -429,17 +384,11 @@
   <data name="LifeSupportTooltipSeatNoEmpty" xml:space="preserve">
     <value>该居住区没有空座位</value>
   </data>
-  <data name="LifeSupportTooltipAir" xml:space="preserve">
-    <value>空气来自全体乘员共享的空气储罐。每名喵航员每天呼吸消耗 {Mass} kg 空气。</value>
-  </data>
   <data name="LifeSupportTooltipFood" xml:space="preserve">
     <value>食物来自本区舱段内储存的餐食。每名喵航员每天吃 {Meals} 份。</value>
   </data>
   <data name="LifeSupportTooltipScrubber" xml:space="preserve">
     <value>CO₂ 吸收罐储存在本区舱段内，每罐可供使用 {KittenDays} 人天。</value>
-  </data>
-  <data name="LifeSupportTooltipWater" xml:space="preserve">
-    <value>水来自全体乘员共享的水储罐。每名喵航员每天饮用 {Mass} kg 水。</value>
   </data>
   <data name="FlightComputerTooltipProbeCoreFailed" xml:space="preserve">
     <value>探测器核心已因辐射损伤而失效。</value>
@@ -461,9 +410,6 @@
   </data>
   <data name="LaunchMenuTooltipShortStores" xml:space="preserve">
     <value>显示物资缺口最大的居住区及最先耗尽的物资。“全部备货”可为本次发射补充餐食和 CO₂ 吸收罐。若储存空间已满，请在编辑器中增设储存部件。</value>
-  </data>
-  <data name="LaunchMenuTooltipShortTanks" xml:space="preserve">
-    <value>空气和水由载具储罐提供。“全部备货”最多补充至满罐；若要增加容量，请在载具编辑器中修改。</value>
   </data>
   <data name="LaunchMenuTooltipStockAll" xml:space="preserve">
     <value>按各载人居住区的乘员计划装载餐食和 CO₂ 吸收罐，并加上设置中的 {Margin}% 余量，最多装至储存空间上限。空气和水储罐也按此原则补充。这仅影响本次发射，已保存的载具设计保持原样。</value>
@@ -532,7 +478,7 @@
     <value>已返航：任务完成</value>
   </data>
   <data name="DestinationNameOnBody" xml:space="preserve">
-    <value>{Body}{Place}</value>
+    <value>{Body} · {Place}</value>
   </data>
   <data name="EditorHistoryVehicleMission" xml:space="preserve">
     <value>任务</value>
@@ -544,16 +490,16 @@
     <value>部件数</value>
   </data>
   <data name="EngineeringMass" xml:space="preserve">
-    <value>质量</value>
+    <value>总质量</value>
   </data>
   <data name="EngineeringDryMass" xml:space="preserve">
-    <value>干重</value>
+    <value>干质量</value>
   </data>
   <data name="EngineeringPropellantMass" xml:space="preserve">
-    <value>湿重</value>
+    <value>推进剂质量</value>
   </data>
   <data name="EngineeringLifeSupportMass" xml:space="preserve">
-    <value>生命保障</value>
+    <value>生命保障物资质量</value>
   </data>
   <data name="EngineeringSize" xml:space="preserve">
     <value>尺寸</value>
@@ -616,37 +562,37 @@
     <value>另有 {Count} 个储罐不含 {Resource}。</value>
   </data>
   <data name="TransferChosenEmpty" xml:space="preserve">
-    <value>未选择储罐。可在载具上点选储罐，或在“全部”下将其设为“从”或“到”。</value>
+    <value>未选择储罐。可在载具上点选储罐，或在“全部”下将其设为“来源”或“目标”。</value>
   </data>
   <data name="TransferTooltipResource" xml:space="preserve">
-    <value>要移动的资源。它也会把列表收窄为装有该资源的储罐，外加空储罐——空储罐可以装任何东西。选择混合物时，会按“从”储罐的比例把其中各种物质一起移动；选择“全部”时，会移动“从”储罐中的所有物质，每个储罐各按自身比例。</value>
+    <value>要移动的资源。它也会把列表收窄为装有该资源的储罐，外加空储罐——空储罐可以装任何东西。选择混合物时，会按“来源”储罐的比例把其中各种物质一起移动；选择“全部”时，会移动“来源”储罐中的所有物质，每个储罐各按自身比例。</value>
   </data>
   <data name="TransferTooltipShow" xml:space="preserve">
-    <value>“全部”列出载具上的每个储罐或电池。“已选”只列出“从”和“到”的那些。</value>
+    <value>“全部”列出载具上的每个储罐或电池。“已选”只列出“来源”和“目标”的那些。</value>
   </data>
   <data name="TransferPickHint" xml:space="preserve">
     <value>在载具上单击储罐可将其加入或移出。按 Esc 或右键结束选取。</value>
   </data>
   <data name="TransferTooltipPickFrom" xml:space="preserve">
-    <value>在载具上单击部件，把其储罐加为“从”；再次单击则移出。</value>
+    <value>在载具上单击部件，把其储罐加为“来源”；再次单击则移出。</value>
   </data>
   <data name="TransferTooltipPickTo" xml:space="preserve">
-    <value>在载具上单击部件，把其储罐加为“到”；再次单击则移出。</value>
+    <value>在载具上单击部件，把其储罐加为“目标”；再次单击则移出。</value>
   </data>
   <data name="TransferPickAddFrom" xml:space="preserve">
-    <value>单击加为“从”。</value>
+    <value>单击加为“来源”。</value>
   </data>
   <data name="TransferPickAddTo" xml:space="preserve">
-    <value>单击加为“到”。</value>
+    <value>单击加为“目标”。</value>
   </data>
   <data name="TransferPickRemove" xml:space="preserve">
     <value>单击移出。</value>
   </data>
   <data name="TransferPickOnFrom" xml:space="preserve">
-    <value>已是“从”储罐，请先在“从”中移出。</value>
+    <value>已是“来源”储罐，请先在“来源”中移出。</value>
   </data>
   <data name="TransferPickOnTo" xml:space="preserve">
-    <value>已是“到”储罐，请先在“到”中移出。</value>
+    <value>已是“目标”储罐，请先在“目标”中移出。</value>
   </data>
   <data name="TransferPickHoldsNone" xml:space="preserve">
     <value>不含 {Resource}。</value>
@@ -661,16 +607,16 @@
     <value>从此电池取电，功率最高 100 W。</value>
   </data>
   <data name="TransferTooltipToBattery" xml:space="preserve">
-    <value>为此电池充电。若有多个“到”电池，电荷会在尚有余量的电池间平均分配。</value>
+    <value>为此电池充电。若有多个“目标”电池，电荷会在尚有余量的电池间平均分配。</value>
   </data>
   <data name="TransferRowNotWired" xml:space="preserve">
-    <value>未接入“从”电池的电路</value>
+    <value>未接入“来源”电池的电路</value>
   </data>
   <data name="TransferBlockNotWired" xml:space="preserve">
-    <value>“从”和“到”电池不在同一电路上。</value>
+    <value>“来源”和“目标”电池不在同一电路上。</value>
   </data>
   <data name="TransferChosenEmptyBatteries" xml:space="preserve">
-    <value>未选择电池。可在载具上点选电池，或在“全部”下将其设为“从”或“到”。</value>
+    <value>未选择电池。可在载具上点选电池，或在“全部”下将其设为“来源”或“目标”。</value>
   </data>
   <data name="TransferResourceMixtures" xml:space="preserve">
     <value>混合物</value>
@@ -691,43 +637,43 @@
     <value>将此储罐移出转移。</value>
   </data>
   <data name="TransferRowCantTake" xml:space="preserve">
-    <value>不含“从”储罐中的任何物质</value>
+    <value>不含“来源”储罐中的任何物质</value>
   </data>
   <data name="TransferRowFull" xml:space="preserve">
     <value>已满</value>
   </data>
   <data name="TransferTooltipFrom" xml:space="preserve">
-    <value>从此储罐取料。每个“从”储罐各有自己的泵，运行时消耗电能。</value>
+    <value>从此储罐取料。每个“来源”储罐各有自己的泵，运行时消耗电能。</value>
   </data>
   <data name="TransferTooltipTo" xml:space="preserve">
-    <value>为此储罐加注。若有多个“到”储罐，移动的资源会在尚有余量的储罐之间平均分配。</value>
+    <value>为此储罐加注。若有多个“目标”储罐，移动的资源会在尚有余量的储罐之间平均分配。</value>
   </data>
   <data name="TransferTooltipLimit" xml:space="preserve">
-    <value>移动到此量后停止。关闭时，转移会持续到“从”储罐空了或“到”储罐满了。</value>
+    <value>移动到此量后停止。关闭时，转移会持续到“来源”储罐空了或“目标”储罐满了。</value>
   </data>
   <data name="TransferTooltipClear" xml:space="preserve">
-    <value>清空两侧所有储罐并停止。</value>
+    <value>从两侧列表移除所有储罐并停止转移。</value>
   </data>
   <data name="TransferBlockNoFrom" xml:space="preserve">
-    <value>至少要将一个储罐设为“从”。</value>
+    <value>至少要将一个储罐设为“来源”。</value>
   </data>
   <data name="TransferBlockNoTo" xml:space="preserve">
-    <value>至少要将一个储罐设为“到”。</value>
+    <value>至少要将一个储罐设为“目标”。</value>
   </data>
   <data name="TransferBlockNothingMatches" xml:space="preserve">
-    <value>“到”储罐中没有“从”储罐所含的任何物质。</value>
+    <value>“目标”储罐中没有“来源”储罐所含的任何物质。</value>
   </data>
   <data name="TransferBlockFromEmpty" xml:space="preserve">
-    <value>“从”储罐已空。</value>
+    <value>“来源”储罐已空。</value>
   </data>
   <data name="TransferBlockToFull" xml:space="preserve">
-    <value>“到”储罐已满。</value>
+    <value>“目标”储罐已满。</value>
   </data>
   <data name="TransferBlockNoPower" xml:space="preserve">
     <value>泵需要电能，而电池已空。</value>
   </data>
   <data name="TransferBlockFromUseDisabled" xml:space="preserve">
-    <value>“从”储罐的使用已关闭。请在部件窗口中重新开启其用途。</value>
+    <value>“来源”储罐的使用已关闭。请在部件窗口中重新开启其用途。</value>
   </data>
   <data name="TransferBlockAmountReached" xml:space="preserve">
     <value>已移动设定量。</value>
@@ -739,7 +685,7 @@
     <value>无信号：被行星或卫星遮挡。</value>
   </data>
   <data name="FlightComputerTooltipNoSignalRelayUnpowered" xml:space="preserve">
-    <value>无信号：可及的中继没有供电。</value>
+    <value>无信号：范围内的中继没有供电。</value>
   </data>
   <data name="FlightComputerTooltipNoSignalNoAntenna" xml:space="preserve">
     <value>无信号：载具没有天线。</value>
@@ -949,7 +895,7 @@
     <value>此步骤已没有带发动机的分级，因此不计重力与阻力损失。</value>
   </data>
   <data name="VehicleMissionTooltipStepTwr" xml:space="preserve">
-    <value>步骤开始时推力与该天体地表重力之比。低于 1 时，载具无法起飞或在动力下降中着陆。</value>
+    <value>此步骤开始时，推力与载具在该天体表面所受重力之比。低于 1 时，载具无法起飞或完成动力着陆。</value>
   </data>
   <data name="VehicleMissionTooltipStepShort" xml:space="preserve">
     <value>计入余量后，分级在此步骤仍差这么多。</value>
@@ -1015,7 +961,7 @@
     <value>载具当前所处的步骤。载具到达该步骤的终点即算完成：发射或捕获后入轨、转移后进入目标天体的引力影响范围、着陆后落地、飞掠后离开。停留则在后续步骤完成时结束。</value>
   </data>
   <data name="VehicleMissionStartFromHere" xml:space="preserve">
-    <value>从此处，现在</value>
+    <value>从当前位置出发</value>
   </data>
   <data name="VehicleMissionTooltipDeltaVTotals" xml:space="preserve">
     <value>各步骤速度增量之和，加上“设置 → 模拟”中的余量，与分级在本计划中实际提供的总量对比。每个分级的速度增量按消耗位置拆分：在该天体地表气压下用于发射或着陆的部分，其余为真空部分。</value>
@@ -1040,6 +986,60 @@
   </data>
   <data name="TransferPlannerUpdateVehicleMission" xml:space="preserve">
     <value>将任务的目的地设为此次转移的目的地。计划、停留和返程保持不变。</value>
+  </data>
+  <data name="CrewClockTooltip" xml:space="preserve">
+    <value>若现状持续，显示喵航员接下来会遇到的情况：物资告急，物资耗尽后行动受限、丧失行动能力或死亡，或因累积辐射剂量患病或死亡。一天内的事件优先显示最严重的，其余优先显示最早的。单击可切换至相应载具；若已在操控该载具，则打开生命保障窗口。在“视图”菜单中可显示或隐藏乘员倒计时（{Key}）。</value>
+  </data>
+  <data name="CrewClockTooltipExpand" xml:space="preserve">
+    <value>显示每艘载具的下一项事件</value>
+  </data>
+  <data name="CrewClockTooltipBack" xml:space="preserve">
+    <value>切回先前操控的载具</value>
+  </data>
+  <data name="LifeSupportTooltipSwitchTo" xml:space="preserve">
+    <value>切换至此载具</value>
+  </data>
+  <data name="LifeSupportTooltipVessel" xml:space="preserve">
+    <value>显示载有喵航员的载具，以及其中物资最紧张的居住区还能维持多久。选择标签页可查看该载具，同时继续操控当前载具。</value>
+  </data>
+  <data name="SettingsDisplayHdr" xml:space="preserve">
+    <value>HDR</value>
+  </data>
+  <data name="LifeSupportTooltipConnected" xml:space="preserve">
+    <value>此载具上的其他居住区。打开舱门可合并两区，让乘员和物资通行。</value>
+  </data>
+  <data name="LifeSupportTooltipTimingAsPlanned" xml:space="preserve">
+    <value>从发射起按编辑器中的计划计算各航段。载具实际抵达、离开或返航后，改用相应的实际时间。</value>
+  </data>
+  <data name="LifeSupportTooltipTimingFlightPlan" xml:space="preserve">
+    <value>以飞行计划抵达任务目的地的时间为基准，再加上计划停留和返程时间。载具实际抵达、离开或返航后，改用相应的实际时间。</value>
+  </data>
+  <data name="LifeSupportTooltipShortfall" xml:space="preserve">
+    <value>空气和水来自载具上的储罐，但餐食和 CO₂ 吸收罐必须存放在乘员所在的居住区。</value>
+  </data>
+  <data name="LifeSupportTooltipWorst" xml:space="preserve">
+    <value>按当前乘员分布，显示载具上最先耗尽的物资及其所在居住区。</value>
+  </data>
+  <data name="LifeSupportTooltipZone" xml:space="preserve">
+    <value>居住区由无需舱外活动即可往来的宜居舱段组成。餐食和 CO₂ 吸收罐留在各自区内，空气和水由整艘载具共享。</value>
+  </data>
+  <data name="LifeSupportTooltipAir" xml:space="preserve">
+    <value>空气来自全体乘员共享的空气储罐。每名喵航员每天呼吸消耗 {Mass} kg 空气。</value>
+  </data>
+  <data name="LifeSupportTooltipWater" xml:space="preserve">
+    <value>水来自全体乘员共享的水储罐。每名喵航员每天饮用 {Mass} kg 水。</value>
+  </data>
+  <data name="LaunchMenuTooltipShortTanks" xml:space="preserve">
+    <value>空气和水由载具储罐提供。“全部备货”最多补充至满罐；若要增加容量，请在载具编辑器中修改。</value>
+  </data>
+  <data name="LifeSupportTooltipFillTanks" xml:space="preserve">
+    <value>按乘员计划补充空气和水，并预留 {Margin}% 的余量；若容量不足则加至满罐。现有储量只增不减。</value>
+  </data>
+  <data name="LifeSupportTooltipTankSupply" xml:space="preserve">
+    <value>整艘载具共享空气和水储罐。这里列出当前储量、满罐容量和含余量的任务需求。仅计入专为空气或水设计的储罐。</value>
+  </data>
+  <data name="LifeSupportTooltipTankMissing" xml:space="preserve">
+    <value>即使装满，现有储罐也无法满足含余量的任务需求。请从生命保障类部件中添加空气或水储罐。</value>
   </data>
   <data name="SettingsWindowTitle" xml:space="preserve">
     <value>设置</value>
