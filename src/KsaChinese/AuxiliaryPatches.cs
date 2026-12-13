@@ -66,9 +66,15 @@ public static class RosterTabsPatch
     }
 }
 
-[HarmonyPatch(typeof(ConsoleStyle), "BeginWindowCore")]
+[HarmonyPatch]
 public static class RosterTitlePatch
 {
+    public static IEnumerable<MethodBase> TargetMethods()
+    {
+        foreach (var core in AccessTools.GetDeclaredMethods(typeof(ConsoleStyle)).Where(m => m.Name == "BeginWindowCore"))
+            yield return core;
+    }
+
     [HarmonyPrefix]
     public static void Localize(ReadOnlySpan<char> signature, ref ReadOnlySpan<char> title)
     {

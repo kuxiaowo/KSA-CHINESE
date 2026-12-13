@@ -15,7 +15,7 @@ if missing: raise ValueError(f'{len(missing)} imported entries still await expli
 pack={'locale':'zh-CN','displayName':'简体中文','fontFile':'KsaUiNotoSC.ttf'}
 for section in ('native','literals','ui','tooltips','editor','startup','parts','controls','hud','planning','utility','gauges','scoped','display','content','history'): pack[section]={}
 brace=re.compile(r'\{[^{}]+\}')
-printf=re.compile(r'%(?:[-+ #0]*\d*(?:\.\d+)?(?:ll|l|h)?[diuoxXfFeEgGaAcsp])')
+printf=re.compile(r'(?<![\w%])%(?:[-+ #0]*\d*(?:\.\d+)?(?:ll|l|h)?[diuoxXfFeEgGaAcsp])')
 markup=re.compile(r'<[^>]*>')
 errors=[]
 for r in reviewed.values():
