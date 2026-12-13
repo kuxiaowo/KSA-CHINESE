@@ -42,7 +42,7 @@ public sealed class LanguagePlugin
 {
     private Harmony? _patches;
     public static bool SupportsGameVersion(string? version)
-        => version is "2026.11.25.5949";
+        => version is "2026.12.7.6067";
 
     [StarMapBeforeMain]
     public void BeforeMain()
@@ -50,20 +50,20 @@ public sealed class LanguagePlugin
         var gameVersion = typeof(KSA.Program).Assembly.GetName().Version?.ToString();
         if (!SupportsGameVersion(gameVersion))
         {
-            Runtime.Log($"Chinese mod disabled: supported build is 2026.11.25.5949; found {gameVersion}.");
+            Runtime.Log($"Chinese mod disabled: supported build is 2026.12.7.6067; found {gameVersion}.");
             return;
         }
         try
         {
             Compatibility.Validate(Path.GetDirectoryName(typeof(KSA.Program).Assembly.Location)!, Path.Combine(Runtime.ModRoot,"compatibility.json"));
             Runtime.Initialize();
-            _patches = new Harmony("local.ksa.chinese.5949");
+            _patches = new Harmony("local.ksa.chinese.6067");
             _patches.PatchAll(typeof(LanguagePlugin).Assembly);
             Runtime.Log($"Initialized UI language mod for game {gameVersion}.");
         }
         catch (Exception error)
         {
-            _patches?.UnpatchAll("local.ksa.chinese.5949");
+            _patches?.UnpatchAll("local.ksa.chinese.6067");
             _patches = null;
             Runtime.RestoreProvider();
             Runtime.Log("Prototype disabled after initialization error: " + error);
@@ -83,7 +83,7 @@ public sealed class LanguagePlugin
     {
         if (_patches is null) return;
         Runtime.RestoreProvider();
-        _patches.UnpatchAll("local.ksa.chinese.5949");
+        _patches.UnpatchAll("local.ksa.chinese.6067");
     }
 }
 
@@ -563,6 +563,10 @@ public static class ButtonCaptionPatch
             && Runtime.CurrentPack.Display.TryGetValue(ExpandedUi.Identity(method) + "|" + original, out var scoped)
             ? scoped : Runtime.Literal(original);
         if (translated == original) translated = ExpandedUi.Text(original);
+        // DrawButtonCore already has a separate ID, including the hidden suffix.
+        int suffix = original.IndexOf("##", StringComparison.Ordinal);
+        if (suffix > 0 && ExpandedUi.Context?.DeclaringType?.DeclaringType == typeof(VehicleMissionPlannerWindow))
+            translated = ExpandedUi.Text(original[..suffix]);
         if (translated != original) label = translated.AsSpan();
     }
 }

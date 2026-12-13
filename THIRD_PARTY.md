@@ -11,3 +11,7 @@
 - KSA 本体 DLL、Core 文件、反编译源码、KSP 字典只作本机检查或术语参考，不在发行包和源码包中分发。
 
 运行需要已安装的 Microsoft .NET 10 x64 Runtime；本包不包含 .NET 安装器、SDK 或游戏运行时。
+
+## 6067
+
+Simplified Chinese translation decisions and the initial 6067 compatibility changes are adapted from [cxxy161's KSA-CHINESE PR #19](https://github.com/kuxiaowo/KSA-CHINESE/pull/19) at `085f5a6bfb952c033742d97bea7b9e2b80f4cebd` under the project's MIT license. The contributor credits DS for code and Hydregen for secondary review. The Windows fingerprint, display inventory, additional translations and tests are maintained separately here.

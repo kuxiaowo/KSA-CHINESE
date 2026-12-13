@@ -18,9 +18,6 @@
   <data name="SettingsGraphicsVolumetricsAuroraQuality" xml:space="preserve">
     <value>极光质量</value>
   </data>
-  <data name="SettingsDisplayHdr" xml:space="preserve">
-    <value>HDR（实验性）</value>
-  </data>
   <data name="SettingsDisplayHdrFormat" xml:space="preserve">
     <value>HDR 格式</value>
   </data>
@@ -204,23 +201,8 @@
   <data name="AlertVehicleDroppedConnectors" xml:space="preserve">
     <value>{Vehicle} 的部分部件在存档后发生了变化。请检查各部件是否仍连接在正确的位置。</value>
   </data>
-  <data name="CrewClockTooltip" xml:space="preserve">
-    <value>若现状持续，显示喵航员接下来会遇到的情况：物资告急，物资耗尽后行动受限、丧失行动能力或死亡，或因累积辐射剂量患病或死亡。一天内的事件优先显示最严重的，其余优先显示最早的。单击可切换至相应载具；若已在操控该载具，则打开生命保障窗口。在“视图”菜单中可显示或隐藏乘员倒计时（{Key}）。</value>
-  </data>
   <data name="CrewClockTooltipCollapse" xml:space="preserve">
     <value>仅显示最紧急的事件</value>
-  </data>
-  <data name="CrewClockTooltipExpand" xml:space="preserve">
-    <value>显示每艘载具的下一项事件</value>
-  </data>
-  <data name="CrewClockTooltipBack" xml:space="preserve">
-    <value>切回先前操控的载具</value>
-  </data>
-  <data name="LifeSupportTooltipSwitchTo" xml:space="preserve">
-    <value>切换至此载具</value>
-  </data>
-  <data name="LifeSupportTooltipVessel" xml:space="preserve">
-    <value>显示载有喵航员的载具，以及其中物资最紧张的居住区还能维持多久。选择标签页可查看该载具，同时继续操控当前载具。</value>
   </data>
   <data name="LifeSupportTooltipBackLeg" xml:space="preserve">
     <value>返程航段：从离开目的地直到返回出发地。</value>
@@ -257,9 +239,6 @@
   </data>
   <data name="LifeSupportTooltipStayLeg" xml:space="preserve">
     <value>停留航段：在目的地度过的时间，包括等待返程转移窗口的时间。</value>
-  </data>
-  <data name="EditorHistoryMission" xml:space="preserve">
-    <value>任务</value>
   </data>
   <data name="EditorSettingPowerSwitch" xml:space="preserve">
     <value>电源开关</value>
@@ -309,9 +288,6 @@
   <data name="LifeSupportTooltipClosedHatch" xml:space="preserve">
     <value>一道关闭的对接舱门将两个居住区隔开。</value>
   </data>
-  <data name="LifeSupportTooltipConnected" xml:space="preserve">
-    <value>此载具上的其他居住区。打开舱门可合并两区，让乘员和物资通行。</value>
-  </data>
   <data name="LifeSupportTooltipCrewSeats" xml:space="preserve">
     <value>显示该区各座位的喵航员，与部件窗口中的乘员选择一致。如果没有分配乘员，规划时按全部座位计算。</value>
   </data>
@@ -342,12 +318,6 @@
   <data name="LifeSupportTooltipHabitats" xml:space="preserve">
     <value>该区内储存餐食和 CO₂ 吸收罐的部件。乘员只能使用本区储存的餐食和吸收罐。</value>
   </data>
-  <data name="LifeSupportTooltipTimingAsPlanned" xml:space="preserve">
-    <value>从发射起按编辑器中的计划计算各航段。载具实际抵达、离开或返航后，改用相应的实际时间。</value>
-  </data>
-  <data name="LifeSupportTooltipTimingFlightPlan" xml:space="preserve">
-    <value>以飞行计划抵达任务目的地的时间为基准，再加上计划停留和返程时间。载具实际抵达、离开或返航后，改用相应的实际时间。</value>
-  </data>
   <data name="LifeSupportTooltipTimingNoDestination" xml:space="preserve">
     <value>该任务未指定目的天体，只能按原计划计时。</value>
   </data>
@@ -356,12 +326,6 @@
   </data>
   <data name="LifeSupportTooltipTimingLeft" xml:space="preserve">
     <value>距离任务最后一个航段结束的时间。各区条形图上的虚线标记该区最后一个航段的结束时间。</value>
-  </data>
-  <data name="LifeSupportTooltipMissionEnough" xml:space="preserve">
-    <value>每个居住区的物资都能维持到该区最后一个载人航段结束。</value>
-  </data>
-  <data name="LifeSupportTooltipMissionShort" xml:space="preserve">
-    <value>显示物资缺口最大的居住区、该区最先耗尽的物资，以及物资会比该区最后一个航段结束早多久耗尽。</value>
   </data>
   <data name="LifeSupportTooltipNoCrewToCarry" xml:space="preserve">
     <value>该区没有可搬运物资的喵航员</value>
@@ -375,9 +339,6 @@
   <data name="LifeSupportTooltipOpenHatchRow" xml:space="preserve">
     <value>这道对接舱门已打开，两侧属于同一居住区。</value>
   </data>
-  <data name="LifeSupportTooltipShortfall" xml:space="preserve">
-    <value>空气和水来自载具上的储罐，但餐食和 CO₂ 吸收罐必须存放在乘员所在的居住区。</value>
-  </data>
   <data name="LifeSupportTooltipStores" xml:space="preserve">
     <value>{Meals} 份餐食可供一名喵航员食用 {Days}。{Canisters} 个 CO₂ 吸收罐可供使用 {KittenDays} 人天。</value>
   </data>
@@ -387,23 +348,8 @@
   <data name="LifeSupportTooltipVolumes" xml:space="preserve">
     <value>宜居容积是乘员生活的加压空间，同时显示人均容积。储存容积用于存放餐食和 CO₂ 吸收罐。</value>
   </data>
-  <data name="LifeSupportTooltipWorst" xml:space="preserve">
-    <value>按当前乘员分布，显示载具上最先耗尽的物资及其所在居住区。</value>
-  </data>
-  <data name="LifeSupportTooltipZone" xml:space="preserve">
-    <value>居住区由无需舱外活动即可往来的宜居舱段组成。餐食和 CO₂ 吸收罐留在各自区内，空气和水由整艘载具共享。</value>
-  </data>
   <data name="LifeSupportTooltipStockAll" xml:space="preserve">
     <value>按各载人居住区的乘员计划装载餐食和 CO₂ 吸收罐，并预留 {Margin}% 的余量，最多装至各区储存空间上限。空气和水储罐也按此原则补充。余量可在“设置”的“模拟”中调整。</value>
-  </data>
-  <data name="LifeSupportTooltipFillTanks" xml:space="preserve">
-    <value>按乘员计划补充空气和水，并预留 {Margin}% 的余量；若容量不足则加至满罐。现有储量只增不减。</value>
-  </data>
-  <data name="LifeSupportTooltipTankSupply" xml:space="preserve">
-    <value>整艘载具共享空气和水储罐。这里列出当前储量、满罐容量和含余量的任务需求。仅计入用途设为空气或水的储罐。</value>
-  </data>
-  <data name="LifeSupportTooltipTankMissing" xml:space="preserve">
-    <value>即使装满，现有储罐也无法满足含余量的任务需求。请添加储罐，并在部件窗口将其用途设为所缺物资。</value>
   </data>
   <data name="LifeSupportTooltipCustom" xml:space="preserve">
     <value>当目的地选择器无法描述行程时，可自行输入任务时长。</value>
@@ -420,35 +366,14 @@
   <data name="LifeSupportTooltipInterstellarLegs" xml:space="preserve">
     <value>去程和返程按巡航速度跨越恒星间距。估算未计入加速和减速，实际航程会稍长。若目的地是行星，还会加上从其恒星到行星的转移时间。</value>
   </data>
-  <data name="LifeSupportTooltipMission" xml:space="preserve">
-    <value>规划行程。计划会随载具一同保存。</value>
-  </data>
   <data name="LifeSupportTooltipPlan" xml:space="preserve">
     <value>飞掠只经过天体。环绕和着陆会按设定的时间停留。单程任务不安排返程。</value>
   </data>
   <data name="LifeSupportTooltipStay" xml:space="preserve">
     <value>在目的地停留的天数。往返任务可能需要延长停留，以等待下一个返程转移窗口。</value>
   </data>
-  <data name="EditorHistoryStockForMission" xml:space="preserve">
-    <value>按任务备货</value>
-  </data>
   <data name="EditorHistoryFillTanks" xml:space="preserve">
     <value>补充空气和水</value>
-  </data>
-  <data name="TransferPlannerMissionEnough" xml:space="preserve">
-    <value>采用此转移时，各区物资均可维持至任务结束，包括去程、停留和返程。</value>
-  </data>
-  <data name="TransferPlannerMissionShort" xml:space="preserve">
-    <value>采用此转移时，物资缺口最大的居住区将在其最后一个任务航段结束前耗尽这项物资。</value>
-  </data>
-  <data name="TransferPlannerMissionLate" xml:space="preserve">
-    <value>此转移的抵达时间晚于任务计划。上方物资估算已按此次抵达时间计算。</value>
-  </data>
-  <data name="TransferPlannerMissionElsewhere" xml:space="preserve">
-    <value>此转移前往的地点与载具的任务目的地不同。</value>
-  </data>
-  <data name="TransferPlannerUpdateMission" xml:space="preserve">
-    <value>将此次转移的目的地设为任务目的地，保留原有任务方式、停留时间和返程安排。</value>
   </data>
   <data name="LifeSupportTooltipSeatIncapacitated" xml:space="preserve">
     <value>已丧失行动能力</value>
@@ -459,17 +384,11 @@
   <data name="LifeSupportTooltipSeatNoEmpty" xml:space="preserve">
     <value>该居住区没有空座位</value>
   </data>
-  <data name="LifeSupportTooltipAir" xml:space="preserve">
-    <value>空气来自全体乘员共享的空气储罐。每名喵航员每天呼吸消耗 {Mass} kg 空气。</value>
-  </data>
   <data name="LifeSupportTooltipFood" xml:space="preserve">
     <value>食物来自本区舱段内储存的餐食。每名喵航员每天吃 {Meals} 份。</value>
   </data>
   <data name="LifeSupportTooltipScrubber" xml:space="preserve">
     <value>CO₂ 吸收罐储存在本区舱段内，每罐可供使用 {KittenDays} 人天。</value>
-  </data>
-  <data name="LifeSupportTooltipWater" xml:space="preserve">
-    <value>水来自全体乘员共享的水储罐。每名喵航员每天饮用 {Mass} kg 水。</value>
   </data>
   <data name="FlightComputerTooltipProbeCoreFailed" xml:space="preserve">
     <value>探测器核心已因辐射损伤而失效。</value>
@@ -489,20 +408,11 @@
   <data name="FlightComputerTooltipProbeCoreOff" xml:space="preserve">
     <value>探测器核心的电源已关闭。</value>
   </data>
-  <data name="LaunchMenuTooltipMission" xml:space="preserve">
-    <value>此任务随载具设计保存。可在载具编辑器的“生命保障”窗口修改。</value>
-  </data>
   <data name="LaunchMenuTooltipShortStores" xml:space="preserve">
     <value>显示物资缺口最大的居住区及最先耗尽的物资。“全部备货”可为本次发射补充餐食和 CO₂ 吸收罐。若储存空间已满，请在编辑器中增设储存部件。</value>
   </data>
-  <data name="LaunchMenuTooltipShortTanks" xml:space="preserve">
-    <value>空气和水由载具储罐提供。“全部备货”最多补充至满罐；若要增加容量，请在载具编辑器中修改。</value>
-  </data>
   <data name="LaunchMenuTooltipStockAll" xml:space="preserve">
     <value>按各载人居住区的乘员计划装载餐食和 CO₂ 吸收罐，并加上设置中的 {Margin}% 余量，最多装至储存空间上限。空气和水储罐也按此原则补充。这仅影响本次发射，已保存的载具设计保持原样。</value>
-  </data>
-  <data name="LaunchMenuTooltipNoMission" xml:space="preserve">
-    <value>在载具编辑器的“生命保障”窗口选择任务并保存载具，即可在发射前按任务检查物资。</value>
   </data>
   <data name="LaunchMenuTooltipOpenInEditor" xml:space="preserve">
     <value>在载具编辑器中打开已保存的载具，修改其储罐、储存空间、任务或乘员计划。在此菜单中选择的乘员和装载量不会带入编辑器。</value>
@@ -536,6 +446,600 @@
   </data>
   <data name="AlertRestartSystemMissing" xml:space="preserve">
     <value>游戏已重启以载入 {Save}，但该存档所在星系尚未安装。</value>
+  </data>
+  <data name="ArrivalFirstLanding" xml:space="preserve">
+    <value>首次在 {Place} 着陆</value>
+  </data>
+  <data name="ArrivalFirstSplashdown" xml:space="preserve">
+    <value>首次在 {Place} 溅落</value>
+  </data>
+  <data name="ArrivalFirstFlight" xml:space="preserve">
+    <value>首次飞越 {Place}</value>
+  </data>
+  <data name="ArrivalFirstOrbit" xml:space="preserve">
+    <value>首次进入 {Place} 轨道</value>
+  </data>
+  <data name="ArrivalFirstOrbitBand" xml:space="preserve">
+    <value>首艘进入 {Place} 的载具</value>
+  </data>
+  <data name="ArrivalFirstArrival" xml:space="preserve">
+    <value>首次抵达 {Place}</value>
+  </data>
+  <data name="ArrivalMissionArrived" xml:space="preserve">
+    <value>已抵达 {Body}：开始停留</value>
+  </data>
+  <data name="ArrivalMissionLeftHeadingHome" xml:space="preserve">
+    <value>已离开 {Body}：返航途中</value>
+  </data>
+  <data name="ArrivalMissionLeft" xml:space="preserve">
+    <value>已离开 {Body}</value>
+  </data>
+  <data name="ArrivalMissionReturned" xml:space="preserve">
+    <value>已返航：任务完成</value>
+  </data>
+  <data name="DestinationNameOnBody" xml:space="preserve">
+    <value>{Body} · {Place}</value>
+  </data>
+  <data name="EditorHistoryVehicleMission" xml:space="preserve">
+    <value>任务</value>
+  </data>
+  <data name="EngineeringTitle" xml:space="preserve">
+    <value>工程</value>
+  </data>
+  <data name="EngineeringPartCount" xml:space="preserve">
+    <value>部件数</value>
+  </data>
+  <data name="EngineeringMass" xml:space="preserve">
+    <value>总质量</value>
+  </data>
+  <data name="EngineeringDryMass" xml:space="preserve">
+    <value>干质量</value>
+  </data>
+  <data name="EngineeringPropellantMass" xml:space="preserve">
+    <value>推进剂质量</value>
+  </data>
+  <data name="EngineeringLifeSupportMass" xml:space="preserve">
+    <value>生命保障物资质量</value>
+  </data>
+  <data name="EngineeringSize" xml:space="preserve">
+    <value>尺寸</value>
+  </data>
+  <data name="EngineeringWidth" xml:space="preserve">
+    <value>宽度</value>
+  </data>
+  <data name="EngineeringHeight" xml:space="preserve">
+    <value>高度</value>
+  </data>
+  <data name="EngineeringLength" xml:space="preserve">
+    <value>长度</value>
+  </data>
+  <data name="SettingsGraphicsVesselCubemapReflections" xml:space="preserve">
+    <value>立方体贴图反射（实验性）</value>
+  </data>
+  <data name="SettingsSimulationMissionPlannerRegion" xml:space="preserve">
+    <value>任务规划器</value>
+  </data>
+  <data name="SettingsSimulationDeltaVMargin" xml:space="preserve">
+    <value>Δv 余量</value>
+  </data>
+  <data name="SettingsSimulationDeltaVMarginTooltip" xml:space="preserve">
+    <value>任务规划器为每个步骤按其比例额外增加的速度增量，用于在将分级与步骤对应之前预留缓冲。这些数值都是估算值，余量用于标记只勉强成立的计划。</value>
+  </data>
+  <data name="SettingsSimulationWarpStopRegion" xml:space="preserve">
+    <value>停止时间加速</value>
+  </data>
+  <data name="SettingsSimulationWarpStopProbePowerLow" xml:space="preserve">
+    <value>机动前探测器电量不足</value>
+  </data>
+  <data name="SettingsSimulationWarpStopProbeControlLost" xml:space="preserve">
+    <value>机动前探测器失控</value>
+  </data>
+  <data name="SettingsSimulationWarpStopLifeSupportLow" xml:space="preserve">
+    <value>生命保障物资告急</value>
+  </data>
+  <data name="SettingsSimulationWarpStopKittenCondition" xml:space="preserve">
+    <value>喵航员受伤或丧失行动能力</value>
+  </data>
+  <data name="SettingsSimulationWarpStopNearLethalRadiation" xml:space="preserve">
+    <value>喵航员接近致死辐射剂量</value>
+  </data>
+  <data name="LifeSupportTooltipVehicleMissionEnough" xml:space="preserve">
+    <value>每个居住区的物资都能维持到该区最后一个载人航段结束。</value>
+  </data>
+  <data name="LifeSupportTooltipVehicleMissionShort" xml:space="preserve">
+    <value>显示物资缺口最大的居住区、该区最先耗尽的物资，以及物资会比该区最后一个航段结束早多久耗尽。</value>
+  </data>
+  <data name="TransferResourceAll" xml:space="preserve">
+    <value>全部</value>
+  </data>
+  <data name="TransferResourceMissing" xml:space="preserve">
+    <value>载具上没有</value>
+  </data>
+  <data name="TransferRowHoldsNone" xml:space="preserve">
+    <value>不含 {Resource}</value>
+  </data>
+  <data name="TransferHiddenCount" xml:space="preserve">
+    <value>另有 {Count} 个储罐不含 {Resource}。</value>
+  </data>
+  <data name="TransferChosenEmpty" xml:space="preserve">
+    <value>未选择储罐。可在载具上点选储罐，或在“全部”下将其设为“来源”或“目标”。</value>
+  </data>
+  <data name="TransferTooltipResource" xml:space="preserve">
+    <value>要移动的资源。它也会把列表收窄为装有该资源的储罐，外加空储罐——空储罐可以装任何东西。选择混合物时，会按“来源”储罐的比例把其中各种物质一起移动；选择“全部”时，会移动“来源”储罐中的所有物质，每个储罐各按自身比例。</value>
+  </data>
+  <data name="TransferTooltipShow" xml:space="preserve">
+    <value>“全部”列出载具上的每个储罐或电池。“已选”只列出“来源”和“目标”的那些。</value>
+  </data>
+  <data name="TransferPickHint" xml:space="preserve">
+    <value>在载具上单击储罐可将其加入或移出。按 Esc 或右键结束选取。</value>
+  </data>
+  <data name="TransferTooltipPickFrom" xml:space="preserve">
+    <value>在载具上单击部件，把其储罐加为“来源”；再次单击则移出。</value>
+  </data>
+  <data name="TransferTooltipPickTo" xml:space="preserve">
+    <value>在载具上单击部件，把其储罐加为“目标”；再次单击则移出。</value>
+  </data>
+  <data name="TransferPickAddFrom" xml:space="preserve">
+    <value>单击加为“来源”。</value>
+  </data>
+  <data name="TransferPickAddTo" xml:space="preserve">
+    <value>单击加为“目标”。</value>
+  </data>
+  <data name="TransferPickRemove" xml:space="preserve">
+    <value>单击移出。</value>
+  </data>
+  <data name="TransferPickOnFrom" xml:space="preserve">
+    <value>已是“来源”储罐，请先在“来源”中移出。</value>
+  </data>
+  <data name="TransferPickOnTo" xml:space="preserve">
+    <value>已是“目标”储罐，请先在“目标”中移出。</value>
+  </data>
+  <data name="TransferPickHoldsNone" xml:space="preserve">
+    <value>不含 {Resource}。</value>
+  </data>
+  <data name="TransferPickNotWired" xml:space="preserve">
+    <value>未接入另一侧的电路。</value>
+  </data>
+  <data name="TransferTooltipKind" xml:space="preserve">
+    <value>在储罐之间移动液体和气体，或在电池之间移动电荷。切换会停止正在进行的转移。</value>
+  </data>
+  <data name="TransferTooltipFromBattery" xml:space="preserve">
+    <value>从此电池取电，功率最高 100 W。</value>
+  </data>
+  <data name="TransferTooltipToBattery" xml:space="preserve">
+    <value>为此电池充电。若有多个“目标”电池，电荷会在尚有余量的电池间平均分配。</value>
+  </data>
+  <data name="TransferRowNotWired" xml:space="preserve">
+    <value>未接入“来源”电池的电路</value>
+  </data>
+  <data name="TransferBlockNotWired" xml:space="preserve">
+    <value>“来源”和“目标”电池不在同一电路上。</value>
+  </data>
+  <data name="TransferChosenEmptyBatteries" xml:space="preserve">
+    <value>未选择电池。可在载具上点选电池，或在“全部”下将其设为“来源”或“目标”。</value>
+  </data>
+  <data name="TransferResourceMixtures" xml:space="preserve">
+    <value>混合物</value>
+  </data>
+  <data name="TransferResourceSubstances" xml:space="preserve">
+    <value>物质</value>
+  </data>
+  <data name="TransferHiddenCountMixture" xml:space="preserve">
+    <value>另有 {Count} 个储罐未配置 {Resource}。</value>
+  </data>
+  <data name="TransferRowNotSetUp" xml:space="preserve">
+    <value>未配置 {Resource}</value>
+  </data>
+  <data name="TransferPickNotSetUp" xml:space="preserve">
+    <value>未配置 {Resource}。</value>
+  </data>
+  <data name="TransferTooltipRemove" xml:space="preserve">
+    <value>将此储罐移出转移。</value>
+  </data>
+  <data name="TransferRowCantTake" xml:space="preserve">
+    <value>不含“来源”储罐中的任何物质</value>
+  </data>
+  <data name="TransferRowFull" xml:space="preserve">
+    <value>已满</value>
+  </data>
+  <data name="TransferTooltipFrom" xml:space="preserve">
+    <value>从此储罐取料。每个“来源”储罐各有自己的泵，运行时消耗电能。</value>
+  </data>
+  <data name="TransferTooltipTo" xml:space="preserve">
+    <value>为此储罐加注。若有多个“目标”储罐，移动的资源会在尚有余量的储罐之间平均分配。</value>
+  </data>
+  <data name="TransferTooltipLimit" xml:space="preserve">
+    <value>移动到此量后停止。关闭时，转移会持续到“来源”储罐空了或“目标”储罐满了。</value>
+  </data>
+  <data name="TransferTooltipClear" xml:space="preserve">
+    <value>从两侧列表移除所有储罐并停止转移。</value>
+  </data>
+  <data name="TransferBlockNoFrom" xml:space="preserve">
+    <value>至少要将一个储罐设为“来源”。</value>
+  </data>
+  <data name="TransferBlockNoTo" xml:space="preserve">
+    <value>至少要将一个储罐设为“目标”。</value>
+  </data>
+  <data name="TransferBlockNothingMatches" xml:space="preserve">
+    <value>“目标”储罐中没有“来源”储罐所含的任何物质。</value>
+  </data>
+  <data name="TransferBlockFromEmpty" xml:space="preserve">
+    <value>“来源”储罐已空。</value>
+  </data>
+  <data name="TransferBlockToFull" xml:space="preserve">
+    <value>“目标”储罐已满。</value>
+  </data>
+  <data name="TransferBlockNoPower" xml:space="preserve">
+    <value>泵需要电能，而电池已空。</value>
+  </data>
+  <data name="TransferBlockFromUseDisabled" xml:space="preserve">
+    <value>“来源”储罐的使用已关闭。请在部件窗口中重新开启其用途。</value>
+  </data>
+  <data name="TransferBlockAmountReached" xml:space="preserve">
+    <value>已移动设定量。</value>
+  </data>
+  <data name="FlightComputerTooltipNoSignalOutOfRange" xml:space="preserve">
+    <value>无信号：超出所有地面站与中继的覆盖范围。</value>
+  </data>
+  <data name="FlightComputerTooltipNoSignalOccluded" xml:space="preserve">
+    <value>无信号：被行星或卫星遮挡。</value>
+  </data>
+  <data name="FlightComputerTooltipNoSignalRelayUnpowered" xml:space="preserve">
+    <value>无信号：范围内的中继没有供电。</value>
+  </data>
+  <data name="FlightComputerTooltipNoSignalNoAntenna" xml:space="preserve">
+    <value>无信号：载具没有天线。</value>
+  </data>
+  <data name="FlightComputerTooltipBurnNotUploaded" xml:space="preserve">
+    <value>此机动是在无信号时修改的，将在下次联络时上传。</value>
+  </data>
+  <data name="LaunchMenuTooltipVehicleMission" xml:space="preserve">
+    <value>此任务随该载具保存。可在载具编辑器的“生命保障”窗口修改。</value>
+  </data>
+  <data name="LaunchMenuTooltipNoVehicleMission" xml:space="preserve">
+    <value>在载具编辑器的“生命保障”窗口选择任务并保存载具，发射前即可按任务检查物资。</value>
+  </data>
+  <data name="VehicleMissionTooltipPlanBurns" xml:space="preserve">
+    <value>为仍在前方的步骤推算机动：从当前步骤一直到下一次着陆或气动减速。每次转移都取其下一个窗口中最省的一种。添加之前会在地图和列表中显示。</value>
+  </data>
+  <data name="VehicleMissionTooltipReplan" xml:space="preserve">
+    <value>从载具当前位置重新推算规划器的机动。你自己添加的机动保持不变。规划器的后续机动只在你创建新机动时才会被替换。</value>
+  </data>
+  <data name="VehicleMissionTooltipReplanAfter" xml:space="preserve">
+    <value>保留此机动，并从它留给载具的轨道出发，重新推算其后的规划器机动。</value>
+  </data>
+  <data name="VehicleMissionTooltipPlanBurnsNoSteps" xml:space="preserve">
+    <value>计划中没有可推算机动的步骤。</value>
+  </data>
+  <data name="VehicleMissionTooltipPlanBurnsFinished" xml:space="preserve">
+    <value>计划的每个步骤都已完成。</value>
+  </data>
+  <data name="VehicleMissionTooltipPlanBurnsOnGround" xml:space="preserve">
+    <value>机动从轨道开始规划。请先发射；载具进入轨道后规划器即可接手。</value>
+  </data>
+  <data name="VehicleMissionTooltipPlanBurnsLaunchFirst" xml:space="preserve">
+    <value>当前步骤是发射，需你亲自飞行。载具进入轨道后规划器即可接手。</value>
+  </data>
+  <data name="VehicleMissionTooltipCreateBurns" xml:space="preserve">
+    <value>将这些机动加入载具的机动计划。被其替换的规划器后续机动将被移除，你自己添加的机动保持不变。</value>
+  </data>
+  <data name="VehicleMissionTooltipDiscardBurns" xml:space="preserve">
+    <value>丢弃这些机动，机动计划保持不变。</value>
+  </data>
+  <data name="VehicleMissionTooltipDeleteBurns" xml:space="preserve">
+    <value>从机动计划中移除规划器尚未执行的机动。你自己添加的机动保持不变，“规划机动”可重新推算。</value>
+  </data>
+  <data name="VehicleMissionPlanningUnknownBody" xml:space="preserve">
+    <value>前方某一步前往不属于本星系的天体，无法为其规划机动。</value>
+  </data>
+  <data name="VehicleMissionChainComplete" xml:space="preserve">
+    <value>前方每个步骤都已有机动。</value>
+  </data>
+  <data name="VehicleMissionChainStoppedAtLand" xml:space="preserve">
+    <value>机动推算在第 {Step} 步的着陆处停止。载具重新入轨后再规划其余部分。</value>
+  </data>
+  <data name="VehicleMissionChainLandingMisses" xml:space="preserve">
+    <value>第 {Step} 步的离轨机动会使载具落在着陆点之外。</value>
+  </data>
+  <data name="VehicleMissionChainStoppedAtAerobrake" xml:space="preserve">
+    <value>机动推算在第 {Step} 步的气动减速处停止：经过大气后的轨道无法预测。载具进入轨道后再规划其余部分。</value>
+  </data>
+  <data name="VehicleMissionChainStepNotPlannable" xml:space="preserve">
+    <value>无法从载具届时所在的位置规划第 {Step} 步。</value>
+  </data>
+  <data name="VehicleMissionChainNoUsableTransfer" xml:space="preserve">
+    <value>在下一个窗口中没有为第 {Step} 步找到可用的转移。</value>
+  </data>
+  <data name="VehicleMissionChainCorrectionFailed" xml:space="preserve">
+    <value>无法推算第 {Step} 步的中途修正。</value>
+  </data>
+  <data name="VehicleMissionChainMissesTarget" xml:space="preserve">
+    <value>第 {Step} 步的转移会偏离目标，或在途中撞上其他天体。</value>
+  </data>
+  <data name="VehicleMissionChainNoPathOnward" xml:space="preserve">
+    <value>第 {Step} 步没有可供继续的轨道。</value>
+  </data>
+  <data name="VehicleMissionChainCancelled" xml:space="preserve">
+    <value>规划已取消。</value>
+  </data>
+  <data name="VehicleMissionOffPlan" xml:space="preserve">
+    <value>载具的路径现在在 {Height} km 处到达 {Body}，而不是计划的 {Planned} km。请重新规划以修正，或在下方开启“自动修正”。</value>
+  </data>
+  <data name="VehicleMissionNoEncounter" xml:space="preserve">
+    <value>载具的路径已不再到达 {Body}。请重新规划以修正。</value>
+  </data>
+  <data name="VehicleMissionTooltipCorrectAutomatically" xml:space="preserve">
+    <value>当规划器为某次转移推算的机动已执行、而抵达偏离计划时，自动在途中点加入一次修正机动。随该载具一同保存。</value>
+  </data>
+  <data name="AlertVehicleMissionReplanned" xml:space="preserve">
+    <value>任务规划器已按载具当前去向重新瞄准第 {Step} 步之后的机动</value>
+  </data>
+  <data name="AlertVehicleMissionReplanFailed" xml:space="preserve">
+    <value>任务规划器无法重新瞄准第 {Step} 步之后的机动：{Reason}</value>
+  </data>
+  <data name="AlertVehicleMissionCorrectionAdded" xml:space="preserve">
+    <value>任务规划器已为第 {Step} 步添加一次修正机动</value>
+  </data>
+  <data name="AlertVehicleMissionCorrectionFailed" xml:space="preserve">
+    <value>任务规划器无法为第 {Step} 步推算修正</value>
+  </data>
+  <data name="VehicleMissionChainUnderWayMisses" xml:space="preserve">
+    <value>载具已在前往第 {Step} 步的途中，其路径无法到达该天体，且没有修正机动能把它带到那里。</value>
+  </data>
+  <data name="VehicleMissionPlanningAfterOwnBurn" xml:space="preserve">
+    <value>规划从你在 {When} 执行的机动留给载具的路径开始，而第 {Step} 步无法从那里规划。请删除或修改该机动，以便从载具轨道开始规划。</value>
+  </data>
+  <data name="VehicleMissionPreviewPathChanged" xml:space="preserve">
+    <value>自这些机动推算以来，载具的路径或其机动已发生变化，因此它们已不再适用。请重新规划以重新推算。</value>
+  </data>
+  <data name="VehicleMissionPreviewBurnPassed" xml:space="preserve">
+    <value>这些机动中第一次的时间已过。请重新规划以重新推算。</value>
+  </data>
+  <data name="VehicleMissionChainFailed" xml:space="preserve">
+    <value>规划失败。详情见日志。</value>
+  </data>
+  <data name="LifeSupportTooltipVehicleMission" xml:space="preserve">
+    <value>规划一次行程。计划随载具一同保存。</value>
+  </data>
+  <data name="VehicleMissionTooltipRemoveStep" xml:space="preserve">
+    <value>移除此步骤。</value>
+  </data>
+  <data name="VehicleMissionTooltipSelectStep" xml:space="preserve">
+    <value>在此步骤后添加新步骤。表格中的横线显示新步骤的位置。再次单击可添加到末尾。</value>
+  </data>
+  <data name="VehicleMissionReturnTo" xml:space="preserve">
+    <value>返回至</value>
+  </data>
+  <data name="VehicleMissionTooltipReturnTo" xml:space="preserve">
+    <value>返程所去的天体。通常选择出发天体。选择其他天体时，会按该天体重写返程及其着陆。</value>
+  </data>
+  <data name="VehicleMissionTooltipMoveVisit" xml:space="preserve">
+    <value>将此到访移至其他天体。在该天体完成的步骤会随之移动，其手输高度和速度增量将被清除。</value>
+  </data>
+  <data name="VehicleMissionTooltipOpenPlanner" xml:space="preserve">
+    <value>打开任务规划器，选择行程并修改其步骤。</value>
+  </data>
+  <data name="VehicleMissionTooltipQuickPlan" xml:space="preserve">
+    <value>一次选定整个行程。更改目的地或方案会重写下方步骤，替换你手工修改过的内容。</value>
+  </data>
+  <data name="VehicleMissionTooltipEdited" xml:space="preserve">
+    <value>步骤已被手工修改。在上方另选目的地或方案会将其替换。</value>
+  </data>
+  <data name="VehicleMissionTooltipRemoveDestination" xml:space="preserve">
+    <value>移除此转移及其在目的地完成的所有内容。</value>
+  </data>
+  <data name="VehicleMissionTooltipRemoveHomeTrip" xml:space="preserve">
+    <value>移除返程，使载具停留在最后一个目的地。</value>
+  </data>
+  <data name="VehicleMissionTooltipAerobrake" xml:space="preserve">
+    <value>通过掠过大气减速，而不点火。</value>
+  </data>
+  <data name="VehicleMissionTooltipHeight" xml:space="preserve">
+    <value>抵达时距地表的高度。默认略高于大气层顶或最高的地面；气动减速时取大气高度的 60%。</value>
+  </data>
+  <data name="VehicleMissionTooltipStepStay" xml:space="preserve">
+    <value>在此停留的天数。初始值取自计划的“停留”设置。返程前的停留可能会为等待下一个转移窗口而延长。</value>
+  </data>
+  <data name="VehicleMissionTooltipReset" xml:space="preserve">
+    <value>恢复为此步骤推算出的数值。</value>
+  </data>
+  <data name="VehicleMissionTooltipAddArrival" xml:space="preserve">
+    <value>在该天体要做的事：经过、留在轨道或着陆。它决定此次转移会带入哪些步骤。</value>
+  </data>
+  <data name="VehicleMissionTooltipAddAfter" xml:space="preserve">
+    <value>新步骤紧随哪个步骤。单击步骤编号也可选中它。转移接在该步骤的到访结束之后，因此在该天体完成的步骤仍留在该处。</value>
+  </data>
+  <data name="VehicleMissionTooltipAddKind" xml:space="preserve">
+    <value>要添加的步骤。转移会前往另一天体，并带入在该天体完成的步骤。列出的其他类型都是届时载具位置所允许的。</value>
+  </data>
+  <data name="VehicleMissionTooltipAddBody" xml:space="preserve">
+    <value>要转移前往的天体。</value>
+  </data>
+  <data name="VehicleMissionTooltipAddNoBody" xml:space="preserve">
+    <value>请先选择要转移前往的天体。</value>
+  </data>
+  <data name="VehicleMissionTooltipAddVisitAfter" xml:space="preserve">
+    <value>在第 {Step} 步之后添加前往 {Body} 的转移及在该天体完成的步骤。</value>
+  </data>
+  <data name="VehicleMissionTooltipAddVisitAtEnd" xml:space="preserve">
+    <value>在末尾添加前往 {Body} 的转移及在该天体完成的步骤。</value>
+  </data>
+  <data name="VehicleMissionTooltipAddStepAfter" xml:space="preserve">
+    <value>在第 {Step} 步之后于 {Body} 添加“{Kind}”。</value>
+  </data>
+  <data name="VehicleMissionTooltipAddStepAtEnd" xml:space="preserve">
+    <value>在末尾于 {Body} 添加“{Kind}”。</value>
+  </data>
+  <data name="VehicleMissionTooltipDeltaVWorked" xml:space="preserve">
+    <value>为该载具按天体参数推算：转移的逃逸与捕获机动，以及发射和着陆所需的入轨速度加上重力与阻力损失。可直接输入数字改用你自己的数值。</value>
+  </data>
+  <data name="VehicleMissionTooltipDeltaVFromBurns" xml:space="preserve">
+    <value>此步骤规划器尚未执行的机动之和，用来代替推算值或手输值。重新规划或删除机动都会改变它。</value>
+  </data>
+  <data name="VehicleMissionTooltipDeltaVUnderWay" xml:space="preserve">
+    <value>载具已出发执行此次转移，且没有剩余的规划器机动，因此不再计入。</value>
+  </data>
+  <data name="VehicleMissionTooltipDeltaVTyped" xml:space="preserve">
+    <value>你输入的数值，用来代替推算值。“重置”可恢复推算值。</value>
+  </data>
+  <data name="VehicleMissionTooltipDeltaVNoBurn" xml:space="preserve">
+    <value>此步骤不需要机动。可为修正或跳跃式飞行输入数值。</value>
+  </data>
+  <data name="VehicleMissionTooltipDeltaVAerobraked" xml:space="preserve">
+    <value>由大气完成减速，因此不计机动。可为最终下降段输入数值。</value>
+  </data>
+  <data name="VehicleMissionTooltipDeltaVInterstellar" xml:space="preserve">
+    <value>巡航速度的两倍：先加速、再减速。只有反物质引擎才能达到这种速度。</value>
+  </data>
+  <data name="VehicleMissionTooltipNoEngines" xml:space="preserve">
+    <value>此步骤已没有带发动机的分级，因此不计重力与阻力损失。</value>
+  </data>
+  <data name="VehicleMissionTooltipStepTwr" xml:space="preserve">
+    <value>此步骤开始时，推力与载具在该天体表面所受重力之比。低于 1 时，载具无法起飞或完成动力着陆。</value>
+  </data>
+  <data name="VehicleMissionTooltipStepShort" xml:space="preserve">
+    <value>计入余量后，分级在此步骤仍差这么多。</value>
+  </data>
+  <data name="VehicleMissionTooltipStart" xml:space="preserve">
+    <value>步骤的起点。在编辑器中制定的计划从发射天体的地面开始。飞行中也可改为从载具当前位置开始，并随时切回发射。无论哪种，返程都回到发射所在的天体。</value>
+  </data>
+  <data name="VehicleMissionTooltipPlanFromHere" xml:space="preserve">
+    <value>从载具当前位置开始计划：已着陆、在轨或已在途中。步骤会从此处重写，替换你手工修改过的内容。</value>
+  </data>
+  <data name="VehicleMissionTooltipPlanFromLaunch" xml:space="preserve">
+    <value>从发射开始计划，与编辑器中制定的一致。步骤会从那里重写，替换你手工修改过的内容。</value>
+  </data>
+  <data name="VehicleMissionTooltipPlanFromHereLeaving" xml:space="preserve">
+    <value>载具正飞离该天体的引力影响范围。等它到达下一个天体周围后再从此处规划。</value>
+  </data>
+  <data name="VehicleMissionTooltipPlanFromHereNotInOrbit" xml:space="preserve">
+    <value>载具轨道已触及大气或撞向地面。等它进入稳定轨道或着陆后再从此处规划。</value>
+  </data>
+  <data name="VehicleMissionStartLaunch" xml:space="preserve">
+    <value>从 {Body} 发射</value>
+  </data>
+  <data name="VehicleMissionStartLanded" xml:space="preserve">
+    <value>{Ago}前着陆于 {Body}</value>
+  </data>
+  <data name="VehicleMissionStartOrbiting" xml:space="preserve">
+    <value>{Ago}前进入环绕 {Body} 的轨道</value>
+  </data>
+  <data name="VehicleMissionStartArriving" xml:space="preserve">
+    <value>{Ago}前抵达 {Body}</value>
+  </data>
+  <data name="VehicleMissionStepDone" xml:space="preserve">
+    <value>{Ago}前完成</value>
+  </data>
+  <data name="VehicleMissionTooltipRoute" xml:space="preserve">
+    <value>计划路线。每个节点是某一步之后载具所在的位置，按着陆、低轨或抵达分行；每一段是一个步骤及其速度增量。其下方是每个耗时的步骤，并按它计入的生命保障航段着色。</value>
+  </data>
+  <data name="VehicleMissionRouteLanded" xml:space="preserve">
+    <value>着陆</value>
+  </data>
+  <data name="VehicleMissionRouteOrbiting" xml:space="preserve">
+    <value>低轨</value>
+  </data>
+  <data name="VehicleMissionRouteArriving" xml:space="preserve">
+    <value>抵达</value>
+  </data>
+  <data name="VehicleMissionRoutePassing" xml:space="preserve">
+    <value>经过</value>
+  </data>
+  <data name="VehicleMissionRouteStart" xml:space="preserve">
+    <value>计划的起点</value>
+  </data>
+  <data name="VehicleMissionTooltipOpenLifeSupport" xml:space="preserve">
+    <value>打开生命保障窗口，查看各居住区的乘员、物资和备货。</value>
+  </data>
+  <data name="VehicleMissionTooltipLifeSupportFromLaunch" xml:space="preserve">
+    <value>物资缺口最大的居住区各项物资的耗尽时间，自发射起计算。空气和水由整艘载具共享；餐食和 CO₂ 吸收罐由各居住区自备。与生命保障窗口的检查相同。</value>
+  </data>
+  <data name="VehicleMissionTooltipLifeSupportFromNow" xml:space="preserve">
+    <value>物资缺口最大的居住区各项物资的耗尽时间，自当前起按生命保障窗口的任务计时计算。空气和水由整艘载具共享；餐食和 CO₂ 吸收罐由各居住区自备。与生命保障窗口的检查相同。</value>
+  </data>
+  <data name="VehicleMissionTooltipCurrentStep" xml:space="preserve">
+    <value>载具当前所处的步骤。载具到达该步骤的终点即算完成：发射或捕获后入轨、转移后进入目标天体的引力影响范围、着陆后落地、飞掠后离开。停留则在后续步骤完成时结束。</value>
+  </data>
+  <data name="VehicleMissionStartFromHere" xml:space="preserve">
+    <value>从当前位置出发</value>
+  </data>
+  <data name="VehicleMissionTooltipDeltaVTotals" xml:space="preserve">
+    <value>各步骤速度增量之和，加上“设置 → 模拟”中的余量，与分级在本计划中实际提供的总量对比。每个分级的速度增量按消耗位置拆分：在该天体地表气压下用于发射或着陆的部分，其余为真空部分。</value>
+  </data>
+  <data name="EditorHistoryStockForVehicleMission" xml:space="preserve">
+    <value>按任务备货</value>
+  </data>
+  <data name="TransferPlannerVehicleMissionEnough" xml:space="preserve">
+    <value>采用此转移时，各区物资均可维持至任务结束，包括去程、停留和返程。</value>
+  </data>
+  <data name="TransferPlannerVehicleMissionShort" xml:space="preserve">
+    <value>采用此转移时，物资缺口最大的居住区将在其最后一个任务航段结束前耗尽这项物资。</value>
+  </data>
+  <data name="TransferPlannerVehicleMissionLate" xml:space="preserve">
+    <value>此转移的抵达时间晚于任务计划。上方物资估算已按此次抵达时间计算。</value>
+  </data>
+  <data name="TransferPlannerVehicleMissionElsewhere" xml:space="preserve">
+    <value>此转移前往的地点与载具的任务目的地不同。</value>
+  </data>
+  <data name="TransferPlannerUseInMission" xml:space="preserve">
+    <value>将此次转移的出发机动 {DeltaV} m/s 用作任务规划器中第 {Step} 步的速度增量，代替其推算值。在任务规划器中“重置”可恢复推算值。</value>
+  </data>
+  <data name="TransferPlannerUpdateVehicleMission" xml:space="preserve">
+    <value>将任务的目的地设为此次转移的目的地。计划、停留和返程保持不变。</value>
+  </data>
+  <data name="CrewClockTooltip" xml:space="preserve">
+    <value>若现状持续，显示喵航员接下来会遇到的情况：物资告急，物资耗尽后行动受限、丧失行动能力或死亡，或因累积辐射剂量患病或死亡。一天内的事件优先显示最严重的，其余优先显示最早的。单击可切换至相应载具；若已在操控该载具，则打开生命保障窗口。在“视图”菜单中可显示或隐藏乘员倒计时（{Key}）。</value>
+  </data>
+  <data name="CrewClockTooltipExpand" xml:space="preserve">
+    <value>显示每艘载具的下一项事件</value>
+  </data>
+  <data name="CrewClockTooltipBack" xml:space="preserve">
+    <value>切回先前操控的载具</value>
+  </data>
+  <data name="LifeSupportTooltipSwitchTo" xml:space="preserve">
+    <value>切换至此载具</value>
+  </data>
+  <data name="LifeSupportTooltipVessel" xml:space="preserve">
+    <value>显示载有喵航员的载具，以及其中物资最紧张的居住区还能维持多久。选择标签页可查看该载具，同时继续操控当前载具。</value>
+  </data>
+  <data name="SettingsDisplayHdr" xml:space="preserve">
+    <value>HDR</value>
+  </data>
+  <data name="LifeSupportTooltipConnected" xml:space="preserve">
+    <value>此载具上的其他居住区。打开舱门可合并两区，让乘员和物资通行。</value>
+  </data>
+  <data name="LifeSupportTooltipTimingAsPlanned" xml:space="preserve">
+    <value>从发射起按编辑器中的计划计算各航段。载具实际抵达、离开或返航后，改用相应的实际时间。</value>
+  </data>
+  <data name="LifeSupportTooltipTimingFlightPlan" xml:space="preserve">
+    <value>以飞行计划抵达任务目的地的时间为基准，再加上计划停留和返程时间。载具实际抵达、离开或返航后，改用相应的实际时间。</value>
+  </data>
+  <data name="LifeSupportTooltipShortfall" xml:space="preserve">
+    <value>空气和水来自载具上的储罐，但餐食和 CO₂ 吸收罐必须存放在乘员所在的居住区。</value>
+  </data>
+  <data name="LifeSupportTooltipWorst" xml:space="preserve">
+    <value>按当前乘员分布，显示载具上最先耗尽的物资及其所在居住区。</value>
+  </data>
+  <data name="LifeSupportTooltipZone" xml:space="preserve">
+    <value>居住区由无需舱外活动即可往来的宜居舱段组成。餐食和 CO₂ 吸收罐留在各自区内，空气和水由整艘载具共享。</value>
+  </data>
+  <data name="LifeSupportTooltipAir" xml:space="preserve">
+    <value>空气来自全体乘员共享的空气储罐。每名喵航员每天呼吸消耗 {Mass} kg 空气。</value>
+  </data>
+  <data name="LifeSupportTooltipWater" xml:space="preserve">
+    <value>水来自全体乘员共享的水储罐。每名喵航员每天饮用 {Mass} kg 水。</value>
+  </data>
+  <data name="LaunchMenuTooltipShortTanks" xml:space="preserve">
+    <value>空气和水由载具储罐提供。“全部备货”最多补充至满罐；若要增加容量，请在载具编辑器中修改。</value>
+  </data>
+  <data name="LifeSupportTooltipFillTanks" xml:space="preserve">
+    <value>按乘员计划补充空气和水，并预留 {Margin}% 的余量；若容量不足则加至满罐。现有储量只增不减。</value>
+  </data>
+  <data name="LifeSupportTooltipTankSupply" xml:space="preserve">
+    <value>整艘载具共享空气和水储罐。这里列出当前储量、满罐容量和含余量的任务需求。仅计入专为空气或水设计的储罐。</value>
+  </data>
+  <data name="LifeSupportTooltipTankMissing" xml:space="preserve">
+    <value>即使装满，现有储罐也无法满足含余量的任务需求。请从生命保障类部件中添加空气或水储罐。</value>
   </data>
   <data name="SettingsWindowTitle" xml:space="preserve">
     <value>设置</value>
@@ -883,7 +1387,7 @@
     <value>撞击凹痕质量</value>
   </data>
   <data name="SettingsGraphicsKittensRegion" xml:space="preserve">
-    <value>小猫</value>
+    <value>喵航员</value>
   </data>
   <data name="SettingsGraphicsKittensFurQuality" xml:space="preserve">
     <value>毛发画质</value>

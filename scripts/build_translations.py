@@ -10,12 +10,24 @@ for file in sorted((root/'translations').glob('review-*.jsonl')):
         r=json.loads(line)
         if r['id'] in reviewed: raise ValueError('Duplicate review: '+r['id'])
         reviewed[r['id']]={**imported.get(r['id'],{}),**r,'review_file':file.name}
+# A release-specific overlay keeps historical reviews byte-for-byte intact.
+game_build=json.loads((root/'assets/KsaChinese/compatibility.json').read_text(encoding='utf-8'))['version'].rsplit('.',1)[-1]
+overlay=root/f'translations/overrides-{game_build}.jsonl'
+if overlay.exists():
+    seen=set()
+    for line in overlay.read_text(encoding='utf-8').splitlines():
+        change=json.loads(line)
+        ident=change['id']
+        if ident in seen or reviewed[ident]['key']!=change['key']:
+            raise ValueError('Invalid override: '+ident)
+        seen.add(ident)
+        reviewed[ident].update(change, review_file=overlay.name)
 missing=set(imported)-set(reviewed)
 if missing: raise ValueError(f'{len(missing)} imported entries still await explicit review')
 pack={'locale':'zh-CN','displayName':'简体中文','fontFile':'KsaUiNotoSC.ttf'}
 for section in ('native','literals','ui','tooltips','editor','startup','parts','controls','hud','planning','utility','gauges','scoped','display','content','history'): pack[section]={}
 brace=re.compile(r'\{[^{}]+\}')
-printf=re.compile(r'%(?:[-+ #0]*\d*(?:\.\d+)?(?:ll|l|h)?[diuoxXfFeEgGaAcsp])')
+printf=re.compile(r'%(?! of\b)(?:[-+ #0]*\d*(?:\.\d+)?(?:ll|l|h)?[diuoxXfFeEgGaAcsp])')
 markup=re.compile(r'<[^>]*>')
 errors=[]
 for r in reviewed.values():
@@ -42,7 +54,6 @@ if errors: raise ValueError(errors)
 out=root/'assets/KsaChinese/Locales/zh-CN.json'
 out.write_text(json.dumps(pack,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
 ledger=sorted(reviewed.values(),key=lambda r:(r['section'],r['key']))
-game_build=json.loads((root/'assets/KsaChinese/compatibility.json').read_text(encoding='utf-8'))['version'].rsplit('.',1)[-1]
 (root/f'translations/reviewed-{game_build}.jsonl').write_text(''.join(json.dumps(r,ensure_ascii=False)+'\n' for r in ledger),encoding='utf-8')
 resx=ET.Element('root')
 for key,value in [('Language','简体中文'),('Font','KsaUiNotoSC.ttf'),*pack['native'].items()]:

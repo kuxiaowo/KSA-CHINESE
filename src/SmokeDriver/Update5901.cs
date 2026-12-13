@@ -55,7 +55,7 @@ public sealed partial class Driver
             case 8:
                 if (Program.Editor?.EditingSpace.Parts is not { } tree)
                     throw new InvalidOperationException("5901 editor has no test craft");
-                tree.Mission = new MissionPlan { Custom = true, CustomLength = new UniverseTime(864000) };
+                tree.VehicleMission = new VehicleMissionPlan { Custom = true, CustomLength = new UniverseTime(864000) };
                 LifeSupportWindow.Open(null);
                 Log($"5901-editor-zones={tree.EnsureHabitatZones().Length}");
                 break;
@@ -69,7 +69,7 @@ public sealed partial class Driver
             case 11:
                 if (Environment.GetEnvironmentVariable("KSA_SMOKE_VISUAL") == "1" && elapsed < 135) return;
                 var craft = Program.Editor!.EditingSpace.Parts!;
-                var legs = MissionPicker.ComputeLegs(craft.Mission);
+                var legs = VehicleMissionPicker.ComputeLegs(craft.VehicleMission);
                 Log("5901-before-stock=" + LaunchCheck.FindShortZone(craft, in legs).Status);
                 LaunchCheck.Run(craft, () => Log("5901-launch-allowed"),
                     new LaunchFixes(() => LaunchCheck.StockAll(craft, in legs), () => {}));
@@ -79,7 +79,7 @@ public sealed partial class Driver
             case 12:
                 if (elapsed - _phaseTime < (Environment.GetEnvironmentVariable("KSA_SMOKE_VISUAL") == "1" ? 75 : 3)) return;
                 var stocked = Program.Editor!.EditingSpace.Parts!;
-                var planned = MissionPicker.ComputeLegs(stocked.Mission);
+                var planned = VehicleMissionPicker.ComputeLegs(stocked.VehicleMission);
                 LaunchCheck.StockAll(stocked, in planned);
                 Log("5901-after-stock=" + LaunchCheck.FindShortZone(stocked, in planned).Status);
                 Log("5901-review-completed");

@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "version": "2026.11.25.5949",
+  "version": "2026.12.7.6067",
   "files": {
-    "KSA.dll": "fa741419e287fb7f673fba3212be622b5fc27db91fa4a6632828fb9da7b15c7e",
+    "KSA.dll": "1580b79945f28abdcdbfaaca8124c3cc605cef62e7ce9f36e98cbd6fa621568b",
     "Brutal.ImGui.dll": "8856589afa785ce3995b6fc30dc3310cd4f77a5bc236c67611755a6fca5b111d",
     "Brutal.Localization.dll": "97871f3603892b7d972f7713c387e4728a63a67c64c9b2bd22c6fa33337944ee",
-    "Content/Core/Gauges.xml": "9d72da547daefe79e7e1cb049514bb9223527cfe2ae10c9254aaa0eab5ed9fde",
+    "Content/Core/Gauges.xml": "e2a1aaff691f1ca8aacf7617fb7ffbd4e075e812b233de49e1a2c8a483b20fd1",
     "Brutal.Core.dll": "91218ecd3abb0b08a329f57e2fb95cd5d7daa054e5d4fd6b471a5ee14a962f01",
     "Brutal.Numerics.dll": "da6d16743bf37cce1c8bc7fca8a9615ac2bee6e6c3270faf03af2f743a34b0ce",
     "Brutal.ImGui.Abstractions.dll": "1baf304aa3c51a8a48ab656c75d16e11c8d88d75958f8eafea0587673cf231b3",
@@ -13,8 +13,8 @@
     "Brutal.Strings.dll": "1f14d2014f70558abff67e2a856684ef63f271af4556a00a6a2e5f46d82437d2",
     "imgui.dll": "ba38506e12c480e21d04b74c3432be1cda09ab7d53c1e7284f1b3beb83520c83",
     "Brutal.Collections.dll": "33a4e916c4a63c96482ce6015620344a7ce621a63a94765e8220e93d239b4373",
-    "Content/Core/Languages/en-US.resx": "5519d8c1494bc9235f5917e7a045c517839777d19f6c6765f640cc4544deeeff",
-    "Planet.Render.Core.dll": "83d3c2c77c1741b1019de2e076bdce467eedcd2806f526fdaacbc7e3240a6821"
+    "Content/Core/Languages/en-US.resx": "682fb7d386f663b1e73db4f3704570b037c60acb162057c315d3765cf9d9208f",
+    "Planet.Render.Core.dll": "e3e5614a528a2ff7b0f92b81be7d7282e05791fd3f7d80f17b1d9bd46e614ee7"
   },
   "loader": "StarMap 0.5.4",
   "interpretation": "Exact inspected file identities. Target resolution, transformation matches, headless and GUI results are documented separately; hashes are not visual coverage."

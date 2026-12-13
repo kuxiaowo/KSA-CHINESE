@@ -72,9 +72,14 @@ public static class TrackingCaptionPatch
     }
 }
 
-[HarmonyPatch(typeof(ConsoleStyle), "BeginWindowCore")]
+[HarmonyPatch]
 public static class TrackingWindowTitlePatch
 {
+    public static IEnumerable<MethodBase> TargetMethods()
+    {
+        yield return WindowTitleTargets.Core();
+    }
+
     public static string DisplayTitle(string original, string signature)
     {
         string? suffix=signature=="KSA-GND"?" | Ground Track":signature=="KSA-TGT"?" | Target Track":null;

@@ -48,7 +48,10 @@ public static class EditorSegmentsPatch
     [HarmonyPrefix]
     public static void Localize(ReadOnlySpan<char> id, ref ReadOnlySpan<string> segments)
     {
-        if (id.SequenceEqual("KittenRosterTabs"))
+        if (id.SequenceEqual("KittenRosterTabs")
+            || id.SequenceEqual("TransferShow") || id.SequenceEqual("TransferKind")
+            || id.SequenceEqual("DestinationSort") || id.SequenceEqual("DestinationFilter")
+            || id.SequenceEqual("MapCommsScope") || id.SequenceEqual("MapCommsRangeScope"))
         { segments=segments.ToArray().Select(ExpandedUi.Text).ToArray(); return; }
         if (!Ids.Contains(id.ToString()) || Runtime.CurrentPack.Editor.Count == 0) return;
         string[] translated = segments.ToArray();
@@ -101,7 +104,7 @@ public static class EditorWindowTitlePatch
 {
     public static IEnumerable<MethodBase> TargetMethods()
     {
-        yield return AccessTools.Method(typeof(ConsoleStyle), "BeginWindowCore");
+        yield return WindowTitleTargets.Core();
         yield return AccessTools.Method(typeof(ConsoleStyle), "BeginModalCore");
     }
 

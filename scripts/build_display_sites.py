@@ -1,4 +1,4 @@
-"""Build the 5638 display-site manifest from local AST/IL and the review ledger.
+"""Build the 6067 display-site manifest from local AST/IL and the review ledger.
 
 The audit inputs contain game-derived investigation data and must stay local.
 Only method identities and reviewed display keys are written to the Mod.
@@ -94,6 +94,71 @@ for site in sites.values():
     site['Fields']={v for v in site['Fields'] if needed(v)}
     site['Literals']={v for v in site['Literals'] if needed(v)}
     manifest.append({k:sorted(v) if isinstance(v,set) else v for k,v in site.items()})
+# The original query misses display-only helpers, e.g. Append*, and selects
+# unrelated render/debug methods. Preserve the audited exceptions explicitly.
+rules=json.loads((ROOT/f'translations/sites-{game_build}.json').read_text(encoding='utf8'))
+skip={tuple(pair) for pair in rules['exclude']}
+selected={(s['Type'],s['Method']):s for s in manifest if (s['Type'],s['Method']) not in skip}
+for entry in rules['reviewed']:
+    pair=entry['Type'],entry['Method']
+    site=selected.setdefault(pair,dict(Type=pair[0],Method=pair[1],Fields=[],Literals=[]))
+    for field in ('Fields','Literals','Direct','Utf8','Utf8Controls'):
+        if field in entry:
+            site[field]=sorted(set(site.get(field,[])) | set(entry[field]))
+methods={(x['type'],x['member']) for x in il if x['assembly']=='KSA.dll'}
+if selected.keys()-methods:
+    raise ValueError('Unknown display methods: '+repr(selected.keys()-methods))
+
+# Explicitly classify the 6067 UTF-8 labels. Never convert an argument reused
+# as a widget ID. DrawCombo and DrawCheckbox use FieldCaption at Text instead.
+for x in literals:
+    loc=x['location']
+    if '/decompiled/KSA/' not in loc['file']: continue
+    value=x['value']
+    if not value or value.startswith('##') : continue
+    inv=x.get('invocation') or ''
+    for typ in by_short.get((loc['type'],loc['member']),[]):
+        pair=typ,loc['member']
+        site=selected.get(pair)
+        if site is None: continue
+        if value not in reviewed_keys and typ+'|'+value not in reviewed_keys and typ+'.'+pair[1]+'|'+value not in reviewed_keys: continue
+        def add(field):
+            if value not in site.setdefault(field,[]): site[field].append(value)
+        if typ=='KSA.ResourceTransferSection':
+            if inv in ('ConsoleWidgets.BeginRow','ConsoleWidgets.RegionHeader','ImGuiHelper.ColoredFillBar') or inv.endswith('.Append'):
+                add('Direct')
+            if inv.endswith('Button') or inv=='ConsoleWidgets.ButtonWidth':
+                if value in site['Literals']: site['Literals'].remove(value)
+        if typ=='KSA.DestinationBrowserWindow+Window' and x['kind']=='Utf8StringLiteralExpression':
+            if inv=='ImGui.TableSetupColumn': add('Utf8Controls')
+            elif inv.startswith('ImGui.Text'): add('Utf8')
+        if typ=='KSA.MapController' and pair[1]=='DrawCommsRows':
+            if inv=='DrawCheckboxRow' and x['argument'] in (0,3) or inv in ('ConsoleWidgets.BeginRow','ConsoleWidgets.Tooltip'):
+                add('Direct')
+        if x['kind']=='Utf8StringLiteralExpression':
+            if typ=='KSA.CommsRulesUi':
+                if inv in ('DrawScaleMenu','ImGuiHelper.BeginMenu'): add('Utf8Controls')
+                elif inv.startswith('ImGuiHelper.Draw'): add('Fields')
+            elif typ=='KSA.VehicleMissionPlannerWindow+Window':
+                if inv in ('ImGui.Checkbox','ImGui.TableSetupColumn','ImGui.CollapsingHeader','ImGui.Button','ImGui.Selectable'):
+                    add('Utf8Controls')
+                elif inv.startswith('ImGui.Text') or inv.endswith('.AddText') or pair[1]=='ArrivalName': add('Utf8')
+            elif typ=='KSA.Vehicle' and value in ('Comms','Destinations'): add('Utf8Controls')
+            elif typ=='KSA.Vehicle' and value in ('Path home','Here now','  None'): add('Utf8')
+            elif typ=='KSA.Antenna' and inv=='ImGuiHelper.Draw2ColumnTextWidget': add('Utf8')
+            elif typ=='KSA.Program' and value in ('Mission Planner','Show Destinations','Destination Markers'): add('Utf8Controls')
+        if typ in ('KSA.VehicleMissionPlannerWindow+Window','KSA.VehicleMissionTransfer','KSA.VehicleMissionPicker'):
+            # ConsoleWidgets derives a stable ID before ButtonCaptionPatch runs.
+            if inv in ('ConsoleWidgets.Button','ConsoleWidgets.PrimaryButton','ConsoleWidgets.ButtonWidth','ConsoleWidgets.PositiveButton'):
+                if value in site['Literals']: site['Literals'].remove(value)
+            elif x['kind']=='StringLiteralExpression' and (inv.endswith('.Append') or pair[1] in ('KindName','LegName')): add('Direct')
+        if pair==('KSA.Vehicle','DrawCommsSection') and 'Comms|'+value in reviewed_keys:
+            if value in site['Literals']: site['Literals'].remove(value)
+manifest=list(selected.values())
+for site in manifest:
+    for field in ('Fields','Literals','Direct','Utf8','Utf8Controls'):
+        if field in site: site[field]=sorted(set(site[field]))
+
 output=ROOT/'assets/KsaChinese/display-sites.json'
 content=json.dumps(sorted(manifest,key=lambda s:(s['Type'],s['Method'])),ensure_ascii=False,indent=2)+'\n'
 if args.check:
