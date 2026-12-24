@@ -8,6 +8,13 @@ using KSA;
 
 namespace KsaChinese;
 
+internal static class ConsoleStyleTargets
+{
+    internal static MethodInfo BeginWindowCore() => AccessTools.GetDeclaredMethods(typeof(ConsoleStyle))
+        .Single(m => m.Name == "BeginWindowCore" && m.GetParameters().Any(p =>
+            p.ParameterType == typeof(ConsoleCollapse).MakeByRefType()));
+}
+
 [HarmonyPatch]
 public static class EditorDrawScopePatch
 {
@@ -42,16 +49,13 @@ public static class EditorSegmentsPatch
 {
     private static readonly HashSet<string> Ids = new(StringComparer.Ordinal)
     {
-        "GizmoTool", "GizmoFrame", "SymmetryCycle", "InheritToggle", "SnapToggle", "CameraMode", "Projection", "CenterOfMassToggle", "AutoResourceGroups"
+        "GizmoTool", "GizmoFrame", "SymmetryCycle", "InheritToggle", "SnapToggle", "CameraMode", "Projection", "AutoResourceGroups"
     };
 
     [HarmonyPrefix]
     public static void Localize(ReadOnlySpan<char> id, ref ReadOnlySpan<string> segments)
     {
-        if (id.SequenceEqual("KittenRosterTabs")
-            || id.SequenceEqual("TransferShow") || id.SequenceEqual("TransferKind")
-            || id.SequenceEqual("DestinationSort") || id.SequenceEqual("DestinationFilter")
-            || id.SequenceEqual("MapCommsScope") || id.SequenceEqual("MapCommsRangeScope"))
+        if (id.SequenceEqual("KittenRosterTabs"))
         { segments=segments.ToArray().Select(ExpandedUi.Text).ToArray(); return; }
         if (!Ids.Contains(id.ToString()) || Runtime.CurrentPack.Editor.Count == 0) return;
         string[] translated = segments.ToArray();
@@ -104,7 +108,9 @@ public static class EditorWindowTitlePatch
 {
     public static IEnumerable<MethodBase> TargetMethods()
     {
-        yield return WindowTitleTargets.Core();
+        // 6121 added a second BeginWindowCore overload. The overload carrying
+        // ConsoleCollapse is the one that owns the editor title state.
+        yield return ConsoleStyleTargets.BeginWindowCore();
         yield return AccessTools.Method(typeof(ConsoleStyle), "BeginModalCore");
     }
 
@@ -241,7 +247,11 @@ public static class EditorLiteralPatch
         yield return AccessTools.Method(typeof(VehicleLaunchMenu), nameof(VehicleLaunchMenu.DrawLaunchUi));
         yield return AccessTools.Method(typeof(VehicleEditor).GetNestedType("PartWindow", BindingFlags.Public | BindingFlags.NonPublic), "OnDrawUi");
         foreach (var method in typeof(PartArchetypes).GetMethods(BindingFlags.Public | BindingFlags.NonPublic | BindingFlags.Static | BindingFlags.Instance))
-            if (!method.ContainsGenericParameters && method.Name.StartsWith("Append", StringComparison.Ordinal)) yield return method;
+            // 6121 exposes a generic feed-system branch whose IL cannot be
+            // emitted by the bundled Harmony version. It has no localizable
+            // caption sites, so leave it untouched and keep the other branches.
+            if (method.Name.StartsWith("Append", StringComparison.Ordinal)
+                && method.Name != "AppendFeedSystemBranch") yield return method;
     }
 
     [HarmonyTranspiler]

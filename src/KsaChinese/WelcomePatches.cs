@@ -19,7 +19,7 @@ public static class WelcomeCaptionPatch
     private static readonly Regex ActionTag = new(@"<Action:(?<name>\w+)\s*/>", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant);
     private static readonly Regex AllTags = new(@"<[^>]*>", RegexOptions.CultureInvariant);
     private static readonly ConditionalWeakTable<WelcomePopup, Dictionary<string, PopupToken[]>> Cache = new();
-    private const string ClosingPunctuation = "，。！？；：、）】》”’…,.!?;:)]}";
+    private const string ClosingPunctuation = "，。！？；：、）】》”’…,.!?;:)]}ぁぃぅぇぉっゃゅょァィゥェォッャュョーゝゞヽヾ";
     private const string OpeningPunctuation = "（【《“‘([{\"";
 
     public static string TitleText(string source) => source == "WELCOME" ? Runtime.UtilityText(source) : source;
@@ -66,17 +66,17 @@ public static class WelcomeCaptionPatch
         foreach (var rune in source.EnumerateRunes())
         {
             int code = rune.Value;
-            bool cjk = code is >= 0x3400 and <= 0x9fff or >= 0xf900 and <= 0xfaff or >= 0x20000 and <= 0x3134f;
+            bool cjk = code is >= 0x3040 and <= 0x30ff or >= 0x3400 and <= 0x9fff or >= 0xf900 and <= 0xfaff or >= 0x20000 and <= 0x3134f;
             string text = rune.ToString();
-            if (cjk)
+            if (ClosingPunctuation.Contains(text, StringComparison.Ordinal) && pending.Length == 0 && parts.Count > 0)
+                parts[^1] += text;
+            else if (cjk)
             {
                 if (pending.Length > 0 && pending.All(c => OpeningPunctuation.Contains(c)))
                     parts.Add(pending + text);
                 else { if (pending.Length > 0) parts.Add(pending); parts.Add(text); }
                 pending = "";
             }
-            else if (ClosingPunctuation.Contains(text, StringComparison.Ordinal) && pending.Length == 0 && parts.Count > 0)
-                parts[^1] += text;
             else pending += text;
         }
         if (pending.Length > 0) parts.Add(pending);

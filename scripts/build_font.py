@@ -1,4 +1,4 @@
-"""Build a renamed OFL CJK subset from the pinned Noto Sans SC source."""
+"""Build a renamed OFL multilingual subset from the pinned Noto Sans SC source."""
 from pathlib import Path
 import hashlib,json
 from fontTools.ttLib import TTFont
@@ -11,7 +11,7 @@ source=root/'.tools/NotoSansSC-variable.ttf'
 expected='a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da'
 if hashlib.sha256(source.read_bytes()).hexdigest()!=expected:
     raise ValueError('Noto font source changed; review before rebuilding')
-texts=['Language','English','简体中文','显示器刷新率']
+texts=['Language','English','简体中文','显示器刷新率','日本語','Русский','Deutsch','Français','Italiano','Español','Português (Brasil)']
 # A small number of adapters have context-specific Chinese captions in code.
 # Include their Han characters as well, so a new menu caption cannot silently
 # lose glyphs merely because it is outside a locale JSON section.
@@ -44,7 +44,7 @@ available=set(font.getBestCmap())
 required={ord(c) for s in texts for c in s if ord(c)>=32}
 missing=required-available
 if missing: raise ValueError(f'Missing font codepoints: {sorted(missing)}')
-for lower,upper in ((32,256),(0x370,0x400),(0x2000,0x2070),(0x2190,0x2300),(0x2500,0x2600)):
+for lower,upper in ((32,256),(0x370,0x530),(0x2000,0x2070),(0x2190,0x2300),(0x2500,0x2600)):
     required.update(set(range(lower,upper)) & available)
 options=subset.Options(); options.layout_features=['*']; options.name_IDs=['*']
 builder=subset.Subsetter(options=options); builder.populate(unicodes=required); builder.subset(font)

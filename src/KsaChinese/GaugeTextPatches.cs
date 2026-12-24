@@ -2,6 +2,8 @@ using System.Reflection;
 using System.Reflection.Emit;
 using HarmonyLib;
 using KSA;
+using Brutal.ImGuiApi;
+using Brutal.Numerics;
 
 namespace KsaChinese;
 
@@ -33,7 +35,7 @@ public static class GaugeWidgetTextPatch
 [HarmonyPatch(typeof(ConsoleStyle), "RefreshFontCache")]
 public static class GaugeFontPatch
 {
-    public static string Name() => Runtime.SelectedLocale=="zh-CN" ? Runtime.FontName : "MilSpec33558";
+    public static string Name() => Runtime.SelectedLocale=="en-US" ? "MilSpec33558" : Runtime.FontName;
     [HarmonyTranspiler]
     public static IEnumerable<CodeInstruction> Translate(IEnumerable<CodeInstruction> instructions)
     {

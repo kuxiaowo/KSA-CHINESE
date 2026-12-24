@@ -2,6 +2,7 @@ using System.Reflection;
 using System.Reflection.Emit;
 using System.Runtime.CompilerServices;
 using System.Text.Json;
+using System.Xml.Linq;
 using Brutal.ImGuiApi;
 using HarmonyLib;
 using KSA;
@@ -15,13 +16,24 @@ internal static partial class Program
             .Where(f=>f.FieldType.IsGenericType&&f.FieldType.GetGenericTypeDefinition()==typeof(StringEnumCollection<>))
             .Select(f=>{var v=f.GetValue(null)!;int length=(int)AccessTools.PropertyGetter(f.FieldType,"Length").Invoke(v,null)!;
                 return new {field=f.Name,type=f.FieldType.GetGenericArguments()[0].FullName,names=Enumerable.Range(0,length).Select(i=>(string)f.FieldType.GetMethod("GetNameFromIndex")!.Invoke(v,new object[]{i})!).ToArray()};}).ToArray();
-        File.WriteAllText(Path.Combine(Fixture,"dynamic-ui-inventory.json"),JsonSerializer.Serialize(new{
+        File.WriteAllText(Path.Combine(Root,"work","full-localization-20261021","dynamic-ui-inventory.json"),JsonSerializer.Serialize(new{
             enums=enumData,
             combos=typeof(ImGui).GetMethods().Where(m=>m.Name=="Combo").Select(m=>new{signature=m.ToString(),parameters=m.GetParameters().Select(p=>new{name=p.Name,type=p.ParameterType.ToString()})}),
             particleEnums=typeof(KSA.Program).Assembly.GetTypes().Where(t=>t.IsEnum&&(t.FullName!.Contains("ParticleEmitterReference")||t.Name=="EmitterSpawnMode")).Select(t=>new{type=t.FullName,names=Enum.GetNames(t)})
         },new JsonSerializerOptions{WriteIndented=true}));
         Runtime.ApplyLanguage("zh-CN");
-        Check(Runtime.CurrentPack.Parts.ContainsKey("CoreLifeSupportA_Prefab_SupplyLockerA"),"5801 物资柜使用新部件 ID 查找显示名称");
+        Check(Runtime.CurrentPack.Parts.Count==650,"全部 180 个主部件与 470 个子部件拥有显示映射");
+        var docs=Directory.GetFiles(Path.Combine(Game,"Content","Core"),"*.xml").Select(XDocument.Load).ToArray();
+        var children=docs.SelectMany(x=>x.Root!.Elements("SubPart")).Where(x=>x.Attribute("Id")!=null).ToArray();
+        Check(children.Length==683,"6121 实际 XML 子部件定义数");
+        foreach(var node in children)
+        {
+            string id=(string)node.Attribute("Id")!;
+            string original=(string?)node.Attribute("DisplayName")??id;
+            var value=new PartTemplate{Id=id,DisplayName=original};
+            string zh=Runtime.PartName(value);
+            Check((zh==original||zh.Any(c=>c is >= '\u4e00' and <= '\u9fff'))&&value.Id==id&&value.DisplayName==original,"子部件显示翻译或英文回退且原始字段保留: "+id);
+        }
         foreach(var id in new[]{"H2","O2","H2O","Aluminum.2014","CarbonFiber"})
         {
             var substance=(Substance)RuntimeHelpers.GetUninitializedObject(typeof(Substance));

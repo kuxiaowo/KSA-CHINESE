@@ -17,13 +17,16 @@ public static class RosterCaptionPatch
     };
 
     private static readonly HashSet<string> PlainCaptions = new(StringComparer.Ordinal) { "Unassigned" };
-    private static readonly HashSet<string> FooterFragments = new(StringComparer.Ordinal) { " LOST", " KITTEN", " KITTENS", " RETIRED" };
+    private static readonly HashSet<string> FooterFragments = new(StringComparer.Ordinal) { " LOST", " KITTEN", " KITTENS" };
 
     public static IEnumerable<MethodBase> TargetMethods()
     {
         var window = typeof(KittenRosterWindow).GetNestedType("Window", BindingFlags.NonPublic)!;
-        foreach (string name in new[] { "DrawRoster", "DrawPastCrew", "Draw", "DrawConsoleFooter" })
-            yield return AccessTools.Method(window, name);
+        foreach (string name in new[] { "DrawRoster", "DrawMemorial", "Draw", "DrawConsoleFooter" })
+        {
+            var method = AccessTools.Method(window, name);
+            if (method != null) yield return method;
+        }
     }
 
     public static ImString DisplayCaption(ImString caption)
@@ -69,10 +72,7 @@ public static class RosterTabsPatch
 [HarmonyPatch]
 public static class RosterTitlePatch
 {
-    public static IEnumerable<MethodBase> TargetMethods()
-    {
-        yield return WindowTitleTargets.Core();
-    }
+    public static MethodBase TargetMethod() => ConsoleStyleTargets.BeginWindowCore();
 
     [HarmonyPrefix]
     public static void Localize(ReadOnlySpan<char> signature, ref ReadOnlySpan<char> title)

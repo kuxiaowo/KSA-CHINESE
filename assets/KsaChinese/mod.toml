@@ -1,6 +1,6 @@
-name = "KSA Chinese 6067"
-version = "0.1.11"
-description = "Partial Chinese UI with English fallback for inspected KSA build 6067"
+name = "KSA Languages 6121"
+version = "0.2.1"
+description = "Nine-language UI preview with English fallback for inspected KSA build 6121; native-speaker review pending"
 assets = []
 
 [StarMap]

@@ -13,9 +13,6 @@ public static class HudWindowTitlePatch
     public static bool IsKnownWindow(ImGuiWindow window)
         => window.GetType().DeclaringType == typeof(GaugeContextAssignmentWindow)
             || window.GetType().DeclaringType == typeof(LayoutSaves)
-            || window.GetType().DeclaringType == typeof(SpaceWeatherWindow)
-            || window.GetType().DeclaringType == typeof(LifeSupportWindow)
-            || window.GetType().DeclaringType == typeof(EvaCarryWindow)
             || window.GetType().DeclaringType == typeof(KittenRosterWindow)
             || window.GetType().DeclaringType == typeof(GameSaves)
             || window.GetType().DeclaringType == typeof(VehicleSaves)
@@ -32,13 +29,12 @@ public static class HudWindowTitlePatch
                 or "KSA.DistantGlintEditor+DebugWindow" or "KSA.ExplosionEditor+DebugWindow"
                 or "KSA.ParticleEmitterDebugEditor+DebugWindow" or "KSA.VersionHistory+VersionHistoryWindow"))
         {
-            if(Runtime.SelectedLocale=="zh-CN"&&type.Name=="ProfilerWindow"&&original.StartsWith("Profiler    frame ",StringComparison.Ordinal))
-                return original.Replace("Profiler    frame ","性能分析    帧 ",StringComparison.Ordinal);
-            if(Runtime.SelectedLocale=="zh-CN"&&type.Name=="WorkerProfilerWindow"&&original.StartsWith("CPU Profiler - ",StringComparison.Ordinal))
-                return "CPU 性能分析 - "+original[15..];
+            if(type.Name=="ProfilerWindow"&&original.StartsWith("Profiler    frame ",StringComparison.Ordinal))
+                return Runtime.DynamicText("Profiler.FramePrefix","Profiler    frame ")+original[18..];
+            if(type.Name=="WorkerProfilerWindow"&&original.StartsWith("CPU Profiler - ",StringComparison.Ordinal))
+                return Runtime.DynamicText("Profiler.CpuPrefix","CPU Profiler - ")+original[15..];
             return ExpandedUi.Menu(original);
         }
-        if (type.DeclaringType == typeof(VehicleMissionPlannerWindow) || type.DeclaringType == typeof(DestinationBrowserWindow)) return ExpandedUi.Menu(original);
         if (!IsKnownWindow(window)) return original;
         string utility=Runtime.UtilityMenuText(original);
         return utility!=original ? utility : Runtime.HudMenuText(original);
@@ -77,10 +73,7 @@ public static class HudWindowTitlePatch
 [HarmonyPatch]
 public static class HudConsoleTitlePatch
 {
-    public static IEnumerable<MethodBase> TargetMethods()
-    {
-        yield return WindowTitleTargets.Core();
-    }
+    public static MethodBase TargetMethod() => ConsoleStyleTargets.BeginWindowCore();
 
     [HarmonyPrefix]
     public static void Localize(ReadOnlySpan<char> signature, ref ReadOnlySpan<char> title)
@@ -90,7 +83,7 @@ public static class HudConsoleTitlePatch
         else if(signature.SequenceEqual("KSA-SAV") || signature.SequenceEqual("KSA-VEH")
             || signature.SequenceEqual("KSA-MAN") || signature.SequenceEqual("KSA-RES"))
             title=Runtime.UtilityText(title.ToString()).AsSpan();
-        else if(signature.SequenceEqual("KSA-SWX") || signature.SequenceEqual("KSA-VER") || signature.SequenceEqual("KSA-MAP"))
+        else if(signature.SequenceEqual("KSA-VER") || signature.SequenceEqual("KSA-MAP"))
             title=ExpandedUi.Text(title.ToString()).AsSpan();
     }
 }

@@ -1,8 +1,6 @@
 # StarMap / Borea 安装与迁移
 
-公开发行版 0.1.10 对应 5949。以下说明适用于从本源码构建的 0.1.11（6067）。
-
-标准模组包为 **KsaChinese-0.1.11.zip**，只适配 Windows x64 的 KSA **2026.12.7.6067**，需要 .NET 10 x64 Runtime 和 **StarMap 0.5.4**。包不附带加载器、启动器或游戏文件。代码和译文为 MIT；Noto Sans SC 字体子集为 OFL-1.1，来源见包内 THIRD_PARTY.md 和许可文件。
+当前正式包为 **KsaChinese-0.2.1.zip**，适配 Windows x64 KSA **2026.12.16.6121**，需要 .NET 10 x64 Runtime 和 **StarMap 0.4.8**。包不附带加载器、启动器或游戏文件。代码和译文为 MIT；Noto Sans SC 字体子集为 OFL-1.1，来源见包内 THIRD_PARTY.md 和许可文件。
 
 ## Borea
 
@@ -12,7 +10,7 @@
 
 ## 直接使用 StarMap
 
-从 [StarMap 官方发布](https://github.com/StarMapLoader/StarMap/releases/tag/0.5.4) 安装加载器，配置其 GameLocation 指向游戏。把 ZIP 中的 `KsaChinese` 文件夹放入所选玩家档案的 `mods` 文件夹；默认档案为 `Documents/My Games/Kitten Space Agency`，Borea 实例则使用自己的目录。
+从 [StarMap 官方发布](https://github.com/StarMapLoader/StarMap/releases/tag/0.4.8) 安装加载器，配置其 GameLocation 指向游戏。把 ZIP 中的 `KsaChinese` 文件夹放入所选玩家档案的 `mods` 文件夹；默认档案为 `Documents/My Games/Kitten Space Agency`，Borea 实例则使用自己的目录。
 
 在游戏的模组管理界面启用 `KsaChinese`，或在该档案的 `manifest.toml` 中加入以下条目，保留已有 Core 和其他模组条目：
 
@@ -33,7 +31,7 @@ enabled = true
 
 ## 设置、更新和卸载
 
-“语言 / Language”菜单即时切换 English / 简体中文。0.1.6 起，菜单选择保存到**当前档案**的 `KsaChinese/settings.json`，不同实例互不影响，模组更新不会覆盖它。没有个人设置时使用包内 language.json 的默认值。日志位于当前档案 `logs/KsaChinese.log`；模组自带词典和字体从实际 DLL 目录读取，支持 Borea 的共享模组文件目录。
+0.2.0 的语言菜单即时切换 English、简体中文、日本語、Русский、Deutsch、Français、Italiano、Español 和 Português (Brasil)。0.1.6 起，菜单选择保存到**当前档案**的 `KsaChinese/settings.json`，不同实例互不影响，模组更新不会覆盖它。没有个人设置时使用包内 language.json 的默认值。日志位于当前档案 `logs/KsaChinese.log`；模组自带词典和字体从实际 DLL 目录读取，支持 Borea 的共享模组文件目录。
 
 由 Borea 安装的模组使用 Borea 更新、禁用或卸载；手动安装则在游戏关闭后移走 `mods/KsaChinese` 并移除/禁用对应清单条目。卸载保留当前档案的个人设置和存档；若要重置语言，可单独移走 `KsaChinese/settings.json`。
 

@@ -75,10 +75,7 @@ public static class TrackingCaptionPatch
 [HarmonyPatch]
 public static class TrackingWindowTitlePatch
 {
-    public static IEnumerable<MethodBase> TargetMethods()
-    {
-        yield return WindowTitleTargets.Core();
-    }
+    public static MethodBase TargetMethod() => ConsoleStyleTargets.BeginWindowCore();
 
     public static string DisplayTitle(string original, string signature)
     {

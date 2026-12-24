@@ -149,20 +149,37 @@ public static class CrewPortraitBoneCaptionPatch
 /// Changes only the action words in the EVA ladder prompt. The bracketed
 /// Input.GetAssignmentString value continues to come from the game's binding.
 /// </summary>
-[HarmonyPatch(typeof(KittenEva), "DrawKeyPrompt")]
+[HarmonyPatch]
 public static class KittenEvaActionCaptionPatch
 {
-    [HarmonyPrefix]
-    public static void Localize(ref ReadOnlySpan<char> label)
+    private static readonly HashSet<string> ActionSuffixes = new(StringComparer.Ordinal)
     {
-        string original = label.ToString();
-        if (original == "Supplies")
+        // 6121 moved the ladder action captions out of the bracketed prompt
+        // fragments. The input binding is still supplied separately.
+        "Let go", "Grab", "Board"
+    };
+
+    public static MethodBase TargetMethod()
+        => AccessTools.Method(typeof(KittenEva), "DrawLadderPrompt", new[] { typeof(IViewport) })
+            ?? throw new MissingMethodException(typeof(KittenEva).FullName, "DrawLadderPrompt(IViewport)");
+
+    [HarmonyTranspiler]
+    public static IEnumerable<CodeInstruction> Translate(IEnumerable<CodeInstruction> instructions)
+    {
+        var lookup = AccessTools.Method(typeof(Runtime), nameof(Runtime.UtilityText), new[] { typeof(string) })!;
+        int sites = 0;
+        foreach (var instruction in instructions)
         {
-            label = Runtime.UtilityText(original);
-            return;
+            yield return instruction;
+            if (instruction.opcode == OpCodes.Ldstr && instruction.operand is string suffix
+                && ActionSuffixes.Contains(suffix))
+            {
+                yield return new CodeInstruction(OpCodes.Call, lookup);
+                sites++;
+            }
         }
-        string caption = Runtime.UtilityText("] " + original);
-        if (caption.StartsWith(']')) label = caption.AsSpan(1).TrimStart();
+        if (sites != ActionSuffixes.Count)
+            throw new InvalidOperationException($"EVA action prompt sites changed: expected {ActionSuffixes.Count}, found {sites}.");
     }
 }
 

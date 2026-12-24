@@ -16,6 +16,7 @@ namespace KsaChinese;
 
 public sealed class LanguagePack
 {
+    public Dictionary<string, string> Dynamic { get; set; } = new();
     public Dictionary<string, string> Display { get; set; } = new();
     public Dictionary<string, string> Content { get; set; } = new();
     public Dictionary<string, string> History { get; set; } = new();
@@ -42,7 +43,7 @@ public sealed class LanguagePlugin
 {
     private Harmony? _patches;
     public static bool SupportsGameVersion(string? version)
-        => version is "2026.12.7.6067";
+        => version is "2026.12.16.6121";
 
     [StarMapBeforeMain]
     public void BeforeMain()
@@ -50,20 +51,20 @@ public sealed class LanguagePlugin
         var gameVersion = typeof(KSA.Program).Assembly.GetName().Version?.ToString();
         if (!SupportsGameVersion(gameVersion))
         {
-            Runtime.Log($"Chinese mod disabled: supported build is 2026.12.7.6067; found {gameVersion}.");
+            Runtime.Log($"Chinese mod disabled: supported build is 2026.12.16.6121; found {gameVersion}.");
             return;
         }
         try
         {
             Compatibility.Validate(Path.GetDirectoryName(typeof(KSA.Program).Assembly.Location)!, Path.Combine(Runtime.ModRoot,"compatibility.json"));
             Runtime.Initialize();
-            _patches = new Harmony("local.ksa.chinese.6067");
+            _patches = new Harmony("local.ksa.chinese.6121");
             _patches.PatchAll(typeof(LanguagePlugin).Assembly);
             Runtime.Log($"Initialized UI language mod for game {gameVersion}.");
         }
         catch (Exception error)
         {
-            _patches?.UnpatchAll("local.ksa.chinese.6067");
+            _patches?.UnpatchAll("local.ksa.chinese.6121");
             _patches = null;
             Runtime.RestoreProvider();
             Runtime.Log("Prototype disabled after initialization error: " + error);
@@ -83,7 +84,7 @@ public sealed class LanguagePlugin
     {
         if (_patches is null) return;
         Runtime.RestoreProvider();
-        _patches.UnpatchAll("local.ksa.chinese.6067");
+        _patches.UnpatchAll("local.ksa.chinese.6121");
     }
 }
 
@@ -144,7 +145,10 @@ public static class Runtime
             LString? original=field?.GetValue(null) as LString;
             if(original is null) NativeStrings.TryGet(LStringId.From(entry.Key),out original);
             if (original is null)
-                throw new InvalidDataException($"Unknown native resource ID: {entry.Key}");
+            {
+                Log($"Skipped unavailable native resource ID on this build: {entry.Key}");
+                continue;
+            }
             if (!Tokens(original.Template).SequenceEqual(Tokens(entry.Value)))
                 throw new InvalidDataException($"Placeholder mismatch: {entry.Key}");
             next.Add(original.Id, entry.Value);
@@ -197,6 +201,7 @@ public static class Runtime
     }
     public static string DisplayRateText(string original) => ScopedText("Settings.VsyncFpsPreview",original);
     public static string ScopedText(string key,string original) => CurrentPack.Scoped.GetValueOrDefault(key,original);
+    public static string DynamicText(string key,string original) => CurrentPack.Dynamic.GetValueOrDefault(key,original);
 
     public static bool IsLiteralCandidate(string text) => Packs.Values.Any(pack => pack.Literals.ContainsKey(text));
 
@@ -293,13 +298,8 @@ public static class Runtime
             return EditorText("Orbit around {0}").Replace("{0}", EditorText(original[orbitPrefix.Length..]), StringComparison.Ordinal);
         int on = original.LastIndexOf(" On ", StringComparison.Ordinal);
         if (original.StartsWith("At ", StringComparison.Ordinal) && on > 3)
-        {
-            string site = original[3..on];
-            string body = original[(on + 4)..];
-            string label = ExpandedUi.Content("LaunchSite", body + "/" + site, "Name", site);
-            return EditorText("At {0} On {1}").Replace("{0}", label, StringComparison.Ordinal)
-                .Replace("{1}", EditorText(body), StringComparison.Ordinal);
-        }
+            return EditorText("At {0} On {1}").Replace("{0}", original[3..on], StringComparison.Ordinal)
+                .Replace("{1}", EditorText(original[(on + 4)..]), StringComparison.Ordinal);
         return original == "None" ? EditorText(original) : original;
     }
 
@@ -432,7 +432,7 @@ public static class MenuTextPatch
         "Show All Orbits", "Hide All Orbits", "Show Celestial Names", "Show Location Names", "Show Map Grid",
         "Frame Statistics", "Context Assignments", "Resource Groups", "Resources", "Draw Part Axes", "Show Delta-V Debug",
         "Vehicle", "Follow", "Control", "Set Target", "Clear Target", "Move Camera To", "Celestial Info",
-        "HUD", "Auto Warp", "Vessels", "Bodies", "Manifest", "Kitten Roster", "Space Weather", "Show Space Weather", "Show Magnetosphere", "Next", "Previous",
+        "HUD", "Auto Warp", "Vessels", "Bodies", "Manifest", "Kitten Roster", "Next", "Previous",
         "Transfer Planner", "Flight Plan", "Ground Track", "Target Track", "Staging", "Threads", "Profiler",
         "Orbit Camera", "Free Camera", "Map Camera", "Add Camera", "Follow Terrain", "Show Orbit Markers",
         "Flight Plans", "Celestial Names", "Debug", "Show All", "Show None", "Comets", "Planets", "Moons",
@@ -559,14 +559,8 @@ public static class ButtonCaptionPatch
     public static void LocalizeCaption(ref ReadOnlySpan<char> label)
     {
         string original = label.ToString();
-        string translated = ExpandedUi.Context is { } method
-            && Runtime.CurrentPack.Display.TryGetValue(ExpandedUi.Identity(method) + "|" + original, out var scoped)
-            ? scoped : Runtime.Literal(original);
+        string translated = Runtime.Literal(original);
         if (translated == original) translated = ExpandedUi.Text(original);
-        // DrawButtonCore already has a separate ID, including the hidden suffix.
-        int suffix = original.IndexOf("##", StringComparison.Ordinal);
-        if (suffix > 0 && ExpandedUi.Context?.DeclaringType?.DeclaringType == typeof(VehicleMissionPlannerWindow))
-            translated = ExpandedUi.Text(original[..suffix]);
         if (translated != original) label = translated.AsSpan();
     }
 }
@@ -664,7 +658,7 @@ public static class LanguageMenuPatch
     [HarmonyPostfix]
     public static void Draw()
     {
-        if (!ImGui.BeginMenu(Runtime.SelectedLocale == "zh-CN" ? "语言###Language" : "Language###Language")) return;
+        if (!ImGui.BeginMenu(Runtime.DynamicText("LanguageMenu", "Language") + "###Language")) return;
         foreach (var pack in Runtime.Packs.Values)
         {
             if (ImGui.MenuItem(pack.DisplayName, default(ImString), Runtime.SelectedLocale == pack.Locale))

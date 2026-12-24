@@ -1,8 +1,10 @@
 """Build a game-directory Mod package using explicit, non-game allowlists."""
 from pathlib import Path
 import hashlib, json, shutil, zipfile, uuid, re
+from package_guard import verify_package_inputs
 
 root = Path(__file__).resolve().parents[1]
+verify_package_inputs(root)
 version=re.search(r'^version = "([0-9.]+)"',(root/'assets/KsaChinese/mod.toml').read_text(encoding='utf-8'),re.M).group(1)
 stage = root/'work'/('portable-package-'+version+'-'+uuid.uuid4().hex[:8])
 stage.mkdir(parents=True)

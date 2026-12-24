@@ -1,8 +1,8 @@
 {
-  "archive": "KsaChinese-0.1.11-6067-Portable.zip",
-  "sha256": "c32bb8793b86cddf746073010379cc907520ac8747ca893da50de488849d038c",
-  "files": 38,
-  "bytes": 1873193,
+  "archive": "KsaChinese-0.2.1-6121-Portable.zip",
+  "sha256": "c50fa525f15858505668051641a03da30507c3117eaa425ee1c51368c7792ef8",
+  "files": 45,
+  "bytes": 2708043,
   "game_binaries_included": false,
   "player_data_included": false
 }
