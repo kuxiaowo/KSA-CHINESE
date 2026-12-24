@@ -40,6 +40,9 @@ for r in reviewed.values():
     pack[r['section']][r['key']]=zh
 if errors: raise ValueError(errors)
 out=root/'assets/KsaChinese/Locales/zh-CN.json'
+dynamic_source=root/'translations/multilingual/dynamic.json'
+if dynamic_source.exists():
+    pack['dynamic']={key:values['zh-CN'] for key,values in json.loads(dynamic_source.read_text(encoding='utf-8'))['entries'].items()}
 out.write_text(json.dumps(pack,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
 ledger=sorted(reviewed.values(),key=lambda r:(r['section'],r['key']))
 game_build=json.loads((root/'assets/KsaChinese/compatibility.json').read_text(encoding='utf-8'))['version'].rsplit('.',1)[-1]
@@ -52,7 +55,8 @@ ET.indent(resx,space='  ')
 lang=root/'assets/KsaChinese/Languages'; lang.mkdir(exist_ok=True)
 ET.ElementTree(resx).write(lang/'zh-CN.resx',encoding='utf-8',xml_declaration=True)
 report={'schema':1,'ledger_rows':len(ledger),'review_status_counts':dict(collections.Counter(r['review_status'] for r in ledger)),
-        'active_translation_sections':{s:len(v) for s,v in pack.items() if isinstance(v,dict)},
+        'active_translation_sections':{s:len(v) for s,v in pack.items() if isinstance(v,dict) and s!='dynamic'},
+        'dynamic_template_count':len(pack.get('dynamic',{})),
         'excluded_entries':[{'id':r['id'],'status':r['review_status'],'notes':r.get('notes','')} for r in ledger if r['review_status']!='reviewed'],
         'placeholder_printf_markup_errors':[], 'meaning':'review counts and runtime dictionary size, not full-game coverage or visual verification'}
 (root/'reports/translation-validation.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')

@@ -218,7 +218,16 @@
     "SettingsGraphicsVolumetricsPlumeTrailShadows": "尾焰轨迹阴影",
     "SettingsGraphicsVolumetricsExplosionQuality": "爆炸效果质量",
     "SettingsGraphicsVolumetricsMaxExplosionInstances": "爆炸实例数量上限",
-    "SettingsInterfaceOrbitBurnPathColor": "机动轨迹颜色"
+    "SettingsInterfaceOrbitBurnPathColor": "机动轨迹颜色",
+    "AlertVehicleMissionReplanNoSignal": "任务规划器丢弃了第 {Step} 步之后重新瞄准的机动：无信号。重新建立联络后，在任务规划器中重新规划。",
+    "AlertVehicleMissionCorrectionNoSignal": "任务规划器丢弃了第 {Step} 步的修正：无信号。重新建立联络后，在任务规划器中重新规划。",
+    "VehicleMissionTooltipUploadArrives": "此机动的最后一次变更正在传送到载具。在变更抵达前，载具会按原样执行机动；如果这是新机动，则不会执行。",
+    "VehicleMissionTooltipDeleteArrives": "此机动的删除命令正在传送到载具。如果机动在删除命令抵达前就该点火，仍会执行。",
+    "VehicleMissionTooltipUploadArrivesLate": "此机动的最后一次变更将在机动应点火之后才抵达，因此载具会按原样执行机动；如果这是新机动，则不会执行。请将机动推后。",
+    "VehicleMissionTooltipHandFlownBlackout": "此机动点火时载具将无信号，而机动设置为手动飞行。请切换为自动，使其能在无信号时执行。",
+    "VehicleMissionTooltipComms": "根据载具最强天线与地面站的通信范围，比较任务中各天体的最近和最远距离。行星和卫星仍可能遮挡信号。",
+    "SettingsSimulationWarpStopSignalLostBeforeBurn": "手动机动点火前信号丢失",
+    "SettingsSimulationWarpStopBurnWontUpload": "机动变更将在点火后抵达"
   },
   "literals": {
     "SETTINGS": "设置",
@@ -4819,5 +4828,18 @@
     "Upgraded guidance to fly the vehicle's net thrust vector rather than the body forward direction in powered flight. This should greatly improve burn accuracy when engines are out of balance.": "升级制导，在有动力飞行时按照飞船的合推力矢量，而非机体前向进行控制。这应能显著改善发动机推力不平衡时的点火精度。",
     "Various Vulkan compatability checks and Validation fixes": "进行多项 Vulkan 兼容性检查和验证层问题修复。",
     "Viewports now have a flag to determine if they should try to render the inside of vehicles or not.": "视口现在具有一个标志，用于决定是否尝试渲染飞船内部。"
+  },
+  "dynamic": {
+    "LanguageMenu": "语言",
+    "Mixture.RatioPrefix": "送入燃烧室的氧化剂与燃料质量比。\n此组合的典型值：",
+    "Phase.Liquid": "液态{0}",
+    "Phase.Vapor": "{0}蒸气",
+    "Phase.Ice": "固态{0}",
+    "Phase.Gas": "气态{0}",
+    "Phase.Solid": "固态{0}",
+    "Orbit.EccentricAnomaly": "偏近点角",
+    "Orbit.TrueAnomaly": "真近点角",
+    "Profiler.FramePrefix": "性能分析    帧 ",
+    "Profiler.CpuPrefix": "CPU 性能分析 - "
   }
 }

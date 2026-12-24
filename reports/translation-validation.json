@@ -24,6 +24,7 @@
     "content": 257,
     "history": 228
   },
+  "dynamic_template_count": 11,
   "excluded_entries": [
     {
       "id": "editor:ALL",

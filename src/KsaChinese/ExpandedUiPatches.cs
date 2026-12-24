@@ -36,7 +36,15 @@ public static class ExpandedUi
             var type=typeof(KSA.Program).Assembly.GetType(entry.Type,true)!;
             var declared=type.GetMethods(BindingFlags.Public|BindingFlags.NonPublic|BindingFlags.Static|BindingFlags.Instance|BindingFlags.DeclaredOnly)
                 .Where(m=>m.Name==entry.Method && m.GetMethodBody()!=null).ToArray();
-            if(declared.Length==0) throw new MissingMethodException(entry.Type,entry.Method);
+            // 6121 removed a small number of inventoried 6067 display sites
+            // (for example KittenRosterWindow.Window.DrawMemorial). Keep the
+            // manifest for history, but do not fail plugin startup when an
+            // obsolete call site is absent from the current assembly.
+            if(declared.Length==0)
+            {
+                Console.WriteLine($"[KsaChinese] Skipped obsolete display site: {entry.Type}.{entry.Method}");
+                continue;
+            }
             foreach(var method in declared.Where(m=>!m.ContainsGenericParameters)) selected.Add(method);
         }
         // Resolve the closed generic display helpers actually called by this
@@ -119,8 +127,8 @@ public static class ExpandedUi
     public static string Tooltip(string original)
     {
         const string ratio="The oxidizer-to-fuel mass ratio fed to the combustion chamber.\nTypical value for this mixture: ";
-        if(Runtime.SelectedLocale=="zh-CN"&&original.StartsWith(ratio,StringComparison.Ordinal))
-            return "送入燃烧室的氧化剂与燃料质量比。\n此组合的典型值："+original[ratio.Length..];
+        if(original.StartsWith(ratio,StringComparison.Ordinal))
+            return Runtime.DynamicText("Mixture.RatioPrefix",ratio)+original[ratio.Length..];
         return Text(original);
     }
     public static ImString MenuCaption(ImString source)=>Caption(source,true);
@@ -161,11 +169,11 @@ public static class ExpandedUi
         string translated=SubstanceShort(value.Substance);
         if(translated==value.Substance.ShortName)return value.Name;
         if(value.Name==value.Substance.ShortName)return translated;
-        if(value.Name.StartsWith("Liquid ",StringComparison.Ordinal))return "液态"+translated;
-        if(value.Name==value.Substance.ShortName+" Vapor")return translated+"蒸气";
-        if(value.Name==value.Substance.ShortName+" Ice")return "固态"+translated;
-        if(value.Name.StartsWith("Gas ",StringComparison.Ordinal))return "气态"+translated;
-        if(value.Name.StartsWith("Solid ",StringComparison.Ordinal))return "固态"+translated;
+        if(value.Name.StartsWith("Liquid ",StringComparison.Ordinal))return Runtime.DynamicText("Phase.Liquid","Liquid {0}").Replace("{0}",translated,StringComparison.Ordinal);
+        if(value.Name==value.Substance.ShortName+" Vapor")return Runtime.DynamicText("Phase.Vapor","{0} Vapor").Replace("{0}",translated,StringComparison.Ordinal);
+        if(value.Name==value.Substance.ShortName+" Ice")return Runtime.DynamicText("Phase.Ice","{0} Ice").Replace("{0}",translated,StringComparison.Ordinal);
+        if(value.Name.StartsWith("Gas ",StringComparison.Ordinal))return Runtime.DynamicText("Phase.Gas","Gas {0}").Replace("{0}",translated,StringComparison.Ordinal);
+        if(value.Name.StartsWith("Solid ",StringComparison.Ordinal))return Runtime.DynamicText("Phase.Solid","Solid {0}").Replace("{0}",translated,StringComparison.Ordinal);
         return value.Name.Replace(value.Substance.ShortName,translated,StringComparison.Ordinal);
     }
     public static string ReactionName(Reaction value)=>Content("Reaction",value.Id,"Name",value.Name);
@@ -175,7 +183,7 @@ public static class ExpandedUi
     public static string GrainDescription(GrainGeometry value)=>Content("GrainGeometry",value.Id,"Description",value.Description);
     public static string MixName(ReactantMix value)
     {
-        if(Runtime.SelectedLocale!="zh-CN")return value.Name;
+        if(Runtime.SelectedLocale=="en-US")return value.Name;
         foreach(var reaction in SubstanceLibrary.AllReactions())
             if(reaction.Name==value.Name)return ReactionName(reaction);
         return value.Reactants.Length==0?Text("None"):string.Join(" + ",value.Reactants.ToArray().Select(r=>PhaseName(r.SubstancePhase)));
@@ -188,7 +196,8 @@ public static class ExpandedUi
         ImGui.Text(Runtime.ImText(HistoryText(original)));
     }
     public static ImString OrbitAnomaly(ImString original,int branch)
-        => Runtime.SelectedLocale=="zh-CN" ? Runtime.ImText(branch==0?"偏近点角":"真近点角") : original;
+        => Runtime.SelectedLocale=="en-US" ? original : Runtime.ImText(Runtime.DynamicText(
+            branch==0?"Orbit.EccentricAnomaly":"Orbit.TrueAnomaly",branch==0?"Eccentric anomaly":"True anomaly"));
 }
 
 [HarmonyPatch]

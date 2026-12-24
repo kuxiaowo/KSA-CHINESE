@@ -38,6 +38,14 @@ public sealed partial class Driver
         patch.Patch(AccessTools.Constructor(typeof(UpdateAvailablePopup)),postfix:new HarmonyMethod(typeof(Driver),nameof(SkipUpdate)));
         if(UpdateReview) patch.Patch(AccessTools.Method(typeof(GameSettings),"DrawCheckboxRow"),postfix:new HarmonyMethod(typeof(Driver),nameof(AuroraScroll)));
         if(GaugeContext) patch.Patch(AccessTools.Method(typeof(GaugeCanvas),nameof(GaugeCanvas.OnDrawUi)),transpiler:new HarmonyMethod(typeof(Driver),nameof(ContextRenderer)));
+        if(Environment.GetEnvironmentVariable("KSA_SMOKE_MULTILINGUAL")=="1")
+        {
+            patch.Patch(AccessTools.Method(typeof(ConsoleStyle),nameof(ConsoleStyle.BeginBody),
+                new[]{typeof(ReadOnlySpan<char>),typeof(float2),typeof(float2),typeof(ImGuiWindowFlags)}),
+                postfix:new HarmonyMethod(typeof(Driver),nameof(LocaleBodyMetrics)));
+            patch.Patch(AccessTools.Method(typeof(GaugeCanvas),"DrawWidgetText"),
+                prefix:new HarmonyMethod(typeof(Driver),nameof(CaptionDrawObserved)));
+        }
         Log("isolation="+path);
     }
     public static void SkipConfig(ConfigOnStartPopup __instance)
@@ -145,6 +153,11 @@ public sealed partial class Driver
         double t=Timer.Elapsed.TotalSeconds;
         try
         {
+            if (Environment.GetEnvironmentVariable("KSA_SMOKE_MULTILINGUAL") == "1")
+            {
+                MultilingualFrame(t);
+                return;
+            }
             var ecosystem = Environment.GetEnvironmentVariable("KSA_SMOKE_ECOSYSTEM");
             if (!string.IsNullOrEmpty(ecosystem))
             {

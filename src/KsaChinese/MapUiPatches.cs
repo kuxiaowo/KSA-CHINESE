@@ -5,7 +5,7 @@ using KSA;
 
 namespace KsaChinese;
 
-// 5638 uses the row's original label again as its button ID. Translate at
+// 6121 uses the row's original label again as its button ID. Translate at
 // display calls inside these methods, keeping that original argument intact.
 [HarmonyPatch]
 public static class MapUiPatch

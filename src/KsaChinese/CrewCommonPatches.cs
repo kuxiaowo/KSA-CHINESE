@@ -154,7 +154,9 @@ public static class KittenEvaActionCaptionPatch
 {
     private static readonly HashSet<string> ActionSuffixes = new(StringComparer.Ordinal)
     {
-        "] Let go", "] Grab", "] Board"
+        // 6121 moved the ladder action captions out of the bracketed prompt
+        // fragments. The input binding is still supplied separately.
+        "Let go", "Grab", "Board"
     };
 
     public static MethodBase TargetMethod()

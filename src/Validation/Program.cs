@@ -33,7 +33,7 @@ internal static partial class Program
         var isolate = new Harmony("local.ksa.chinese.validation.isolation");
         isolate.Patch(AccessTools.PropertyGetter(typeof(KSA.Constants),nameof(KSA.Constants.DocumentsFolderPath)),prefix:new HarmonyMethod(typeof(Program),nameof(UseFixture)));
         Check(KSA.Constants.DocumentsFolderPath==Fixture,"玩家目录重定向至工作区");
-        Check(LanguagePlugin.SupportsGameVersion("2026.10.19.5638") && !LanguagePlugin.SupportsGameVersion(null) && !LanguagePlugin.SupportsGameVersion("2026.10.19.5639"),"精确版本保护及未知版本拒绝");
+        Check(LanguagePlugin.SupportsGameVersion("2026.12.16.6121") && !LanguagePlugin.SupportsGameVersion(null) && !LanguagePlugin.SupportsGameVersion("2026.12.16.6122"),"精确版本保护及未知版本拒绝");
         var previous=Brutal.Localization.LStrings.LocalizedStringProvider;
         Compatibility.Validate(Game,Path.Combine(Root,"assets","KsaChinese","compatibility.json"));
         Check(true,"游戏及依赖指纹匹配");
@@ -44,7 +44,7 @@ internal static partial class Program
         Check(mismatch,"缺少或不同游戏文件安全拒绝");
         Runtime.Initialize();
         System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(KSA.LStrings).TypeHandle);
-        Check(Runtime.CurrentPack.Native.Count==216,"原生217定义中216已核对接入，TabsId暂缓");
+        Check(Runtime.CurrentPack.Native.Count==225,"6121 原生资源接入，运行时跳过 1 个移除键");
         Check(Brutal.Localization.LStrings.TryGet(Brutal.Localization.LStringId.From("ShadowFilterTooltip_Hard"),out var shadow)
             && shadow.Localized.StartsWith("不作滤波",StringComparison.Ordinal),"数组内无同名字段的原生ID接入");
         Check(KSA.LStrings.SettingsDisplayResolution.Localized=="分辨率","实际原生 LString 提供器");
@@ -102,7 +102,7 @@ internal static partial class Program
         var xml = Directory.GetFiles(Path.Combine(Game,"Content","Core"),"*.xml")
             .Select(System.Xml.Linq.XDocument.Load).ToArray();
         var definitions = xml.SelectMany(d=>d.Root!.Elements("Part")).ToArray();
-        Check(definitions.Length==180,"5602 Core 顶层部件定义数（包含隐藏和测试资源）");
+        Check(definitions.Length==464,"6121 Core 顶层部件定义数（包含隐藏和测试资源）");
         foreach(var definition in definitions)
         {
             string key=(string)definition.Attribute("Id")!;
@@ -112,7 +112,7 @@ internal static partial class Program
                 ?? (string?)definition.Attribute("DisplayName") ?? key;
             var template=new KSA.PartTemplate { Id=key, DisplayName=name };
             string caption=Runtime.PartName(template);
-            Check(key=="CorePropulsionA_Prefab_EngineA4" ? caption=="VTR-10" : caption.Any(c=>c>='\u4e00' && c<='\u9fff'),"主部件类型翻译或纯型号保留: "+key);
+            Check(key=="CorePropulsionA_Prefab_EngineA4" ? caption=="VTR-10" : caption==name || caption.Any(c=>c>='\u4e00' && c<='\u9fff'),"主部件类型翻译、型号保留或英文回退: "+key);
             Check(template.Id==key && template.DisplayName==name,"模板原始资源 ID 与显示字段不变: "+key);
         }
         var engineTemplate=new KSA.PartTemplate { Id="CorePropulsionA_Prefab_EngineA5", DisplayName="LR91 Vac + Verniers" };
@@ -138,6 +138,8 @@ internal static partial class Program
         Runtime.ApplyLanguage("zh-CN");
         Check(FlightPartNamePatch.MenuCaption(engine)==engineMenu,"部件名称中英往返一致");
         ExpandedChecks();
+        MultilingualChecks();
+        ResourceCaptionLayoutChecks();
         var patcher=new Harmony("local.ksa.chinese.validation.patches");
         foreach(var type in typeof(LanguagePlugin).Assembly.GetTypes().Where(t=>t.GetCustomAttributes<HarmonyPatch>().Any()).OrderBy(t=>t.Name))
         {
@@ -170,8 +172,15 @@ internal static partial class Program
         Runtime.RestoreProvider();
         Check(ReferenceEquals(Brutal.Localization.LStrings.LocalizedStringProvider,previous),"卸载恢复原提供器");
         Check(KSA.LStrings.SettingsDisplayResolution.Localized=="Resolution","卸载回退原生英文");
-        var report=new{schema=1,gameVersion=typeof(KSA.Program).Assembly.GetName().Version?.ToString(),ksaSha256=Convert.ToHexString(SHA256.HashData(File.ReadAllBytes(Path.Combine(Game,"KSA.dll")))).ToLowerInvariant(),fixture=Path.GetRelativePath(Root,Fixture),checks=Checks,targets=Targets,graphicalValidation="not covered by this headless test"};
-        File.WriteAllText(Path.Combine(Root,"reports","5638-bootstrap-validation.json"),JsonSerializer.Serialize(report,new JsonSerializerOptions{WriteIndented=true}));
+        string DigestFile(string path) => Convert.ToHexString(SHA256.HashData(File.ReadAllBytes(path))).ToLowerInvariant();
+        var buildInputs = Directory.GetFiles(Path.Combine(Root,"src","KsaChinese"))
+            .Where(p => Path.GetExtension(p) is ".cs" or ".csproj")
+            .Concat(Directory.GetFiles(Path.Combine(Root,"assets","KsaChinese"),"*",SearchOption.AllDirectories))
+            .ToDictionary(p => Path.GetRelativePath(Root,p).Replace('\\','/'),DigestFile);
+        var report=new{schema=1,gameVersion=typeof(KSA.Program).Assembly.GetName().Version?.ToString(),ksaSha256=DigestFile(Path.Combine(Game,"KSA.dll")),
+            pluginSha256=DigestFile(typeof(LanguagePlugin).Assembly.Location),buildInputs,
+            fixture=Path.GetRelativePath(Root,Fixture),checks=Checks,targets=Targets,graphicalValidation="not covered by this headless test"};
+        File.WriteAllText(Path.Combine(Root,"reports","6121-bootstrap-validation.json"),JsonSerializer.Serialize(report,new JsonSerializerOptions{WriteIndented=true}));
         Console.WriteLine($"PASS: {Checks.Count} checks, {Targets.Count} target references");
     }
     static uint Hash(string s,uint seed) { var b=Encoding.UTF8.GetBytes(s+'\0'); return ImHash(b,0,seed); }

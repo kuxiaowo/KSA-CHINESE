@@ -57,7 +57,7 @@ public static class StagingIspLayoutPatch
     [HarmonyFinalizer]
     public static Exception? Restore(Exception? __exception, float __state)
     { _left = __state; return __exception; }
-    public static float Position(float original) => Runtime.SelectedLocale == "zh-CN" ? _left : original;
+    public static float Position(float original) => Runtime.SelectedLocale == "en-US" ? original : _left;
 
     [HarmonyTranspiler]
     public static IEnumerable<CodeInstruction> Translate(IEnumerable<CodeInstruction> instructions)

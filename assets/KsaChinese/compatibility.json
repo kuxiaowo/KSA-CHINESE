@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "version": "2026.10.19.5638",
+  "version": "2026.12.16.6121",
   "files": {
-    "KSA.dll": "98ecbe7d74b0243eede28077ad5e26c135723d854269ad89a3725c488c18c7cb",
-    "Brutal.ImGui.dll": "c3758dc12c2ac5fe76767814ed7ccd845de2f36bd69647ac921c661e4514101b",
-    "Brutal.Localization.dll": "8cd588c0dcb62c223b7f6edbd8d6ee951c914b8980afb9374be8878c06caa28d",
-    "Content/Core/Gauges.xml": "83dd3dd2f82af14bb6e03c2554bb1c69a5a202e36581a4ceca7fb73805a1f130",
-    "Brutal.Core.dll": "a878f4743df20d598d4727e93d6699e8ab6a6274b45617aea0066b9d906cba56",
-    "Brutal.Numerics.dll": "8ef62a7b0b85025ace835c0fcdc73a5f15d856bb2833e4f2498129be3f08ee9b",
-    "Brutal.ImGui.Abstractions.dll": "3d55d93916569a8f88927078d089ab2a15f94c00d09c7ee59b00914f87127d9c",
-    "Brutal.ImGui.Extensions.dll": "1efe88a03db3cb3088d7b2a7c32f15dc9b5b37d9f783d628d76f8878672cd049",
-    "Brutal.Strings.dll": "f32d94b7898871ac4777b4e153ad0a9a22922d91bf898594bf7ed307cf3e05dc",
-    "imgui.dll": "fd239f291ca8567df772a4d12244e8f5bbb0b9bcb291975e8217043403eefff4"
+    "KSA.dll": "66c4bf2f5b3cf269a9082d8b8f33150570179a27f31b8b7e7c1a4caf25eef238",
+    "Brutal.ImGui.dll": "8856589afa785ce3995b6fc30dc3310cd4f77a5bc236c67611755a6fca5b111d",
+    "Brutal.Localization.dll": "97871f3603892b7d972f7713c387e4728a63a67c64c9b2bd22c6fa33337944ee",
+    "Content/Core/Gauges.xml": "21f0734360b97a5ebd1aa68ca3ff69de3e6df74a2dede3cd79060e4282fb4084",
+    "Brutal.Core.dll": "91218ecd3abb0b08a329f57e2fb95cd5d7daa054e5d4fd6b471a5ee14a962f01",
+    "Brutal.Numerics.dll": "da6d16743bf37cce1c8bc7fca8a9615ac2bee6e6c3270faf03af2f743a34b0ce",
+    "Brutal.ImGui.Abstractions.dll": "1baf304aa3c51a8a48ab656c75d16e11c8d88d75958f8eafea0587673cf231b3",
+    "Brutal.ImGui.Extensions.dll": "0255f1a125245fb0d4cac61e1e02e3848453b43021cf083b769dd25a1ebc7d47",
+    "Brutal.Strings.dll": "1f14d2014f70558abff67e2a856684ef63f271af4556a00a6a2e5f46d82437d2",
+    "imgui.dll": "ba38506e12c480e21d04b74c3432be1cda09ab7d53c1e7284f1b3beb83520c83"
   },
   "loader": "StarMap 0.4.8",
   "interpretation": "Exact inspected file identities. Target resolution, transformation matches, headless and GUI results are documented separately; hashes are not visual coverage."

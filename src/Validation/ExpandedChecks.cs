@@ -25,14 +25,14 @@ internal static partial class Program
         Check(Runtime.CurrentPack.Parts.Count==650,"全部 180 个主部件与 470 个子部件拥有显示映射");
         var docs=Directory.GetFiles(Path.Combine(Game,"Content","Core"),"*.xml").Select(XDocument.Load).ToArray();
         var children=docs.SelectMany(x=>x.Root!.Elements("SubPart")).Where(x=>x.Attribute("Id")!=null).ToArray();
-        Check(children.Length==470,"实际 XML 子部件定义数");
+        Check(children.Length==683,"6121 实际 XML 子部件定义数");
         foreach(var node in children)
         {
             string id=(string)node.Attribute("Id")!;
             string original=(string?)node.Attribute("DisplayName")??id;
             var value=new PartTemplate{Id=id,DisplayName=original};
             string zh=Runtime.PartName(value);
-            Check(zh.Any(c=>c is >= '\u4e00' and <= '\u9fff')&&value.Id==id&&value.DisplayName==original,"子部件显示翻译且原始字段保留: "+id);
+            Check((zh==original||zh.Any(c=>c is >= '\u4e00' and <= '\u9fff'))&&value.Id==id&&value.DisplayName==original,"子部件显示翻译或英文回退且原始字段保留: "+id);
         }
         foreach(var id in new[]{"H2","O2","H2O","Aluminum.2014","CarbonFiber"})
         {

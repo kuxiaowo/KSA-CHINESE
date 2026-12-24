@@ -29,10 +29,10 @@ public static class HudWindowTitlePatch
                 or "KSA.DistantGlintEditor+DebugWindow" or "KSA.ExplosionEditor+DebugWindow"
                 or "KSA.ParticleEmitterDebugEditor+DebugWindow" or "KSA.VersionHistory+VersionHistoryWindow"))
         {
-            if(Runtime.SelectedLocale=="zh-CN"&&type.Name=="ProfilerWindow"&&original.StartsWith("Profiler    frame ",StringComparison.Ordinal))
-                return original.Replace("Profiler    frame ","性能分析    帧 ",StringComparison.Ordinal);
-            if(Runtime.SelectedLocale=="zh-CN"&&type.Name=="WorkerProfilerWindow"&&original.StartsWith("CPU Profiler - ",StringComparison.Ordinal))
-                return "CPU 性能分析 - "+original[15..];
+            if(type.Name=="ProfilerWindow"&&original.StartsWith("Profiler    frame ",StringComparison.Ordinal))
+                return Runtime.DynamicText("Profiler.FramePrefix","Profiler    frame ")+original[18..];
+            if(type.Name=="WorkerProfilerWindow"&&original.StartsWith("CPU Profiler - ",StringComparison.Ordinal))
+                return Runtime.DynamicText("Profiler.CpuPrefix","CPU Profiler - ")+original[15..];
             return ExpandedUi.Menu(original);
         }
         if (!IsKnownWindow(window)) return original;
@@ -70,9 +70,11 @@ public static class HudWindowTitlePatch
     }
 }
 
-[HarmonyPatch(typeof(ConsoleStyle), "BeginWindowCore")]
+[HarmonyPatch]
 public static class HudConsoleTitlePatch
 {
+    public static MethodBase TargetMethod() => ConsoleStyleTargets.BeginWindowCore();
+
     [HarmonyPrefix]
     public static void Localize(ReadOnlySpan<char> signature, ref ReadOnlySpan<char> title)
     {

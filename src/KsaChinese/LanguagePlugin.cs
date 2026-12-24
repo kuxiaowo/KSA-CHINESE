@@ -16,6 +16,7 @@ namespace KsaChinese;
 
 public sealed class LanguagePack
 {
+    public Dictionary<string, string> Dynamic { get; set; } = new();
     public Dictionary<string, string> Display { get; set; } = new();
     public Dictionary<string, string> Content { get; set; } = new();
     public Dictionary<string, string> History { get; set; } = new();
@@ -42,7 +43,7 @@ public sealed class LanguagePlugin
 {
     private Harmony? _patches;
     public static bool SupportsGameVersion(string? version)
-        => version is "2026.10.19.5638";
+        => version is "2026.12.16.6121";
 
     [StarMapBeforeMain]
     public void BeforeMain()
@@ -50,20 +51,20 @@ public sealed class LanguagePlugin
         var gameVersion = typeof(KSA.Program).Assembly.GetName().Version?.ToString();
         if (!SupportsGameVersion(gameVersion))
         {
-            Runtime.Log($"Chinese mod disabled: supported build is 2026.10.19.5638; found {gameVersion}.");
+            Runtime.Log($"Chinese mod disabled: supported build is 2026.12.16.6121; found {gameVersion}.");
             return;
         }
         try
         {
             Compatibility.Validate(Path.GetDirectoryName(typeof(KSA.Program).Assembly.Location)!, Path.Combine(Runtime.ModRoot,"compatibility.json"));
             Runtime.Initialize();
-            _patches = new Harmony("local.ksa.chinese.5638");
+            _patches = new Harmony("local.ksa.chinese.6121");
             _patches.PatchAll(typeof(LanguagePlugin).Assembly);
             Runtime.Log($"Initialized UI language mod for game {gameVersion}.");
         }
         catch (Exception error)
         {
-            _patches?.UnpatchAll("local.ksa.chinese.5638");
+            _patches?.UnpatchAll("local.ksa.chinese.6121");
             _patches = null;
             Runtime.RestoreProvider();
             Runtime.Log("Prototype disabled after initialization error: " + error);
@@ -83,7 +84,7 @@ public sealed class LanguagePlugin
     {
         if (_patches is null) return;
         Runtime.RestoreProvider();
-        _patches.UnpatchAll("local.ksa.chinese.5638");
+        _patches.UnpatchAll("local.ksa.chinese.6121");
     }
 }
 
@@ -144,7 +145,10 @@ public static class Runtime
             LString? original=field?.GetValue(null) as LString;
             if(original is null) NativeStrings.TryGet(LStringId.From(entry.Key),out original);
             if (original is null)
-                throw new InvalidDataException($"Unknown native resource ID: {entry.Key}");
+            {
+                Log($"Skipped unavailable native resource ID on this build: {entry.Key}");
+                continue;
+            }
             if (!Tokens(original.Template).SequenceEqual(Tokens(entry.Value)))
                 throw new InvalidDataException($"Placeholder mismatch: {entry.Key}");
             next.Add(original.Id, entry.Value);
@@ -197,6 +201,7 @@ public static class Runtime
     }
     public static string DisplayRateText(string original) => ScopedText("Settings.VsyncFpsPreview",original);
     public static string ScopedText(string key,string original) => CurrentPack.Scoped.GetValueOrDefault(key,original);
+    public static string DynamicText(string key,string original) => CurrentPack.Dynamic.GetValueOrDefault(key,original);
 
     public static bool IsLiteralCandidate(string text) => Packs.Values.Any(pack => pack.Literals.ContainsKey(text));
 
@@ -653,7 +658,7 @@ public static class LanguageMenuPatch
     [HarmonyPostfix]
     public static void Draw()
     {
-        if (!ImGui.BeginMenu(Runtime.SelectedLocale == "zh-CN" ? "语言###Language" : "Language###Language")) return;
+        if (!ImGui.BeginMenu(Runtime.DynamicText("LanguageMenu", "Language") + "###Language")) return;
         foreach (var pack in Runtime.Packs.Values)
         {
             if (ImGui.MenuItem(pack.DisplayName, default(ImString), Runtime.SelectedLocale == pack.Locale))

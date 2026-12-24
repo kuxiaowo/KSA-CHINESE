@@ -23,7 +23,10 @@ public static class RosterCaptionPatch
     {
         var window = typeof(KittenRosterWindow).GetNestedType("Window", BindingFlags.NonPublic)!;
         foreach (string name in new[] { "DrawRoster", "DrawMemorial", "Draw", "DrawConsoleFooter" })
-            yield return AccessTools.Method(window, name);
+        {
+            var method = AccessTools.Method(window, name);
+            if (method != null) yield return method;
+        }
     }
 
     public static ImString DisplayCaption(ImString caption)
@@ -66,9 +69,11 @@ public static class RosterTabsPatch
     }
 }
 
-[HarmonyPatch(typeof(ConsoleStyle), "BeginWindowCore")]
+[HarmonyPatch]
 public static class RosterTitlePatch
 {
+    public static MethodBase TargetMethod() => ConsoleStyleTargets.BeginWindowCore();
+
     [HarmonyPrefix]
     public static void Localize(ReadOnlySpan<char> signature, ref ReadOnlySpan<char> title)
     {

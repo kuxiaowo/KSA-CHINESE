@@ -35,5 +35,13 @@ try {
         [IO.File]::WriteAllText((Join-Path $taskRoot "work\runtime\$Tag.exit-code.txt"),[string]$taskExitCode)
         Write-Output "Fixture exit code: $taskExitCode"
         if($taskExitCode -ne 0) { throw "Fixture failed with exit code $taskExitCode" }
+        if($env:KSA_SMOKE_MULTILINGUAL -eq '1') {
+            $taskLog=Get-Content -Raw -LiteralPath (Join-Path $Profile 'smoke.log')
+            if($taskLog.Contains('ERROR=') -or !$taskLog.Contains('multilingual-completed; locales=9')) {
+                throw 'Multilingual fixture did not complete; process exit code alone is insufficient.'
+            }
+            $taskLocaleResults=Get-Content -Raw -LiteralPath (Join-Path $Profile 'multilingual-runtime.json') | ConvertFrom-Json
+            if(@($taskLocaleResults.results).Count -ne 9) { throw 'Missing locale runtime evidence.' }
+        }
     }
 } finally { $env:KSA_SMOKE_FALLBACK=$taskOld }

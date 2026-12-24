@@ -5,15 +5,19 @@ import json
 import re
 import uuid
 import zipfile
+from package_guard import verify_package_inputs
 
 ROOT = Path(__file__).resolve().parents[1]
+verify_package_inputs(ROOT)
 ASSETS = ROOT / "assets/KsaChinese"
 VERSION = re.search(r'^version = "([0-9.]+)"', (ASSETS / "mod.toml").read_text(encoding="utf-8"), re.M)[1]
 TOP_FILES = {
     "compatibility.json", "display-sites.json", "FONT-LICENSE.txt",
     "FONT-SOURCE.txt", "language.json", "LICENSE.txt", "mod.toml", "README.txt",
 }
-SUB_FILES = {"Fonts/KsaUiNotoSC.ttf", "Languages/zh-CN.resx", "Locales/en-US.json", "Locales/zh-CN.json"}
+SUB_FILES = {"Fonts/KsaUiNotoSC.ttf", "Languages/zh-CN.resx", *{
+    "Locales/" + locale + ".json" for locale in
+    ("en-US", "zh-CN", "ja-JP", "ru-RU", "de-DE", "fr-FR", "it-IT", "es-ES", "pt-BR")}}
 actual = {p.relative_to(ASSETS).as_posix() for p in ASSETS.rglob("*") if p.is_file()}
 if actual != TOP_FILES | SUB_FILES:
     raise ValueError(f"Review asset allowlist first: {actual ^ (TOP_FILES | SUB_FILES)}")
