@@ -1,8 +1,8 @@
 {
   "archive": "KsaChinese-0.2.1.zip",
-  "sha256": "fc6c368c6b7d12d7dc251ca91168bb1119dc69fdf53c65f764daafb2f580df94",
+  "sha256": "f90c5806130a4329b8294f37141297ae9e527d73a41de540882d1407088f6ea2",
   "files": 26,
-  "bytes": 1590178,
+  "bytes": 1625149,
   "install_root": "KsaChinese",
   "loader_bundled": false,
   "game_binaries_included": false,

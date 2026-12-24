@@ -16,6 +16,9 @@ public sealed class DisplaySite
     public string Method { get; set; } = "";
     public string[] Fields { get; set; } = Array.Empty<string>();
     public string[] Literals { get; set; } = Array.Empty<string>();
+    public string[] Utf8 { get; set; } = [];
+    public string[] Utf8Controls { get; set; } = [];
+    public string[] Direct { get; set; } = Array.Empty<string>();
 }
 
 public static class ExpandedUi
@@ -87,9 +90,19 @@ public static class ExpandedUi
         foreach(var entry in pack.Display)cached[entry.Key]=entry.Value;
         allText[pack]=cached;return cached;
     }
+    // Reuse short captions only inside their reviewed window or section.
+    static string? ContextKey(string text)
+    {
+        var owner = Context?.DeclaringType?.FullName;
+        return owner is "KSA.VehicleMissionPlannerWindow+Window" or "KSA.ResourceTransferSection"
+            or "KSA.DestinationBrowserWindow+Window" ? owner + "|" + text : null;
+    }
+
     public static string Text(string original)
     {
         if(contexts is {Count:>0} && Runtime.CurrentPack.Display.TryGetValue(Identity(contexts.Peek())+"|"+original,out var scoped)) return scoped;
+        if (original == "Transfer###Transfer" && ContextKey("Transfer") is { } transferKey && Runtime.CurrentPack.Display.TryGetValue(transferKey, out var transfer)) return transfer + "###Transfer";
+        if (ContextKey(original) is { } key && Runtime.CurrentPack.Display.TryGetValue(key, out var caption)) return caption;
         return DisplayDictionary(Runtime.CurrentPack).GetValueOrDefault(original,original);
     }
     public static string Menu(string original)
@@ -97,6 +110,7 @@ public static class ExpandedUi
         int marker=original.IndexOf("##",StringComparison.Ordinal);
         string visible=marker<0?original:original[..marker];
         bool known=Runtime.Packs.Values.Any(p=>DisplayDictionary(p).ContainsKey(visible)
+            || (ContextKey(visible) is { } key && p.Display.ContainsKey(key))
             ||(Context is not null&&p.Display.ContainsKey(Identity(Context)+"|"+visible)));
         if(!known) return original;
         int stable=original.IndexOf("###",StringComparison.Ordinal);
@@ -126,6 +140,8 @@ public static class ExpandedUi
     }
     public static string Tooltip(string original)
     {
+        string updated = Update5707Text.Tooltip(original);
+        if (updated != original) return updated;
         const string ratio="The oxidizer-to-fuel mass ratio fed to the combustion chamber.\nTypical value for this mixture: ";
         if(original.StartsWith(ratio,StringComparison.Ordinal))
             return Runtime.DynamicText("Mixture.RatioPrefix",ratio)+original[ratio.Length..];
@@ -159,6 +175,24 @@ public static class ExpandedUi
     public static bool AllowsLiteral(MethodBase method,string value)
         => Sites.TryGetValue((method.DeclaringType!.FullName!,method.Name),out var site)
             && site.Literals.Contains(value,StringComparer.Ordinal);
+    public static bool AllowsDirectLiteral(MethodBase method, string value)
+        => Sites.TryGetValue((method.DeclaringType!.FullName!, method.Name), out var site)
+            && site.Direct.Contains(value, StringComparer.Ordinal);
+
+    // Decode only compiler-emitted static data while constructing the patch.
+    // Each reviewed control keeps the original ImGui ID behind its visible label.
+    public static MethodInfo? ReviewedUtf8Adapter(MethodBase owner, FieldInfo data, int length)
+    {
+        if (!Sites.TryGetValue((owner.DeclaringType!.FullName!, owner.Name), out var site)
+            || (site.Utf8.Length == 0 && site.Utf8Controls.Length == 0) || length <= 0)
+            return null;
+        var bytes = new byte[length];
+        System.Runtime.CompilerServices.RuntimeHelpers.InitializeArray(bytes, data.FieldHandle);
+        string literal = Encoding.UTF8.GetString(bytes);
+        if (site.Utf8Controls.Contains(literal)) return AccessTools.Method(typeof(ExpandedUi), nameof(Utf8Menu));
+        return site.Utf8.Contains(literal) ? AccessTools.Method(typeof(ExpandedUi), nameof(Utf8Plain)) : null;
+    }
+
     public static string Content(string kind,string id,string field,string original)
         => Runtime.CurrentPack.Content.GetValueOrDefault(kind+":"+id+":"+field,original);
     public static string SubstanceShort(Substance value)=>Content("Substance",value.Id,"ShortName",value.ShortName);
@@ -300,6 +334,19 @@ public static class ExpandedUiPatch
     public static IEnumerable<CodeInstruction> Translate(IEnumerable<CodeInstruction> instructions,MethodBase __originalMethod)
     {
         var body=instructions.ToList();int anomalies=0,historyTexts=0;
+        bool storageName = __originalMethod.DeclaringType?.DeclaringType == typeof(LifeSupportWindow)
+            && __originalMethod.Name == "AppendStorageName";
+        int storageDisplayLoad = -1;
+        if (storageName)
+        {
+            int firstName = body.FindIndex(instruction => instruction.operand is MethodInfo method
+                && method.DeclaringType == typeof(Part) && method.Name == "get_DisplayName");
+            // The game stores the raw name in local 0 before displaying it.
+            if (firstName < 0 || body[firstName + 1].opcode != OpCodes.Stloc_0
+                || body[firstName + 3].opcode != OpCodes.Ldloc_0)
+                throw new InvalidOperationException("Habitat storage display site changed.");
+            storageDisplayLoad = firstName + 3;
+        }
         for(int i=0;i<body.Count;i++)
         {
             var instruction=body[i];
@@ -325,10 +372,24 @@ public static class ExpandedUiPatch
                 else if(helper.Name=="DrawButton"&&pars.Length==4&&pars[0].ParameterType==typeof(ImString)&&pars[1].ParameterType==typeof(Brutal.Numerics.byte4?))
                 {instruction.opcode=OpCodes.Call;instruction.operand=AccessTools.Method(typeof(ExpandedUi),nameof(ExpandedUi.HelperButton));}
             }
+            if (instruction.operand is MethodInfo shortfall && shortfall.DeclaringType == typeof(ZoneVehicleMission)
+                && shortfall.Name == nameof(ZoneVehicleMission.AppendShortBy))
+            {
+                instruction.opcode = OpCodes.Call;
+                instruction.operand = AccessTools.Method(typeof(LifeSupportLabelPatch), nameof(LifeSupportLabelPatch.AppendShortfall));
+            }
+            if (i == storageDisplayLoad)
+            {
+                // Stack: builder, original name. Retain the original local for
+                // the duplicate-name comparison; replace only the value drawn.
+                yield return new CodeInstruction(OpCodes.Ldarg_1).MoveLabelsFrom(instruction);
+                yield return new CodeInstruction(OpCodes.Call, AccessTools.Method(typeof(LifeSupportLabelPatch), nameof(LifeSupportLabelPatch.StorageCaption)));
+                continue;
+            }
             // These getters are replaced only in explicitly inventoried display
             // methods. Source fields, IDs, sorting, serializers and physics stay native.
             if(instruction.operand is MethodInfo getter && getter.DeclaringType==typeof(Part) && getter.Name=="get_DisplayName"
-                && !(__originalMethod.DeclaringType==typeof(Part)&&__originalMethod.Name=="OnDrawUi"))
+                && !storageName && !(__originalMethod.DeclaringType==typeof(Part)&&__originalMethod.Name=="OnDrawUi"))
             { instruction.opcode=OpCodes.Call;instruction.operand=AccessTools.Method(typeof(Runtime),nameof(Runtime.PartCaption)); }
             else if(instruction.opcode==OpCodes.Ldfld && instruction.operand is FieldInfo field)
             {
@@ -357,7 +418,21 @@ public static class ExpandedUiPatch
                     if(++historyTexts==2){instruction.opcode=OpCodes.Call;instruction.operand=AccessTools.Method(typeof(ExpandedUi),nameof(ExpandedUi.History));}
                 }
             }
+            if (instruction.operand is MethodInfo heading && heading.Name == "DrawHeading"
+                && heading.DeclaringType?.DeclaringType == typeof(LifeSupportWindow))
+                yield return new CodeInstruction(OpCodes.Call, AccessTools.Method(typeof(ExpandedUi), nameof(ExpandedUi.Utf8Plain)));
             yield return instruction;
+            if (instruction.opcode == OpCodes.Newobj && instruction.operand is ConstructorInfo span
+                && span.DeclaringType == typeof(ReadOnlySpan<byte>) && i >= 2
+                && body[i - 2].opcode == OpCodes.Ldsflda && body[i - 2].operand is FieldInfo bytes
+                && bytes.DeclaringType?.Name == "<PrivateImplementationDetails>"
+                && body[i - 1].opcode.Value >= OpCodes.Ldc_I4_0.Value && body[i - 1].opcode.Value <= OpCodes.Ldc_I4.Value)
+            {
+                var size = body[i - 1];
+                int length = size.operand == null ? size.opcode.Value - OpCodes.Ldc_I4_0.Value : Convert.ToInt32(size.operand);
+                var adapter = ExpandedUi.ReviewedUtf8Adapter(__originalMethod, bytes, length);
+                if (adapter != null) yield return new CodeInstruction(OpCodes.Call, adapter);
+            }
             if(instruction.opcode==OpCodes.Newobj && instruction.operand is ConstructorInfo ctor
                 &&ctor.DeclaringType==typeof(ReadOnlySpan<byte>)&&i>=2&&body[i-2].opcode==OpCodes.Ldsflda
                 &&body[i-2].operand is FieldInfo utf8 &&utf8.DeclaringType?.Name=="<PrivateImplementationDetails>"
@@ -369,6 +444,22 @@ public static class ExpandedUiPatch
                 bool legend=draw?.DeclaringType?.Name=="ImPlot"&&draw.Name.StartsWith("Plot",StringComparison.Ordinal);
                 yield return new CodeInstruction(OpCodes.Call,AccessTools.Method(typeof(ExpandedUi),legend?nameof(ExpandedUi.Utf8Menu):nameof(ExpandedUi.Utf8Plain)));
             }
+            if (instruction.opcode == OpCodes.Ldstr && instruction.operand is string fragment
+                && ExpandedUi.AllowsDirectLiteral(__originalMethod, fragment))
+            {
+                yield return new CodeInstruction(OpCodes.Call, AccessTools.Method(typeof(ExpandedUi), nameof(ExpandedUi.Text)));
+                continue;
+            }
+            if (instruction.operand is MethodInfo firstSupply && firstSupply.DeclaringType == typeof(ZoneVehicleMission)
+                && firstSupply.Name == "get_FirstName")
+                yield return new CodeInstruction(OpCodes.Call, AccessTools.Method(typeof(ExpandedUi), nameof(ExpandedUi.Text)));
+            if (instruction.operand is MethodInfo supply && supply.DeclaringType == typeof(LifeSupportForecast)
+                && supply.Name == "get_LimitName")
+                yield return new CodeInstruction(OpCodes.Call, AccessTools.Method(typeof(ExpandedUi), nameof(ExpandedUi.Text)));
+            if (instruction.operand is MethodInfo refusal
+                && ((refusal.DeclaringType == typeof(EvaCarry) && refusal.Name == nameof(EvaCarry.GetRefusalTooltip))
+                    || (refusal.DeclaringType == typeof(EvaSuit) && refusal.Name == nameof(EvaSuit.GetRefusalTooltip))))
+                yield return new CodeInstruction(OpCodes.Call, AccessTools.Method(typeof(ExpandedUi), nameof(ExpandedUi.Utf8Plain)));
             if(instruction.opcode==OpCodes.Ldstr && instruction.operand is string text && ExpandedUi.AllowsLiteral(__originalMethod,text))
             {
                 var next=NextUi(body,i);
@@ -387,7 +478,7 @@ public static class ExpandedUiPatch
                     yield return new CodeInstruction(OpCodes.Ldc_I4,anomalies++);
                     yield return new CodeInstruction(OpCodes.Call,AccessTools.Method(typeof(ExpandedUi),nameof(ExpandedUi.OrbitAnomaly)));
                 }
-                else if(!IsHelperField(next)&&!IsInternalId(next))yield return new CodeInstruction(OpCodes.Call,AccessTools.Method(typeof(ExpandedUi),IsInteractive(next)?nameof(ExpandedUi.MenuCaption):nameof(ExpandedUi.PlainCaption)));
+                else if(__originalMethod.DeclaringType != typeof(CommsRulesUi) && !IsHelperField(next)&&!IsInternalId(next))yield return new CodeInstruction(OpCodes.Call,AccessTools.Method(typeof(ExpandedUi),IsInteractive(next)?nameof(ExpandedUi.MenuCaption):nameof(ExpandedUi.PlainCaption)));
             }
         }
         if(__originalMethod.DeclaringType==typeof(Burn)&&__originalMethod.Name=="DrawBurnInfo"&&anomalies!=2)

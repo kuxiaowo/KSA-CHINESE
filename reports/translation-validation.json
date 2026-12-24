@@ -1,31 +1,62 @@
 {
   "schema": 1,
-  "ledger_rows": 4837,
+  "ledger_rows": 7402,
   "review_status_counts": {
-    "reviewed": 4786,
-    "defer": 49,
-    "contextual": 2
+    "reviewed": 7241,
+    "defer": 61,
+    "contextual": 2,
+    "retired": 98
   },
   "active_translation_sections": {
-    "native": 216,
+    "native": 556,
     "literals": 86,
     "ui": 193,
     "tooltips": 171,
-    "editor": 167,
+    "editor": 171,
     "startup": 39,
-    "parts": 650,
-    "controls": 106,
+    "parts": 898,
+    "controls": 115,
     "hud": 43,
     "planning": 245,
-    "utility": 297,
-    "gauges": 84,
+    "utility": 301,
+    "gauges": 87,
     "scoped": 13,
-    "display": 1991,
-    "content": 257,
-    "history": 228
+    "display": 2735,
+    "content": 268,
+    "history": 1319
   },
   "dynamic_template_count": 11,
   "excluded_entries": [
+    {
+      "id": "6067-display5-003",
+      "status": "defer",
+      "notes": "原版已有材质显示名或换行文本，复用原译文。未找到独立 Use 字面量的条目暂缓。"
+    },
+    {
+      "id": "6067-display5-000",
+      "status": "defer",
+      "notes": "原版已有材质显示名或换行文本，复用原译文。未找到独立 Use 字面量的条目暂缓。"
+    },
+    {
+      "id": "6067-display5-002",
+      "status": "defer",
+      "notes": "原版已有材质显示名或换行文本，复用原译文。未找到独立 Use 字面量的条目暂缓。"
+    },
+    {
+      "id": "6067-display5-001",
+      "status": "defer",
+      "notes": "原版已有材质显示名或换行文本，复用原译文。未找到独立 Use 字面量的条目暂缓。"
+    },
+    {
+      "id": "6067-display5-022",
+      "status": "defer",
+      "notes": "原版已有材质显示名或换行文本，复用原译文。未找到独立 Use 字面量的条目暂缓。"
+    },
+    {
+      "id": "6067-display-038",
+      "status": "defer",
+      "notes": "原版已有材质显示名或换行文本，复用原译文。未找到独立 Use 字面量的条目暂缓。"
+    },
     {
       "id": "editor:ALL",
       "status": "defer",
@@ -94,7 +125,7 @@
     {
       "id": "literals:KITTENS",
       "status": "defer",
-      "notes": "逐条对照所示按钮/区域/说明原文；未改变操作回调，状态提示和玩家内容分开。 当前源文未直接匹配且尚未核实动态生成路径，暂缓。"
+      "notes": "6067 术语统一，沿用 cxxy161 / Hydregen 的喵航员和公告板译法。"
     },
     {
       "id": "literals:OCEAN",
@@ -157,9 +188,529 @@
       "notes": "逐条对照所示按钮/区域/说明原文；未改变操作回调，状态提示和玩家内容分开。 当前源文未直接匹配且尚未核实动态生成路径，暂缓。"
     },
     {
+      "id": "5901-native-0180",
+      "status": "retired",
+      "notes": "6067 LStrings 已移除或更新该键，旧记录保留在原版本底稿。"
+    },
+    {
+      "id": "5901-native-0183",
+      "status": "retired",
+      "notes": "6067 LStrings 已移除或更新该键，旧记录保留在原版本底稿。"
+    },
+    {
+      "id": "5901-native-0182",
+      "status": "retired",
+      "notes": "6067 LStrings 已移除或更新该键，旧记录保留在原版本底稿。"
+    },
+    {
+      "id": "5901-native-0198",
+      "status": "retired",
+      "notes": "6067 LStrings 已移除或更新该键，旧记录保留在原版本底稿。"
+    },
+    {
+      "id": "5901-native-0255",
+      "status": "retired",
+      "notes": "6067 LStrings 已移除或更新该键，旧记录保留在原版本底稿。"
+    },
+    {
+      "id": "5901-native-0276",
+      "status": "retired",
+      "notes": "6067 LStrings 已移除或更新该键，旧记录保留在原版本底稿。"
+    },
+    {
+      "id": "5901-native-0280",
+      "status": "retired",
+      "notes": "6067 LStrings 已移除或更新该键，旧记录保留在原版本底稿。"
+    },
+    {
+      "id": "5901-native-0278",
+      "status": "retired",
+      "notes": "6067 LStrings 已移除或更新该键，旧记录保留在原版本底稿。"
+    },
+    {
+      "id": "5901-native-0265",
+      "status": "retired",
+      "notes": "6067 LStrings 已移除或更新该键，旧记录保留在原版本底稿。"
+    },
+    {
+      "id": "5901-native-0215",
+      "status": "retired",
+      "notes": "6067 LStrings 已移除或更新该键，旧记录保留在原版本底稿。"
+    },
+    {
+      "id": "5901-native-0244",
+      "status": "retired",
+      "notes": "6067 LStrings 已移除或更新该键，旧记录保留在原版本底稿。"
+    },
+    {
+      "id": "5901-native-0252",
+      "status": "retired",
+      "notes": "6067 LStrings 已移除或更新该键，旧记录保留在原版本底稿。"
+    },
+    {
+      "id": "5901-native-0231",
+      "status": "retired",
+      "notes": "6067 LStrings 已移除或更新该键，旧记录保留在原版本底稿。"
+    },
+    {
+      "id": "5901-native-0232",
+      "status": "retired",
+      "notes": "6067 LStrings 已移除或更新该键，旧记录保留在原版本底稿。"
+    },
+    {
+      "id": "5901-native-0237",
+      "status": "retired",
+      "notes": "6067 LStrings 已移除或更新该键，旧记录保留在原版本底稿。"
+    },
+    {
+      "id": "5901-native-0184",
+      "status": "retired",
+      "notes": "6067 LStrings 已移除或更新该键，旧记录保留在原版本底稿。"
+    },
+    {
+      "id": "5901-native-0246",
+      "status": "retired",
+      "notes": "6067 LStrings 已移除或更新该键，旧记录保留在原版本底稿。"
+    },
+    {
+      "id": "5901-native-0245",
+      "status": "retired",
+      "notes": "6067 LStrings 已移除或更新该键，旧记录保留在原版本底稿。"
+    },
+    {
+      "id": "5901-native-0226",
+      "status": "retired",
+      "notes": "6067 LStrings 已移除或更新该键，旧记录保留在原版本底稿。"
+    },
+    {
+      "id": "5901-native-0227",
+      "status": "retired",
+      "notes": "6067 LStrings 已移除或更新该键，旧记录保留在原版本底稿。"
+    },
+    {
+      "id": "5901-native-0185",
+      "status": "retired",
+      "notes": "6067 LStrings 已移除或更新该键，旧记录保留在原版本底稿。"
+    },
+    {
+      "id": "5901-native-0268",
+      "status": "retired",
+      "notes": "6067 LStrings 已移除或更新该键，旧记录保留在原版本底稿。"
+    },
+    {
+      "id": "5901-native-0241",
+      "status": "retired",
+      "notes": "6067 LStrings 已移除或更新该键，旧记录保留在原版本底稿。"
+    },
+    {
+      "id": "5901-native-0242",
+      "status": "retired",
+      "notes": "6067 LStrings 已移除或更新该键，旧记录保留在原版本底稿。"
+    },
+    {
+      "id": "5707-update-001",
+      "status": "retired",
+      "notes": "6067 LStrings 已移除或更新该键，旧记录保留在原版本底稿。"
+    },
+    {
+      "id": "5707-update-003",
+      "status": "retired",
+      "notes": "Replaced by distinct scene and UI brightness native keys in 5801."
+    },
+    {
+      "id": "native:SettingsGraphicsVesselAmbientLighting",
+      "status": "retired",
+      "notes": "5901 removed this native key. The View / Debug lighting menu now draws a separate caption."
+    },
+    {
       "id": "native:SettingsTabsId",
       "status": "defer",
       "notes": "已逐条对照5602文本ID、英文及中文；该设置只改显示名，不改设置键、值或取值范围。 含Id的Tabs定义不作为可见文案启用，避免把潜在控件ID译掉。"
+    },
+    {
+      "id": "5901-native-0260",
+      "status": "retired",
+      "notes": "6067 LStrings 已移除或更新该键，旧记录保留在原版本底稿。"
+    },
+    {
+      "id": "5901-native-0257",
+      "status": "retired",
+      "notes": "6067 LStrings 已移除或更新该键，旧记录保留在原版本底稿。"
+    },
+    {
+      "id": "5901-native-0259",
+      "status": "retired",
+      "notes": "6067 LStrings 已移除或更新该键，旧记录保留在原版本底稿。"
+    },
+    {
+      "id": "5901-native-0258",
+      "status": "retired",
+      "notes": "6067 LStrings 已移除或更新该键，旧记录保留在原版本底稿。"
+    },
+    {
+      "id": "5901-native-0261",
+      "status": "retired",
+      "notes": "6067 LStrings 已移除或更新该键，旧记录保留在原版本底稿。"
+    },
+    {
+      "id": "parts:CoreCouplingA_Prefab_DockingPort1WA",
+      "status": "retired",
+      "notes": "ID absent from the loaded 5801 Core registry; original decision is preserved in the historical ledger."
+    },
+    {
+      "id": "parts:CoreCouplingA_Prefab_DockingPort1WB",
+      "status": "retired",
+      "notes": "ID absent from the loaded 5801 Core registry; original decision is preserved in the historical ledger."
+    },
+    {
+      "id": "parts:CoreCouplingA_Prefab_DockingPort1WC",
+      "status": "retired",
+      "notes": "ID absent from the loaded 5801 Core registry; original decision is preserved in the historical ledger."
+    },
+    {
+      "id": "parts:CoreElectricalA_Prefab_BayFuelcellSmall",
+      "status": "retired",
+      "notes": "ID absent from the loaded 5801 Core registry; original decision is preserved in the historical ledger."
+    },
+    {
+      "id": "parts:CoreElectricalA_Prefab_InlineBatteryBankA",
+      "status": "retired",
+      "notes": "ID absent from the loaded 5801 Core registry; original decision is preserved in the historical ledger."
+    },
+    {
+      "id": "parts:CoreElectricalA_Prefab_InlineBatteryBankB",
+      "status": "retired",
+      "notes": "ID absent from the loaded 5801 Core registry; original decision is preserved in the historical ledger."
+    },
+    {
+      "id": "parts:CoreElectricalA_Prefab_RadialBatteryA",
+      "status": "retired",
+      "notes": "ID absent from the loaded 5801 Core registry; original decision is preserved in the historical ledger."
+    },
+    {
+      "id": "parts:CoreElectricalA_Prefab_RadialBatteryB",
+      "status": "retired",
+      "notes": "ID absent from the loaded 5801 Core registry; original decision is preserved in the historical ledger."
+    },
+    {
+      "id": "parts:CoreElectricalA_Prefab_SolarPanelA",
+      "status": "retired",
+      "notes": "ID absent from the loaded 5801 Core registry; original decision is preserved in the historical ledger."
+    },
+    {
+      "id": "parts:CoreElectricalA_Prefab_SolarPanelB",
+      "status": "retired",
+      "notes": "ID absent from the loaded 5801 Core registry; original decision is preserved in the historical ledger."
+    },
+    {
+      "id": "parts:CoreFairingA_Prefab_AeroshroudAA",
+      "status": "retired",
+      "notes": "ID absent from the loaded 5801 Core registry; original decision is preserved in the historical ledger."
+    },
+    {
+      "id": "parts:CoreFairingA_Prefab_AeroshroudAB",
+      "status": "retired",
+      "notes": "ID absent from the loaded 5801 Core registry; original decision is preserved in the historical ledger."
+    },
+    {
+      "id": "parts:CoreFairingA_Prefab_AeroshroudBA",
+      "status": "retired",
+      "notes": "ID absent from the loaded 5801 Core registry; original decision is preserved in the historical ledger."
+    },
+    {
+      "id": "parts:CoreFairingA_Prefab_AeroshroudBB",
+      "status": "retired",
+      "notes": "ID absent from the loaded 5801 Core registry; original decision is preserved in the historical ledger."
+    },
+    {
+      "id": "parts:CoreFairingA_Prefab_AeroshroudCA",
+      "status": "retired",
+      "notes": "ID absent from the loaded 5801 Core registry; original decision is preserved in the historical ledger."
+    },
+    {
+      "id": "parts:CoreFairingA_Prefab_AeroshroudCB",
+      "status": "retired",
+      "notes": "ID absent from the loaded 5801 Core registry; original decision is preserved in the historical ledger."
+    },
+    {
+      "id": "parts:CoreFairingA_Prefab_AeroshroudCC",
+      "status": "retired",
+      "notes": "ID absent from the loaded 5801 Core registry; original decision is preserved in the historical ledger."
+    },
+    {
+      "id": "parts:CoreFairingA_Prefab_InterstageBridge2W1WB",
+      "status": "retired",
+      "notes": "ID absent from the loaded 5801 Core registry; original decision is preserved in the historical ledger."
+    },
+    {
+      "id": "parts:CoreFairingA_Prefab_InterstageBridge3W2WB",
+      "status": "retired",
+      "notes": "ID absent from the loaded 5801 Core registry; original decision is preserved in the historical ledger."
+    },
+    {
+      "id": "parts:CoreFairingA_Prefab_InterstageHalfW1HA1",
+      "status": "retired",
+      "notes": "ID absent from the loaded 5801 Core registry; original decision is preserved in the historical ledger."
+    },
+    {
+      "id": "parts:CoreFairingA_Prefab_NoseconeA",
+      "status": "retired",
+      "notes": "ID absent from the loaded 5801 Core registry; original decision is preserved in the historical ledger."
+    },
+    {
+      "id": "parts:CoreFairingA_Prefab_NoseconeB",
+      "status": "retired",
+      "notes": "ID absent from the loaded 5801 Core registry; original decision is preserved in the historical ledger."
+    },
+    {
+      "id": "parts:CoreFairingA_Prefab_NoseconeC",
+      "status": "retired",
+      "notes": "ID absent from the loaded 5801 Core registry; original decision is preserved in the historical ledger."
+    },
+    {
+      "id": "parts:CoreFairingA_Prefab_NoseconeD",
+      "status": "retired",
+      "notes": "ID absent from the loaded 5801 Core registry; original decision is preserved in the historical ledger."
+    },
+    {
+      "id": "parts:CoreFairingA_Prefab_NoseconeE",
+      "status": "retired",
+      "notes": "ID absent from the loaded 5801 Core registry; original decision is preserved in the historical ledger."
+    },
+    {
+      "id": "parts:CoreFairingA_Prefab_NoseconeF",
+      "status": "retired",
+      "notes": "ID absent from the loaded 5801 Core registry; original decision is preserved in the historical ledger."
+    },
+    {
+      "id": "parts:CoreFairingA_Prefab_NoseconeG",
+      "status": "retired",
+      "notes": "ID absent from the loaded 5801 Core registry; original decision is preserved in the historical ledger."
+    },
+    {
+      "id": "parts:CoreFairingA_Prefab_NoseconeH",
+      "status": "retired",
+      "notes": "ID absent from the loaded 5801 Core registry; original decision is preserved in the historical ledger."
+    },
+    {
+      "id": "parts:CoreFairingA_Prefab_SRBForwardSkirtA",
+      "status": "retired",
+      "notes": "ID absent from the loaded 5801 Core registry; original decision is preserved in the historical ledger."
+    },
+    {
+      "id": "parts:CoreFairingA_Prefab_SRBForwardSkirtB",
+      "status": "retired",
+      "notes": "ID absent from the loaded 5801 Core registry; original decision is preserved in the historical ledger."
+    },
+    {
+      "id": "parts:CorePassageA_Prefab_HatchAVariantA",
+      "status": "retired",
+      "notes": "ID absent from the loaded 5801 Core registry; original decision is preserved in the historical ledger."
+    },
+    {
+      "id": "parts:CorePassageA_Prefab_HatchAVariantB",
+      "status": "retired",
+      "notes": "ID absent from the loaded 5801 Core registry; original decision is preserved in the historical ledger."
+    },
+    {
+      "id": "parts:CorePassageA_Prefab_HatchAVariantC",
+      "status": "retired",
+      "notes": "ID absent from the loaded 5801 Core registry; original decision is preserved in the historical ledger."
+    },
+    {
+      "id": "parts:CorePassageA_Prefab_HatchAVariantD",
+      "status": "retired",
+      "notes": "ID absent from the loaded 5801 Core registry; original decision is preserved in the historical ledger."
+    },
+    {
+      "id": "parts:CorePropulsionB_Prefab_RCSALargeA",
+      "status": "retired",
+      "notes": "ID absent from the loaded 5801 Core registry; original decision is preserved in the historical ledger."
+    },
+    {
+      "id": "parts:CorePropulsionB_Prefab_RCSALargeB",
+      "status": "retired",
+      "notes": "ID absent from the loaded 5801 Core registry; original decision is preserved in the historical ledger."
+    },
+    {
+      "id": "parts:CorePropulsionB_Prefab_RCSALargeC",
+      "status": "retired",
+      "notes": "ID absent from the loaded 5801 Core registry; original decision is preserved in the historical ledger."
+    },
+    {
+      "id": "parts:CorePropulsionB_Prefab_RCSAMediumA",
+      "status": "retired",
+      "notes": "ID absent from the loaded 5801 Core registry; original decision is preserved in the historical ledger."
+    },
+    {
+      "id": "parts:CorePropulsionB_Prefab_RCSAMediumB",
+      "status": "retired",
+      "notes": "ID absent from the loaded 5801 Core registry; original decision is preserved in the historical ledger."
+    },
+    {
+      "id": "parts:CorePropulsionB_Prefab_RCSAMediumC",
+      "status": "retired",
+      "notes": "ID absent from the loaded 5801 Core registry; original decision is preserved in the historical ledger."
+    },
+    {
+      "id": "parts:CorePropulsionB_Prefab_RCSAMediumD",
+      "status": "retired",
+      "notes": "ID absent from the loaded 5801 Core registry; original decision is preserved in the historical ledger."
+    },
+    {
+      "id": "parts:CorePropulsionB_Prefab_RCSAMediumLowA",
+      "status": "retired",
+      "notes": "ID absent from the loaded 5801 Core registry; original decision is preserved in the historical ledger."
+    },
+    {
+      "id": "parts:CorePropulsionB_Prefab_RCSAMediumLowB",
+      "status": "retired",
+      "notes": "ID absent from the loaded 5801 Core registry; original decision is preserved in the historical ledger."
+    },
+    {
+      "id": "parts:CorePropulsionB_Prefab_RCSAMediumLowC",
+      "status": "retired",
+      "notes": "ID absent from the loaded 5801 Core registry; original decision is preserved in the historical ledger."
+    },
+    {
+      "id": "parts:CorePropulsionB_Prefab_RCSAMediumLowD",
+      "status": "retired",
+      "notes": "ID absent from the loaded 5801 Core registry; original decision is preserved in the historical ledger."
+    },
+    {
+      "id": "parts:CorePropulsionB_Prefab_RCSASmallA",
+      "status": "retired",
+      "notes": "ID absent from the loaded 5801 Core registry; original decision is preserved in the historical ledger."
+    },
+    {
+      "id": "parts:CorePropulsionB_Prefab_RCSASmallB",
+      "status": "retired",
+      "notes": "ID absent from the loaded 5801 Core registry; original decision is preserved in the historical ledger."
+    },
+    {
+      "id": "parts:CorePropulsionB_Prefab_RCSASmallC",
+      "status": "retired",
+      "notes": "ID absent from the loaded 5801 Core registry; original decision is preserved in the historical ledger."
+    },
+    {
+      "id": "parts:CorePropulsionB_Prefab_RCSASmallD",
+      "status": "retired",
+      "notes": "ID absent from the loaded 5801 Core registry; original decision is preserved in the historical ledger."
+    },
+    {
+      "id": "parts:CorePropulsionB_Prefab_RCSASmallE",
+      "status": "retired",
+      "notes": "ID absent from the loaded 5801 Core registry; original decision is preserved in the historical ledger."
+    },
+    {
+      "id": "parts:CoreServiceModuleA_Prefab_SetAHeightA",
+      "status": "retired",
+      "notes": "ID absent from the loaded 5801 Core registry; original decision is preserved in the historical ledger."
+    },
+    {
+      "id": "parts:CoreServiceModuleA_Prefab_SetAHeightB",
+      "status": "retired",
+      "notes": "ID absent from the loaded 5801 Core registry; original decision is preserved in the historical ledger."
+    },
+    {
+      "id": "parts:CoreServiceModuleA_Prefab_SetAHeightC",
+      "status": "retired",
+      "notes": "ID absent from the loaded 5801 Core registry; original decision is preserved in the historical ledger."
+    },
+    {
+      "id": "parts:CoreServiceModuleA_Prefab_SetAHeightD",
+      "status": "retired",
+      "notes": "ID absent from the loaded 5801 Core registry; original decision is preserved in the historical ledger."
+    },
+    {
+      "id": "parts:CoreStructuralA_Prefab_EnginePlateLowProfile2WA",
+      "status": "retired",
+      "notes": "ID absent from the loaded 5801 Core registry; original decision is preserved in the historical ledger."
+    },
+    {
+      "id": "parts:CoreStructuralA_Prefab_EnginePlateLowProfile2WB",
+      "status": "retired",
+      "notes": "ID absent from the loaded 5801 Core registry; original decision is preserved in the historical ledger."
+    },
+    {
+      "id": "parts:CoreStructuralA_Prefab_EnginePlateLowProfile3WA",
+      "status": "retired",
+      "notes": "ID absent from the loaded 5801 Core registry; original decision is preserved in the historical ledger."
+    },
+    {
+      "id": "parts:CoreStructuralA_Prefab_EnginePlateLowProfile3WB",
+      "status": "retired",
+      "notes": "ID absent from the loaded 5801 Core registry; original decision is preserved in the historical ledger."
+    },
+    {
+      "id": "parts:CoreStructuralA_Prefab_EnginePlateLowProfile3WC",
+      "status": "retired",
+      "notes": "ID absent from the loaded 5801 Core registry; original decision is preserved in the historical ledger."
+    },
+    {
+      "id": "parts:CoreStructuralA_Prefab_EnginePlateLowProfile3WD",
+      "status": "retired",
+      "notes": "ID absent from the loaded 5801 Core registry; original decision is preserved in the historical ledger."
+    },
+    {
+      "id": "parts:CoreStructuralA_Prefab_EnginePlateLowProfile3WE",
+      "status": "retired",
+      "notes": "ID absent from the loaded 5801 Core registry; original decision is preserved in the historical ledger."
+    },
+    {
+      "id": "parts:CoreStructuralA_Prefab_StrutA",
+      "status": "retired",
+      "notes": "ID absent from the loaded 5801 Core registry; original decision is preserved in the historical ledger."
+    },
+    {
+      "id": "parts:CoreStructuralA_Prefab_StrutB",
+      "status": "retired",
+      "notes": "ID absent from the loaded 5801 Core registry; original decision is preserved in the historical ledger."
+    },
+    {
+      "id": "parts:CoreStructuralA_Prefab_StrutC",
+      "status": "retired",
+      "notes": "ID absent from the loaded 5801 Core registry; original decision is preserved in the historical ledger."
+    },
+    {
+      "id": "parts:CoreStructuralA_Prefab_StrutD",
+      "status": "retired",
+      "notes": "ID absent from the loaded 5801 Core registry; original decision is preserved in the historical ledger."
+    },
+    {
+      "id": "parts:CoreUtilityA_Prefab_ParachuteBayB",
+      "status": "retired",
+      "notes": "ID absent from the loaded 5801 Core registry; original decision is preserved in the historical ledger."
+    },
+    {
+      "id": "6067-part-004",
+      "status": "defer",
+      "notes": "原版已有材质显示名或换行文本，复用原译文。未找到独立 Use 字面量的条目暂缓。"
+    },
+    {
+      "id": "6067-part-005",
+      "status": "defer",
+      "notes": "原版已有材质显示名或换行文本，复用原译文。未找到独立 Use 字面量的条目暂缓。"
+    },
+    {
+      "id": "6067-part-006",
+      "status": "defer",
+      "notes": "原版已有材质显示名或换行文本，复用原译文。未找到独立 Use 字面量的条目暂缓。"
+    },
+    {
+      "id": "6067-part-007",
+      "status": "defer",
+      "notes": "原版已有材质显示名或换行文本，复用原译文。未找到独立 Use 字面量的条目暂缓。"
+    },
+    {
+      "id": "6067-part-008",
+      "status": "defer",
+      "notes": "原版已有材质显示名或换行文本，复用原译文。未找到独立 Use 字面量的条目暂缓。"
+    },
+    {
+      "id": "6067-part-009",
+      "status": "defer",
+      "notes": "原版已有材质显示名或换行文本，复用原译文。未找到独立 Use 字面量的条目暂缓。"
     },
     {
       "id": "startup:Solar System (Dense)",

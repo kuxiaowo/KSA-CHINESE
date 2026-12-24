@@ -1,0 +1,47 @@
+{"id": "display:Billboard", "key": "Billboard", "chinese": "公告板", "notes": "6067 术语统一，沿用 cxxy161 / Hydregen 的喵航员和公告板译法。"}
+{"id": "display:Kitten Locomotion Tuning", "key": "Kitten Locomotion Tuning", "chinese": "喵航员运动参数", "notes": "6067 术语统一，沿用 cxxy161 / Hydregen 的喵航员和公告板译法。"}
+{"id": "history:Added unit tests for kitten impact speed.", "key": "Added unit tests for kitten impact speed.", "chinese": "为喵航员的撞击速度判定添加单元测试。", "notes": "6067 术语统一，沿用 cxxy161 / Hydregen 的喵航员和公告板译法。"}
+{"id": "5638-history-2c2cf7592b8f7df5", "key": "Changed the kitten portraits to hide the camera field of view slider and camera position dropdown by default. They can be shown with View - Debug - Show Portrait Camera Controls.", "chinese": "喵航员头像现在默认隐藏相机视野滑块和相机位置下拉框，可通过“视图 - 调试 - 显示乘员头像相机控件”将其显示。", "notes": "6067 术语统一，沿用 cxxy161 / Hydregen 的喵航员和公告板译法。"}
+{"id": "history:Fixed EVA kittens surviving a fall from high altitude when time warp was on. Kittens now die if they hit the ground or water faster than 20 m/s.", "key": "Fixed EVA kittens surviving a fall from high altitude when time warp was on. Kittens now die if they hit the ground or water faster than 20 m/s.", "chinese": "修复开启时间加速时，舱外活动的喵航员从高处坠落却能存活的问题。现在喵航员以超过 20 m/s 的速度撞上地面或水面时会死亡。", "notes": "6067 术语统一，沿用 cxxy161 / Hydregen 的喵航员和公告板译法。"}
+{"id": "5638-history-080334c8a8d9d27a", "key": "Fixed a craft carrying a kitten in a cargo bay exploding under thrust. With the kitten in contact the craft is stepped by the contact solver, which measures g-load against the velocities at the start of each step.", "chinese": "修复货舱载有喵航员的飞船在推力作用下爆炸的问题。喵航员与飞船接触时，接触求解器负责步进飞船，并以每个计算步开始时的速度计算过载。", "notes": "6067 术语统一，沿用 cxxy161 / Hydregen 的喵航员和公告板译法。"}
+{"id": "5638-history-390706421f072a09", "key": "Fixed a crash opening Crew Assignment in the editor or launch window. A seat whose kitten was recorded against a different vehicle name left that kitten out of the seat's own list and the dropdown's fallback to its first entry never applied to struct options so it read an empty option and crashed.", "chinese": "修复在编辑器或发射窗口打开乘员分配时发生崩溃的问题。若座位上的喵航员被记录在另一飞船名下，该座位自己的候选列表便不会包含它；下拉框回退到第一项的逻辑又未对结构体选项生效，读取空选项后便崩溃。", "notes": "6067 术语统一，沿用 cxxy161 / Hydregen 的喵航员和公告板译法。"}
+{"id": "5638-history-f4482cc20c265bbd", "key": "Fixed a crash when a kitten boards a vehicle that has the kitten as its target.", "chinese": "修复喵航员登上一艘正以该喵航员为目标的飞船时发生崩溃的问题。", "notes": "6067 术语统一，沿用 cxxy161 / Hydregen 的喵航员和公告板译法。"}
+{"id": "5638-history-5c9cfff34d059118", "key": "Fixed kitten distance travelled and fastest speed being measured relative to the sun. They are now relative to the body the vehicle is orbiting, or to the ground while landed.", "chinese": "修复喵航员的行进距离和最高速度错误地相对太阳测量的问题。现在改为相对飞船所环绕的天体测量；着陆时则相对地面测量。", "notes": "6067 术语统一，沿用 cxxy161 / Hydregen 的喵航员和公告板译法。"}
+{"id": "5638-history-02a2865e67047e0c", "key": "The fallback now works for every option type, and a seat always lists the kitten sitting in it.", "chinese": "回退逻辑现在适用于所有选项类型，座位列表也始终包含实际坐在其中的喵航员。", "notes": "6067 术语统一，沿用 cxxy161 / Hydregen 的喵航员和公告板译法。"}
+{"id": "history:The vehicles interior now renders in the kitten cams when the kittens are inside a vehicle.", "key": "The vehicles interior now renders in the kitten cams when the kittens are inside a vehicle.", "chinese": "喵航员位于飞船内部时，喵航员摄像画面现在会渲染舱内环境。", "notes": "6067 术语统一，沿用 cxxy161 / Hydregen 的喵航员和公告板译法。"}
+{"id": "literals:KITTENS", "key": "KITTENS", "chinese": "喵航员", "notes": "6067 术语统一，沿用 cxxy161 / Hydregen 的喵航员和公告板译法。"}
+{"id": "literals:No kittens have been assigned to any seat. Launch anyway?", "key": "No kittens have been assigned to any seat. Launch anyway?", "chinese": "尚未为任何座位分配喵航员。仍要发射吗？", "notes": "6067 术语统一，沿用 cxxy161 / Hydregen 的喵航员和公告板译法。"}
+{"id": "5901-native-0180", "key": "CrewClockTooltip", "review_status": "retired", "retired_in": "6067", "notes": "6067 LStrings 已移除或更新该键，旧记录保留在原版本底稿。"}
+{"id": "5901-native-0183", "key": "CrewClockTooltipBack", "review_status": "retired", "retired_in": "6067", "notes": "6067 LStrings 已移除或更新该键，旧记录保留在原版本底稿。"}
+{"id": "5901-native-0182", "key": "CrewClockTooltipExpand", "review_status": "retired", "retired_in": "6067", "notes": "6067 LStrings 已移除或更新该键，旧记录保留在原版本底稿。"}
+{"id": "5901-native-0198", "key": "EditorHistoryMission", "review_status": "retired", "retired_in": "6067", "notes": "6067 LStrings 已移除或更新该键，旧记录保留在原版本底稿。"}
+{"id": "5901-native-0255", "key": "EditorHistoryStockForMission", "review_status": "retired", "retired_in": "6067", "notes": "6067 LStrings 已移除或更新该键，旧记录保留在原版本底稿。"}
+{"id": "5901-native-0276", "key": "LaunchMenuTooltipMission", "review_status": "retired", "retired_in": "6067", "notes": "6067 LStrings 已移除或更新该键，旧记录保留在原版本底稿。"}
+{"id": "5901-native-0280", "key": "LaunchMenuTooltipNoMission", "review_status": "retired", "retired_in": "6067", "notes": "6067 LStrings 已移除或更新该键，旧记录保留在原版本底稿。"}
+{"id": "5901-native-0278", "key": "LaunchMenuTooltipShortTanks", "review_status": "retired", "retired_in": "6067", "notes": "6067 LStrings 已移除或更新该键，旧记录保留在原版本底稿。"}
+{"id": "5901-native-0265", "key": "LifeSupportTooltipAir", "review_status": "retired", "retired_in": "6067", "notes": "6067 LStrings 已移除或更新该键，旧记录保留在原版本底稿。"}
+{"id": "5901-native-0215", "key": "LifeSupportTooltipConnected", "review_status": "retired", "retired_in": "6067", "notes": "6067 LStrings 已移除或更新该键，旧记录保留在原版本底稿。"}
+{"id": "5901-native-0244", "key": "LifeSupportTooltipFillTanks", "review_status": "retired", "retired_in": "6067", "notes": "6067 LStrings 已移除或更新该键，旧记录保留在原版本底稿。"}
+{"id": "5901-native-0252", "key": "LifeSupportTooltipMission", "review_status": "retired", "retired_in": "6067", "notes": "6067 LStrings 已移除或更新该键，旧记录保留在原版本底稿。"}
+{"id": "5901-native-0231", "key": "LifeSupportTooltipMissionEnough", "review_status": "retired", "retired_in": "6067", "notes": "6067 LStrings 已移除或更新该键，旧记录保留在原版本底稿。"}
+{"id": "5901-native-0232", "key": "LifeSupportTooltipMissionShort", "review_status": "retired", "retired_in": "6067", "notes": "6067 LStrings 已移除或更新该键，旧记录保留在原版本底稿。"}
+{"id": "5901-native-0237", "key": "LifeSupportTooltipShortfall", "review_status": "retired", "retired_in": "6067", "notes": "6067 LStrings 已移除或更新该键，旧记录保留在原版本底稿。"}
+{"id": "5901-native-0184", "key": "LifeSupportTooltipSwitchTo", "review_status": "retired", "retired_in": "6067", "notes": "6067 LStrings 已移除或更新该键，旧记录保留在原版本底稿。"}
+{"id": "5901-native-0246", "key": "LifeSupportTooltipTankMissing", "review_status": "retired", "retired_in": "6067", "notes": "6067 LStrings 已移除或更新该键，旧记录保留在原版本底稿。"}
+{"id": "5901-native-0245", "key": "LifeSupportTooltipTankSupply", "review_status": "retired", "retired_in": "6067", "notes": "6067 LStrings 已移除或更新该键，旧记录保留在原版本底稿。"}
+{"id": "5901-native-0226", "key": "LifeSupportTooltipTimingAsPlanned", "review_status": "retired", "retired_in": "6067", "notes": "6067 LStrings 已移除或更新该键，旧记录保留在原版本底稿。"}
+{"id": "5901-native-0227", "key": "LifeSupportTooltipTimingFlightPlan", "review_status": "retired", "retired_in": "6067", "notes": "6067 LStrings 已移除或更新该键，旧记录保留在原版本底稿。"}
+{"id": "5901-native-0185", "key": "LifeSupportTooltipVessel", "review_status": "retired", "retired_in": "6067", "notes": "6067 LStrings 已移除或更新该键，旧记录保留在原版本底稿。"}
+{"id": "5901-native-0268", "key": "LifeSupportTooltipWater", "review_status": "retired", "retired_in": "6067", "notes": "6067 LStrings 已移除或更新该键，旧记录保留在原版本底稿。"}
+{"id": "5901-native-0241", "key": "LifeSupportTooltipWorst", "review_status": "retired", "retired_in": "6067", "notes": "6067 LStrings 已移除或更新该键，旧记录保留在原版本底稿。"}
+{"id": "5901-native-0242", "key": "LifeSupportTooltipZone", "review_status": "retired", "retired_in": "6067", "notes": "6067 LStrings 已移除或更新该键，旧记录保留在原版本底稿。"}
+{"id": "5707-update-001", "key": "SettingsDisplayHdr", "review_status": "retired", "retired_in": "6067", "notes": "6067 LStrings 已移除或更新该键，旧记录保留在原版本底稿。"}
+{"id": "native:SettingsGraphicsKittensRegion", "key": "SettingsGraphicsKittensRegion", "chinese": "喵航员", "notes": "6067 术语统一，沿用 cxxy161 / Hydregen 的喵航员和公告板译法。"}
+{"id": "5901-native-0260", "key": "TransferPlannerMissionElsewhere", "review_status": "retired", "retired_in": "6067", "notes": "6067 LStrings 已移除或更新该键，旧记录保留在原版本底稿。"}
+{"id": "5901-native-0257", "key": "TransferPlannerMissionEnough", "review_status": "retired", "retired_in": "6067", "notes": "6067 LStrings 已移除或更新该键，旧记录保留在原版本底稿。"}
+{"id": "5901-native-0259", "key": "TransferPlannerMissionLate", "review_status": "retired", "retired_in": "6067", "notes": "6067 LStrings 已移除或更新该键，旧记录保留在原版本底稿。"}
+{"id": "5901-native-0258", "key": "TransferPlannerMissionShort", "review_status": "retired", "retired_in": "6067", "notes": "6067 LStrings 已移除或更新该键，旧记录保留在原版本底稿。"}
+{"id": "5901-native-0261", "key": "TransferPlannerUpdateMission", "review_status": "retired", "retired_in": "6067", "notes": "6067 LStrings 已移除或更新该键，旧记录保留在原版本底稿。"}
+{"id": "ui:Kitten Tuning", "key": "Kitten Tuning", "chinese": "喵航员调校", "notes": "6067 术语统一，沿用 cxxy161 / Hydregen 的喵航员和公告板译法。"}
+{"id": "ui:Spherical Billboarding", "key": "Spherical Billboarding", "chinese": "球面公告板渲染", "notes": "6067 术语统一，沿用 cxxy161 / Hydregen 的喵航员和公告板译法。"}
+{"id": "utility:Spherical Billboarding", "key": "Spherical Billboarding", "chinese": "球面公告板渲染", "notes": "6067 术语统一，沿用 cxxy161 / Hydregen 的喵航员和公告板译法。"}

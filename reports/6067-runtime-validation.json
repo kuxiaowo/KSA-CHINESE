@@ -1,0 +1,36 @@
+{
+  "game_version": "2026.12.7.6067",
+  "game_product_commit": "d57a8aa9b294e626db90fbc07fff5519cfadece3",
+  "changelog_sha256": "34d533664ab653e95666e78979cc0215f7ec7b0cb37df5d9ce72911214e956ac",
+  "loader": "StarMap 0.5.4",
+  "plugin_sha256": "d75ab86944d6ddbb15172a6e0141fe013541fecc4c880d3fafc91c7a0d11c1eb",
+  "headless_checks": 509,
+  "patch_references": 994,
+  "fixture": {
+    "save": "6067 Cross System Fixture",
+    "saved_system": "Sol",
+    "start_system": "SolLite",
+    "loaded_system": "Sol",
+    "controlled_vehicle": "Rocket",
+    "exit_code": 0,
+    "locales_applied": [
+      "en-US",
+      "zh-CN"
+    ],
+    "signal_cases": "Native rule controls and four provider messages in a fixture panel. No flight-induced loss.",
+    "core_parts": 898,
+    "translated_part_names": 897,
+    "input_captions": 111,
+    "invalid_manifest_hash": "Disabled before patching. English resolution, signal and control labels verified in separate profile.",
+    "screenshot_sha256": {
+      "6067-signal": "f4ce4977820b5d2f4d6e8de1a838b5ab47ee1fa91fd80327ddfea7c564c595b0",
+      "6067-planner": "f7c11522fc2683f70f990f35639cda24c1505a6105dcafdbcab795528adcf499",
+      "6067-saves": "9dcd4bdfdf375c43b7780d739d72513ff8762f0122de58c5a24ac3b3e08fc747",
+      "6067-reloaded": "2732831f8984a2f9426f9c49aab5f0a8d481c2e3fb710d9f4b3be9a94123c070"
+    }
+  },
+  "packages": {
+    "KsaChinese-0.1.11.zip": "fb0182a69b391b666524d0d9e88283019df8a9e9a8b8242d04e5624a12e882ff",
+    "KsaChinese-0.1.11-6067-Portable.zip": "c32bb8793b86cddf746073010379cc907520ac8747ca893da50de488849d038c"
+  }
+}
